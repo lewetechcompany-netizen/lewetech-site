@@ -77,13 +77,14 @@ footer a{color:var(--muted);text-decoration:none}
   <table>
     <thead><tr><th>Tieto</th><th>Mistä se tulee</th></tr></thead>
     <tbody>
-      <tr><td>Kirjautumistiedot: nimi, sähköpostiosoite ja käyttäjätunniste</td><td>Google-kirjautumisesta (Firebase Authentication)</td></tr>
+      <tr><td>Kirjautumistiedot: sähköpostiosoite, käyttäjätunniste ja kirjautumistapa. Googlella tai Applella kirjautuessa myös nimi, jos palvelu antaa sen. Salasanan käsittelee Firebase Authentication salattuna, emmekä näe sitä.</td><td>Kirjautumisesta sähköpostilla ja salasanalla, Googlella tai Applella (Firebase Authentication)</td></tr>
       <tr><td>Profiili: nimi, syntymäpäivä (josta lasketaan ikä), sukupuoli, asuinalue, esittelyteksti, 1–6 profiilikuvaa, kiinnostukset, kielet, elämäntilanne ja se, millaista seuraa haet</td><td>Sinulta, kun täytät profiilin</td></tr>
       <tr><td>Asetukset ja suodattimet: ikäväli, porukan kokoonpano, alue, painotetut kiinnostukset ja elämäntilanteet, “vain yhteisiä kiinnostuksia” -valinta sekä tieto siitä, oletko mukana arvonnassa vai tauolla</td><td>Sinulta</td></tr>
       <tr><td>Porukat: mihin porukoihin sinut on arvottu, keiden kanssa olet ollut samassa porukassa ja oletko ilmoittanut osallistuvasi tapaamiseen</td><td>Päivittäisestä arvonnasta ja sinulta</td></tr>
       <tr><td>Chat-viestit: viestin teksti, lähettäjän nimi ja tunniste sekä aika</td><td>Sinulta ja porukkasi jäseniltä</td></tr>
       <tr><td>Estot ja ilmoitukset: estämäsi käyttäjät sekä tekemäsi tai sinusta tehdyt ilmoitukset (syy, lisätiedot, porukka ja viesti, jota ilmoitus koskee)</td><td>Sinulta ja muilta käyttäjiltä</td></tr>
       <tr><td>Kuvantarkistuksen tulos: hyväksytty tai hylätty ja hylkäyksen syy. Jos tekoälyn arvioima ikä poikkeaa ilmoittamastasi iästä vähintään 15 vuotta, profiiliin tulee merkintä ylläpidon tarkistusta varten.</td><td>Automaattisesta kuvantarkistuksesta</td></tr>
+      <tr><td>Suorituskykytiedot: sovelluksen käynnistys- ja latausajat, verkkopyyntöjen kesto, laitemalli, käyttöjärjestelmä, sovelluksen versio, verkkoyhteyden tyyppi ja IP-osoitteesta päätelty maa. Näitä tietoja ei yhdistetä profiiliisi.</td><td>Sovelluksesta automaattisesti (Firebase Performance Monitoring)</td></tr>
     </tbody>
   </table>
   <p style="margin-top:12px">Jotkin kiinnostukset, kuten “Usko ja hengellisyys” tai “Sateenkaariyhteisö”, voivat kertoa vakaumuksestasi tai seksuaalisesta suuntautumisestasi. Ne ovat erityisiä henkilötietoja. Lisäät ne profiiliisi vain, jos itse haluat, ja voit poistaa ne milloin tahansa. Käsittelemme niitä nimenomaisen suostumuksesi perusteella.</p>
@@ -92,6 +93,7 @@ footer a{color:var(--muted);text-decoration:none}
   <h3 id="tarkoitus">3. Miksi käsittelemme tietoja ja millä perusteella</h3>
   <ul>
     <li><b>Palvelun tarjoaminen</b> (sopimus): kirjautuminen, profiili, päivittäinen porukoiden arvonta kiinnostusten ja suodattimien perusteella, ryhmächat, päivän jäänmurtaja, tapaamisideat ja aiemmat porukat.</li>
+    <li><b>Sovelluksen toimivuuden kehittäminen</b> (oikeutettu etu): suorituskykytietojen avulla korjaamme hitauksia ja virheitä.</li>
     <li><b>Turvallisuus ja väärinkäytösten estäminen</b> (oikeutettu etu): kuvien automaattinen tarkistus, 18 vuoden ikäraja, estot, ilmoitusten käsittely ja sääntöjä rikkovien tilien sulkeminen.</li>
     <li><b>Erityiset henkilötiedot</b> (nimenomainen suostumus): kiinnostukset, jotka kertovat esimerkiksi vakaumuksesta tai seksuaalisesta suuntautumisesta.</li>
     <li><b>Lakisääteiset velvoitteet</b>: esimerkiksi viranomaisten lainmukaisiin pyyntöihin vastaaminen.</li>
@@ -117,26 +119,29 @@ footer a{color:var(--muted);text-decoration:none}
   <h3 id="kasittelijat">6. Palveluntarjoajat ja tietojen siirrot</h3>
   <p>Friendspin toimii Googlen Firebase- ja Google Cloud -palveluiden päällä. Google käsittelee tietoja Lewe Tech Oy:n lukuun henkilötietojen käsittelijänä:</p>
   <ul>
-    <li><b>Firebase Authentication</b>: Google-kirjautuminen</li>
-    <li><b>Cloud Firestore</b>: profiilit, porukat, viestit, estot ja ilmoitukset</li>
+    <li><b>Firebase Authentication</b>: kirjautuminen sähköpostilla, Googlella tai Applella</li>
+    <li><b>Cloud Firestore</b>: profiilit, porukat, viestit, estot ja ilmoitukset. Tietokanta sijaitsee EU:ssa (eur3).</li>
     <li><b>Cloud Storage for Firebase</b>: profiilikuvat</li>
-    <li><b>Cloud Functions ja Cloud Scheduler</b>: päivittäinen arvonta, kuvantarkistus ja tilin poisto</li>
+    <li><b>Cloud Functions ja Cloud Scheduler</b>: päivittäinen arvonta, kuvantarkistus ja tilin poisto. Funktiot ajetaan Googlen Yhdysvaltain palvelimilla (us-central1), joten niiden käsittelemiä tietoja käsitellään myös Yhdysvalloissa.</li>
     <li><b>Vertex AI / Gemini</b>: kuvantarkistus (ks. kohta 5)</li>
+    <li><b>Firebase Performance Monitoring</b>: suorituskykytiedot</li>
   </ul>
+  <p>Kun Apple-kirjautumista käytetään, Apple käsittelee kirjautumisen omien ehtojensa mukaisesti. Sama koskee Google-kirjautumista ja Googlea.</p>
   <p>Google voi käsitellä tietoja myös EU:n ja ETA:n ulkopuolella. Silloin siirrot perustuvat EU:n komission vakiosopimuslausekkeisiin ja EU–USA-tietosuojakehykseen. Lue lisää: <a href="https://firebase.google.com/support/privacy">Firebase privacy and security</a>.</p>
 
   <h3 id="sailytys">7. Kuinka kauan säilytämme tietoja</h3>
   <ul>
     <li>Profiili, kuvat ja asetukset säilyvät, kunnes poistat tilisi.</li>
     <li>Hylätyt kuvat poistetaan heti tarkistuksen jälkeen.</li>
-    <li>Porukoiden chatit säilyvät, jotta porukan jäsenet voivat jatkaa keskustelua. Lähettämäsi viestit jäävät porukan muiden jäsenten näkyviin myös tilisi poiston jälkeen, ellet pyydä niiden poistamista (ks. kohta 8).</li>
+    <li>Porukoiden chatit säilyvät, jotta porukan jäsenet voivat jatkaa keskustelua. Lähettämäsi viestit jäävät lähettäjän nimellä porukan muiden jäsenten näkyviin myös tilisi poiston jälkeen, mutta niihin ei enää liity profiiliasi. Voit pyytää viestien poistamista (ks. kohta 8).</li>
+    <li>Suorituskykytiedot säilyvät Firebase Performance Monitoringissa Googlen säilytysaikojen mukaisesti, ja ne poistuvat automaattisesti.</li>
     <li>Ilmoituksia säilytetään niin kauan kuin se on tarpeen niiden käsittelemiseksi ja väärinkäytösten estämiseksi, enintään 2 vuotta.</li>
   </ul>
 
   <h3 id="poista-tili">8. Tilin ja tietojen poistaminen</h3>
   <div class="box">
-    <p><b>Sovelluksessa:</b> avaa profiilin asetukset ja valitse <b>Poista tili</b> → <b>Poista pysyvästi</b>. Profiilisi, kaikki kuvasi ja kirjautumistilisi poistetaan pysyvästi heti. Poistoa ei voi perua.</p>
-    <p><b>Ilman sovellusta:</b> lähetä sähköpostia osoitteeseen <a href="mailto:lenni@lewetech.info?subject=Friendspin%20-%20poista%20tilini">lenni@lewetech.info</a> otsikolla “Friendspin – poista tilini”. Kerro viestissä Google-tilisi sähköpostiosoite. Poistamme tilisi ja tietosi 30 päivän kuluessa.</p>
+    <p><b>Sovelluksessa:</b> avaa <b>Suodattimet</b> → <b>Tili</b> → <b>Poista tili</b> ja vahvista poisto. Profiilisi, kaikki kuvasi ja kirjautumistilisi poistetaan pysyvästi heti. Poistoa ei voi perua.</p>
+    <p><b>Ilman sovellusta:</b> lähetä sähköpostia osoitteeseen <a href="mailto:lenni@lewetech.info?subject=Friendspin%20-%20poista%20tilini">lenni@lewetech.info</a> otsikolla “Friendspin – poista tilini”. Kerro viestissä sähköpostiosoite, jolla kirjauduit Friendspiniin. Poistamme tilisi ja tietosi 30 päivän kuluessa.</p>
     <p>Voit samalla pyytää myös lähettämiesi chat-viestien poistamista.</p>
   </div>
 
@@ -173,19 +178,21 @@ footer a{color:var(--muted);text-decoration:none}
 
   <h3>2. Data we process</h3>
   <ul>
-    <li><b>Sign-in</b>: name, email address and user ID from Google sign-in (Firebase Authentication).</li>
+    <li><b>Sign-in</b>: email address, user ID and sign-in method, from signing in with email and password, Google or Apple (Firebase Authentication). With Google or Apple sign-in, also your name if the service provides it. Your password is handled in encrypted form by Firebase Authentication, and we never see it.</li>
     <li><b>Profile</b>: name, date of birth (used to calculate your age), gender, area, bio, 1–6 photos, interests, languages, life situation and what kind of company you are looking for.</li>
     <li><b>Settings and filters</b>: age range, group composition, area, preferred interests and life situations, “shared interests only”, and whether you take part in the daily draw or are paused.</li>
     <li><b>Groups</b>: which groups you were matched into, who you have been grouped with, and whether you said you will join a meet-up.</li>
     <li><b>Chat messages</b>: message text, sender name and ID, and time.</li>
     <li><b>Blocks and reports</b>: users you block, and reports you make or that are made about you (reason, details, group and message concerned).</li>
     <li><b>Photo check results</b>: approved or rejected and the reason. If the AI's age estimate differs from your stated age by 15 years or more, your profile is flagged for review by a person.</li>
+    <li><b>Performance data</b> (Firebase Performance Monitoring): app start-up and loading times, network request durations, device model, operating system, app version, network type and the country derived from your IP address. This data is not linked to your profile.</li>
   </ul>
   <p style="margin-top:10px">Some interests, such as “Usko ja hengellisyys” (faith and spirituality) or “Sateenkaariyhteisö” (LGBTQ+ community), may reveal religious beliefs or sexual orientation. These are special categories of data under the GDPR. They are optional, you add them only if you want to, and we process them based on your explicit consent. Friendspin does not use your phone's GPS location. Your area is the district or municipality you choose.</p>
 
   <h3>3. Purposes and legal bases</h3>
   <ul>
     <li><b>Providing the service</b> (contract): sign-in, profile, the daily group draw, group chat, icebreakers, meet-up ideas and previous groups.</li>
+    <li><b>Improving the app</b> (legitimate interest): performance data helps us fix slowness and errors.</li>
     <li><b>Safety and abuse prevention</b> (legitimate interest): automated photo checks, the 18+ age limit, blocking, handling reports and closing accounts that break the rules.</li>
     <li><b>Special categories</b> (explicit consent): interests that reveal, for example, beliefs or sexual orientation.</li>
     <li><b>Legal obligations</b>, such as answering lawful requests from authorities.</li>
@@ -203,15 +210,15 @@ footer a{color:var(--muted);text-decoration:none}
   <p>Every photo you add is checked automatically before anyone else can see it. The photo is sent to Google's Gemini model (Google Cloud Vertex AI). It checks for minors, nudity or sexual content, violence, weapons, drugs, hate symbols, contact details and ads, and it estimates the age of the person in the photo. Approved photos are added to your profile. <b>Rejected photos are deleted immediately.</b> The check runs on Google's EU server (europe-west1, Belgium) when the model is available there. Otherwise Google's global endpoint is used, which may process the photo outside the EU. The automated check alone never closes an account: a person reviews any age mismatch.</p>
 
   <h3>6. Service providers and transfers</h3>
-  <p>Friendspin runs on Google Firebase and Google Cloud: Firebase Authentication, Cloud Firestore, Cloud Storage for Firebase, Cloud Functions, Cloud Scheduler and Vertex AI. Google acts as our data processor. Data may be processed outside the EU/EEA under the European Commission's Standard Contractual Clauses and the EU–US Data Privacy Framework. See <a href="https://firebase.google.com/support/privacy">Firebase privacy and security</a>.</p>
+  <p>Friendspin runs on Google Firebase and Google Cloud: Firebase Authentication (email, Google and Apple sign-in), Cloud Firestore, Cloud Storage for Firebase, Cloud Functions, Cloud Scheduler, Vertex AI and Firebase Performance Monitoring. Google acts as our data processor. The database is stored in the EU (Firestore eur3). Cloud Functions, which run the daily draw, the photo check and account deletion, run on Google's servers in the United States (us-central1), so the data they handle is also processed in the US. When you sign in with Apple or Google, they handle the sign-in under their own terms. Data may be processed outside the EU/EEA under the European Commission's Standard Contractual Clauses and the EU–US Data Privacy Framework. See <a href="https://firebase.google.com/support/privacy">Firebase privacy and security</a>.</p>
 
   <h3>7. Retention</h3>
-  <p>Your profile, photos and settings are kept until you delete your account. Rejected photos are deleted immediately. Group chats are kept so that the members can keep talking. Messages you sent stay visible to the other members after you delete your account, unless you ask us to delete them. Reports are kept for as long as they are needed to handle them and prevent abuse, and for no more than 2 years.</p>
+  <p>Your profile, photos and settings are kept until you delete your account. Rejected photos are deleted immediately. Group chats are kept so that the members can keep talking. Messages you sent stay visible to the other members, with your name as the sender, after you delete your account, but they are no longer linked to a profile. You can ask us to delete them. Performance data is kept by Firebase Performance Monitoring under Google's retention periods and is deleted automatically. Reports are kept for as long as they are needed to handle them and prevent abuse, and for no more than 2 years.</p>
 
   <h3 id="delete-account">8. Deleting your account and data</h3>
   <div class="box">
-    <p><b>In the app:</b> open your profile settings and choose <b>Delete account</b> (“Poista tili”) → <b>Delete permanently</b>. Your profile, all your photos and your sign-in account are deleted permanently right away. This cannot be undone.</p>
-    <p><b>Without the app:</b> email <a href="mailto:lenni@lewetech.info?subject=Friendspin%20-%20delete%20my%20account">lenni@lewetech.info</a> with the subject “Friendspin – delete my account” and include the email address of your Google account. We will delete your account and data within 30 days. You can also ask us to delete the chat messages you have sent.</p>
+    <p><b>In the app:</b> open <b>Suodattimet</b> (Filters) → <b>Tili</b> (Account) → <b>Poista tili</b> (Delete account) and confirm. Your profile, all your photos and your sign-in account are deleted permanently right away. This cannot be undone.</p>
+    <p><b>Without the app:</b> email <a href="mailto:lenni@lewetech.info?subject=Friendspin%20-%20delete%20my%20account">lenni@lewetech.info</a> with the subject “Friendspin – delete my account” and include the email address you use to sign in to Friendspin. We will delete your account and data within 30 days. You can also ask us to delete the chat messages you have sent.</p>
   </div>
 
   <h3>9. Your rights</h3>

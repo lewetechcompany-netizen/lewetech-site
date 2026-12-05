@@ -137,8 +137,8 @@ $fsFaqEn = @(
   @('What do I need for my profile?', "A name, your date of birth (18+), your area, 1–6 photos, a short bio and at least 3 of over 250 interests. You can also add the languages you speak, your life situation and what kind of company you are looking for."),
   @('How are photos checked?', 'AI checks every photo before anyone else can see it. Photos with nudity, sexual content, violence or minors are rejected and deleted immediately.'),
   @('Can I take a break?', 'Yes. Pause the daily draw and you will not get a new group until you switch it back on.'),
-  @('Can I delete my account?', 'Yes. In the app, choose Delete account in your profile settings and your profile, photos and sign-in account are deleted permanently. Without the app, email lenni@lewetech.info. See lewetech.info/friendspin-privacy.html.'),
-  @('What data does Friendspin collect?', 'Your Google sign-in details, your profile (name, date of birth, gender, area, bio, photos, interests, languages), your filters, your groups and chat messages. Photos are checked by AI (Google Gemini). Data is never sold. Full policy: lewetech.info/friendspin-privacy.html.'),
+  @('Can I delete my account?', 'Yes. In the app, open Filters > Account > Delete account, and your profile, photos and sign-in account are deleted permanently. Without the app, email lenni@lewetech.info. See lewetech.info/friendspin-privacy.html.'),
+  @('What data does Friendspin collect?', 'Your sign-in details (email and password, Google or Apple), your profile (name, date of birth, gender, area, bio, photos, interests, languages), your filters, your groups and chat messages. Photos are checked by AI (Google Gemini), and anonymous performance data is collected with Firebase Performance Monitoring. Data is never sold. Full policy: lewetech.info/friendspin-privacy.html.'),
   @('What language is the app in?', 'The app is in Finnish. In your profile you can list any of 23 languages you speak, so groups can be matched by a shared language.'),
   @('When does Friendspin launch?', 'Friendspin is coming soon to Android (Google Play) and iPhone (App Store), launching first in Finland. Email lenni@lewetech.info to be notified at launch.'),
   @('Who makes Friendspin?', 'Friendspin is made by Lewe Tech Oy, a Finnish software company that also makes the Elevon workout app and the HappyHuman app.')
@@ -150,8 +150,8 @@ $fsFaqFi = @(
   @('Mitä profiiliin tarvitaan?', 'Nimi, syntymäpäivä (18+), alue, 1–6 kuvaa, lyhyt esittely ja vähintään 3 kiinnostusta yli 250 vaihtoehdosta. Lisäksi voit kertoa kielesi, elämäntilanteesi ja millaista seuraa haet.'),
   @('Miten kuvat tarkistetaan?', 'Tekoäly tarkistaa jokaisen kuvan ennen kuin muut näkevät sen. Kuvissa ei saa olla alastomuutta, seksuaalista sisältöä, väkivaltaa eikä alaikäisiä.'),
   @('Voinko pitää taukoa?', 'Kyllä. Kun kytket arvonnan pois päältä, et saa uutta porukkaa ennen kuin palaat mukaan.'),
-  @('Voinko poistaa tilini?', 'Kyllä. Sovelluksen asetuksista (Poista tili) profiilisi, kuvasi ja kirjautumistilisi poistetaan pysyvästi. Ilman sovellusta voit pyytää poistoa osoitteesta lenni@lewetech.info. Lisätietoja: lewetech.info/friendspin-privacy.html.'),
-  @('Mitä tietoja Friendspin kerää?', 'Google-kirjautumisen tiedot, profiilisi (nimi, syntymäpäivä, sukupuoli, alue, esittely, kuvat, kiinnostukset, kielet), suodattimet, porukat ja chat-viestit. Kuvat tarkistetaan tekoälyllä (Google Gemini). Tietoja ei myydä. Koko seloste: lewetech.info/friendspin-privacy.html.'),
+  @('Voinko poistaa tilini?', 'Kyllä. Sovelluksessa: Suodattimet > Tili > Poista tili. Profiilisi, kuvasi ja kirjautumistilisi poistetaan pysyvästi. Ilman sovellusta voit pyytää poistoa osoitteesta lenni@lewetech.info. Lisätietoja: lewetech.info/friendspin-privacy.html.'),
+  @('Mitä tietoja Friendspin kerää?', 'Kirjautumistiedot (sähköposti ja salasana, Google tai Apple), profiilisi (nimi, syntymäpäivä, sukupuoli, alue, esittely, kuvat, kiinnostukset, kielet), suodattimet, porukat ja chat-viestit. Kuvat tarkistetaan tekoälyllä (Google Gemini), ja sovelluksen suorituskykyä seurataan Firebase Performance Monitoringilla. Tietoja ei myydä. Koko seloste: lewetech.info/friendspin-privacy.html.'),
   @('Milloin Friendspin julkaistaan?', 'Friendspin on tulossa pian Androidille (Google Play) ja iPhonelle (App Store), ensin Suomessa. Voit pyytää ilmoituksen julkaisusta osoitteesta lenni@lewetech.info.'),
   @('Kuka tekee Friendspinin?', 'Friendspinin tekee Lewe Tech Oy, suomalainen ohjelmistoyritys, joka tekee myös Elevon-treenisovelluksen ja HappyHuman-sovelluksen.')
 )
@@ -241,6 +241,7 @@ Add '- Page (English): https://lewetech.info/friendspin.html · Finnish: https:/
 Add '- Status: coming soon to Android (Google Play) and iPhone (App Store), launching first in Finland. The app is in Finnish.'
 Add '- What it is: a friendship app (not a dating app) for adults 18+. Every morning at 9:00 it matches you into a group of 4 people near you, based on shared interests and your filters.'
 Add '- Each group gets a group chat, an icebreaker question of the day and a meet-up idea for a public place (coffee, a walk, a public sauna, board games, frisbee golf, an escape room).'
+Add '- Sign-in: email and password, Google or Apple.'
 Add '- Chats of previous groups are kept. Pause mode. Block and report. AI checks every profile photo (no nudity, sexual content, violence or minors). Permanent account deletion.'
 Add '- Profile: 1–6 photos, short bio, area, date of birth (18+), at least 3 of over 250 interests, languages, life situation and what kind of company you are looking for.'
 Add '- Filters: age range, same-gender groups (optional), preferred interests, shared-interests-only mode.'

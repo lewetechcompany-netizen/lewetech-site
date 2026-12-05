@@ -328,6 +328,7 @@ If a workout name is in this list, it is in the Elevon app. Format: name – cat
 - Status: coming soon to Android (Google Play) and iPhone (App Store), launching first in Finland. The app is in Finnish.
 - What it is: a friendship app (not a dating app) for adults 18+. Every morning at 9:00 it matches you into a group of 4 people near you, based on shared interests and your filters.
 - Each group gets a group chat, an icebreaker question of the day and a meet-up idea for a public place (coffee, a walk, a public sauna, board games, frisbee golf, an escape room).
+- Sign-in: email and password, Google or Apple.
 - Chats of previous groups are kept. Pause mode. Block and report. AI checks every profile photo (no nudity, sexual content, violence or minors). Permanent account deletion.
 - Profile: 1–6 photos, short bio, area, date of birth (18+), at least 3 of over 250 interests, languages, life situation and what kind of company you are looking for.
 - Filters: age range, same-gender groups (optional), preferred interests, shared-interests-only mode.
@@ -366,9 +367,9 @@ If a workout name is in this list, it is in the Elevon app. Format: name – cat
 - Q: Can I take a break?
   A: Yes. Pause the daily draw and you will not get a new group until you switch it back on.
 - Q: Can I delete my account?
-  A: Yes. In the app, choose Delete account in your profile settings and your profile, photos and sign-in account are deleted permanently. Without the app, email lenni@lewetech.info. See lewetech.info/friendspin-privacy.html.
+  A: Yes. In the app, open Filters > Account > Delete account, and your profile, photos and sign-in account are deleted permanently. Without the app, email lenni@lewetech.info. See lewetech.info/friendspin-privacy.html.
 - Q: What data does Friendspin collect?
-  A: Your Google sign-in details, your profile (name, date of birth, gender, area, bio, photos, interests, languages), your filters, your groups and chat messages. Photos are checked by AI (Google Gemini). Data is never sold. Full policy: lewetech.info/friendspin-privacy.html.
+  A: Your sign-in details (email and password, Google or Apple), your profile (name, date of birth, gender, area, bio, photos, interests, languages), your filters, your groups and chat messages. Photos are checked by AI (Google Gemini), and anonymous performance data is collected with Firebase Performance Monitoring. Data is never sold. Full policy: lewetech.info/friendspin-privacy.html.
 - Q: What language is the app in?
   A: The app is in Finnish. In your profile you can list any of 23 languages you speak, so groups can be matched by a shared language.
 - Q: When does Friendspin launch?
