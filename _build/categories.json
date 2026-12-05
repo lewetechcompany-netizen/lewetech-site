@@ -1,0 +1,22 @@
+{
+  "Programs": ["Push/Pull/Legs","HIIT","Abs","PHUL","LISS","Upper/Lower","Bodyweight","Yoga","Mobility","5X5 Workout","Peach Perfect","5/3/1","Arnold Split","Bro Split","Starting Strength","GZCLP","Texas Method","PHAT","German Volume Training"],
+  "Gym sessions": ["Full Body Gym A/B","Chest & Triceps","Back & Biceps","Shoulders & Abs","Arm Day","Leg Day","Big Three","Deadlift Day","Hypertrophy Upper","Hypertrophy Lower","Strength Endurance"],
+  "Muscle groups": ["Full body","Upper body","Lower body","Arms","Legs","Core","Back","Chest","Shoulders","Glutes"],
+  "Abs & core": ["Six Pack","Core Stability","Obliques","Lower Abs","Gymnast Core","Abs on Fire","Back Care Core","Gym Core","10-Minute Abs","Core Power"],
+  "Legs & glutes": ["Booty Builder","Home Glutes","Quad Burner","Hamstring Focus","Calves & Ankles","Toned Legs","Plyo Legs","Glute Activation","Lower Body Power"],
+  "Quick full body": ["15-Minute Full Body","30-Minute Full Body","45-Minute Full Body","60-Minute Full Body","10-Minute Full Body","20-Minute Full Body","7-Minute Workout","12-Minute Express","Lunch Break"],
+  "Home workouts": ["Home Workout","Living Room HIIT","Apartment Friendly","Home Strength","Full Body Burn","Upper Body Home","Lower Body Home","Morning Kickstart","Pyramid","Home Cardio"],
+  "Beginner friendly": ["Beginner","Intermediate","Advanced","Elite","First Workout","First Week","Gym First Day","Beginner Gym","Push-Up Progression","Pull-Up Progression","Squat School","Beginner Cardio","Bodyweight Basics","Core Foundations","Better Posture","20-Minute Starter"],
+  "Goals & challenges": ["30-Day Challenge","6-Week Fat Loss","Muscle Gain","8-Week Strength","4-Week Toning","30 Days Abs Challenge","Plank Challenge","1000 Rep Challenge","Ladder Challenge","100 Burpees","Weekend Warrior"],
+  "Hero WODs": ["Murph","Cindy","Barbara","Chelsea","Angie","Filthy Fifty","Spartan 300"],
+  "Running": ["Couch to 5K","5K Speed","10K Builder","Half Marathon Prep","Tempo Run","Long Run","Hill Power","Recovery Run","Run Warm-Up","Runner Strength","Runner Core","Runner's Stretch","Mood Run"],
+  "Cardio & fat burn": ["Zone 2","12-3-30 Walk","Tabata","Treadmill HIIT","Fat Burn HIIT","Metabolic Circuit","Rower Intervals","Bike Intervals","Jump & Burn","Sweat 15","Calorie Crusher","Low Impact Burn","Step Booster","Gentle Cardio","Energy Ride","Fresh Air Walk","Rowing Reset","Climb & Clear"],
+  "Yoga & mobility": ["Full Flow","Hip Reset","Spine Reset","Recovery Flow","Night Flow","Morning Flow","Desk Reset","Shoulder Release","Calm Flow","Sun Salutation","Gentle Yoga","Yoga Strength","Daily Mobility","Mobility Flow 20","Spine Mobility","Posture & Back","Hamstring Stretch","Full Body Stretch","Splits Progress","Knee Care","Cooldown","Breathwork","Active Recovery"],
+  "Gentle & everyday": ["Longevity","Balance & Stability","Joint Friendly","Strong Bones","Walk & Strength","Everyday Strength","Steady Steps"],
+  "Sport & performance": ["Bodybuilding","Strength/Football","Strength/Running","Boxing Conditioning","Strength/Basketball","Speed & Agility","Powerbuilding","Strength/Skiing","Strength/Hockey","Strength/Tennis","Hiking Prep"],
+  "Calisthenics & 5-minute": ["Calisthenics","5 min core","5 min full body","5 min energy boost","5 min stretch","5 min cardio blast"],
+  "Equipment": ["Dumbbell Only","Barbell Basics","Machines Only","Cable Burn","No Equipment","Medicine Ball","Pull-Up Bar","Jump Rope","Cardio Machines","Partner Power"],
+  "Travel & outdoors": ["Hotel Room","Jet Lag Reset","Airport Stretch","Road Trip Reset","Travel HIIT","Weekend Away","Beach Workout","Park Workout","Stair Workout"],
+  "Boxing & martial arts": ["Boxing Basics","Heavy Bag","Fight Cardio","Boxer Strength","Shadow Boxing","Footwork","Fighter Core","Boxing HIIT","MMA Conditioning"],
+  "Skills": ["Handstand","Bodyweight Skills"]
+}

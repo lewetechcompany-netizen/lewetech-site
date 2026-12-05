@@ -91,7 +91,7 @@ select{background:var(--card);border:1px solid var(--line);border-radius:999px;p
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
 .w{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;cursor:pointer;transition:transform .15s,border-color .15s;text-align:left;color:inherit;font:inherit;padding:0}
 .w:hover{transform:translateY(-3px);border-color:var(--blue)}
-.w .thumb{aspect-ratio:16/9;background:#0b1630 center/cover no-repeat;position:relative}
+.w .thumb{aspect-ratio:16/9;background:#0b1630;position:relative;overflow:hidden}.w .thumb img{width:100%;height:100%;object-fit:cover}
 .w .thumb .lvl{position:absolute;top:10px;left:10px;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;background:rgba(4,6,13,.75);padding:4px 10px;border-radius:999px}
 .w .body{padding:14px 16px 16px}
 .w h3{font-family:Anton,sans-serif;font-weight:400;font-size:24px;letter-spacing:.02em;text-transform:uppercase;line-height:1.05;margin-bottom:6px}
@@ -185,7 +185,7 @@ footer a:hover{color:var(--text)}
   <div>
     <span class="kicker">⚡ Free · No sign-up · Just train</span>
     <h1 class="display">Train like<br><span class="grad">a beast</span></h1>
-    <p class="lead">Elevon is a free fitness app with {{NW}} ready-made workouts and {{NE}} guided exercises – strength, muscle gain, fat loss, HIIT, yoga, boxing, calisthenics and more – plus run tracking, nutrition, sleep and a daily readiness score. No account needed.</p>
+    <p class="lead">Elevon is a free fitness app with {{NW}} ready-made workouts and {{NE}} guided exercises – strength, muscle gain, fat loss, running, HIIT, yoga, boxing, calisthenics, hero WODs and more – plus run tracking, nutrition, sleep and a daily readiness score. No account needed.</p>
     <div class="ctas">
       <a class="btn" href="{{PLAY}}" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.6 1.8 13.5 12l-9.9 10.2c-.4-.2-.6-.6-.6-1.1V2.9c0-.5.2-.9.6-1.1Zm11.3 8.8 2.6-2.6 3.5 2c1 .6 1 1.6 0 2.2l-3.5 2-2.6-2.6L13.5 12l1.4-1.4ZM5 1.2l11 6.3-2.6 2.6L5 1.2Zm0 21.6 8.4-8.9 2.6 2.6L5 22.8Z"/></svg>Get it on Google Play</a>
       <a class="btn ghost" href="#workouts">Search workouts</a>
@@ -206,8 +206,8 @@ footer a:hover{color:var(--text)}
   <h2 class="display">Built to <span class="grad">keep you going</span></h2>
   <p class="sub">Not just a list of exercises. Elevon plans your training, guides every rep, tracks your runs, food and sleep, and keeps you motivated.</p>
   <div class="features">
-    <div class="feature"><img src="elevon/train-like-a-beast.jpg" alt="Elevon workout programs" loading="lazy"><div><h3>Programs for every goal</h3><p>{{NW}} ready-made workouts: splits, full body, challenges and sport-specific plans, from 5 to 60 minutes.</p></div></div>
-    <div class="feature"><img src="elevon/build-real-strength.jpg" alt="Elevon strength programs" loading="lazy"><div><h3>Real strength programs</h3><p>Classic 5×5, PHUL, Push/Pull/Legs, Powerbuilding and an 8-week strength plan.</p></div></div>
+    <div class="feature"><img src="elevon/train-like-a-beast.jpg" alt="Elevon workout programs" loading="lazy"><div><h3>Programs for every goal</h3><p>{{NW}} ready-made workouts in {{NC}} categories: gym splits, home, running, travel, challenges and sport-specific plans, from 5 to 60 minutes.</p></div></div>
+    <div class="feature"><img src="elevon/build-real-strength.jpg" alt="Elevon strength programs" loading="lazy"><div><h3>Real strength programs</h3><p>5×5, 5/3/1, Starting Strength, Texas Method, GZCLP, PHUL, PHAT, German Volume Training and more.</p></div></div>
     <div class="feature"><img src="elevon/master-every-move.jpg" alt="Elevon exercise guides" loading="lazy"><div><h3>Exercise guides</h3><p>Visual guides show the muscles you work, with sets, reps, a timer and sound cues.</p></div></div>
     <div class="feature"><img src="elevon/your-personal-motivator.jpg" alt="Elevon Coach" loading="lazy"><div><h3>Elevon Coach</h3><p>Your personal motivator. Tap “Motivate me” and it cheers you on, right on your phone.</p></div></div>
     <div class="feature"><img src="elevon/build-your-own-workout.jpg" alt="Build your own workout in Elevon" loading="lazy"><div><h3>Build your own workout</h3><p>Add exercises, reps and weight in kg or lb, and keep a history of every set.</p></div></div>
@@ -221,13 +221,13 @@ footer a:hover{color:var(--text)}
       <li><b>{{NW}} ready-made workouts</b> in {{NC}} categories</li>
       <li><b>{{NE}} guided exercises</b> with muscle visuals</li>
       <li>Sets, reps and rest for every day of every plan</li>
-      <li>Built-in workout timer and sound cues</li>
+      <li>Built-in workout timer and sound cues</li><li>Save favourite programs with the heart</li>
       <li>Custom workouts with reps, weight and date</li>
       <li>Full workout history and progress analysis</li>
       <li>Estimated calories for every session</li>
     </ul></div>
     <div class="group"><h3>Running &amp; health data</h3><ul>
-      <li><b>Track Your Run</b> with GPS: route map, distance, pace, splits and calories</li>
+      <li><b>Track Your Run</b> with GPS: live route map, current and average pace, splits per km or mile, distance, time, climb and calories</li><li>Auto-pause when you stop</li>
       <li>Run history saved on your phone</li>
       <li><b>Health Connect</b> (Android) and <b>Apple Health</b> (iOS)</li>
       <li>Steps, active calories, heart rate, resting heart rate and HRV</li>
@@ -245,8 +245,8 @@ footer a:hover{color:var(--text)}
     <div class="group"><h3>Motivation</h3><ul>
       <li><b>Elevon Coach</b> personal motivator</li>
       <li>Daily check-ins, current streak and best streak</li>
-      <li>XP, levels and Skip Passes</li>
-      <li>30-day challenges, including 30 Days Abs</li>
+      <li>XP for every workout, with bonus XP for your first workout of the day, your streak and every 5th workout</li><li>Levels and streak milestones unlock Skip Passes (skip an ad)</li>
+      <li>Abs and core programs that get harder day by day, with lighter recovery days, and the next day highlighted</li><li>Challenges: 30 Days Abs, Plank Challenge, 1000 Rep Challenge and more</li>
     </ul></div>
     <div class="group"><h3>Privacy</h3><ul>
       <li><b>No account</b>: no email, password or profile</li>
@@ -257,7 +257,7 @@ footer a:hover{color:var(--text)}
     <div class="group"><h3>Premium</h3><ul>
       <li>Free to download and use</li>
       <li><b>Elevon Premium</b> removes every ad</li>
-      <li>Weekly, monthly or yearly subscription</li>
+      <li>€0.99/month, or weekly and yearly plans</li><li>New subscribers get 7 days free</li>
       <li>Cancel any time in Google Play or the App Store</li>
     </ul></div>
   </div>
@@ -274,7 +274,7 @@ footer a:hover{color:var(--text)}
 <section id="workouts" style="background:var(--bg2)"><div class="wrap">
   <span class="kicker">The library</span>
   <h2 class="display">Is your workout <span class="grad">in Elevon?</span></h2>
-  <p class="sub">Type a workout name or an exercise (for example <i>5x5</i>, <i>push pull legs</i>, <i>yoga</i>, <i>squat</i> or <i>boxing</i>). You'll see straight away whether Elevon has it. Tap any workout to see every day, exercise, and the sets and reps.</p>
+  <p class="sub">Type a workout name or an exercise (for example <i>5x5</i>, <i>Murph</i>, <i>couch to 5k</i>, <i>yoga</i>, <i>squat</i> or <i>boxing</i>). You'll see straight away whether Elevon has it. Tap any workout to see every day, exercise, and the sets and reps.</p>
   <div class="toolbar">
     <input class="search" id="q" type="search" placeholder="Search a workout or exercise name…" aria-label="Search Elevon workouts by name" autocomplete="off">
     <select id="lvl" aria-label="Filter by level"><option value="">All levels</option></select>
@@ -314,12 +314,12 @@ footer a:hover{color:var(--text)}
     </div>
     <div class="plan pro">
       <h3>Premium</h3>
-      <p class="price">from <b>€1</b> / month</p>
+      <p class="price"><b>€0.99</b> / month · first 7 days free</p>
       <ul>
         <li>Everything in Free</li>
         <li>No ads, ever</li>
         <li>Weekly, monthly or yearly plan</li>
-        <li>Monthly plan may include a free trial</li>
+        <li>New subscribers get the first 7 days free</li>
         <li>Cancel any time in Google Play or the App Store</li>
       </ul>
     </div>
@@ -405,6 +405,7 @@ var WORKOUTS = {{WORKOUTS_JSON}};
     if (w._n.indexOf(q) >= 0 || norm(w.cat + w.level).indexOf(q) >= 0) return true;
     return w._exn.some(function (e) { return e.indexOf(q) >= 0; });
   }
+  function near(q) { return q.length < 4 ? [] : WORKOUTS.filter(function (w) { return w._n.length >= 4 && q.indexOf(w._n) >= 0; }); }
   function names(list) {
     var s = list.slice(0, 6).map(function (w) { return '<b>' + esc(w.name) + '</b>'; }).join(', ');
     return s + (list.length > 6 ? ' and ' + (list.length - 6) + ' more' : '');
@@ -421,6 +422,7 @@ var WORKOUTS = {{WORKOUTS_JSON}};
     if (exact.length) h = '✅ <b>Yes!</b> Elevon has a ready-made workout called <b>“' + esc(exact[0].name) + '”</b> (' + esc(exact[0].cat) + ', ' + esc(exact[0].level) + ', ' + exact[0].days.length + ' day' + (exact[0].days.length === 1 ? '' : 's') + '). Tap it below to see every exercise.';
     else if (byName.length) h = '✅ <b>Yes</b>, ' + byName.length + ' workout' + (byName.length === 1 ? ' in Elevon matches “' : 's in Elevon match “') + esc(raw) + '”: ' + names(byName) + '.';
     else if (byEx.length) { var en = Object.keys(exNames); h = '✅ <b>Yes</b>, “' + esc(raw) + '” is in Elevon as an exercise (' + en.slice(0, 4).map(esc).join(', ') + (en.length > 4 ? '…' : '') + '). It is used in ' + byEx.length + ' workout' + (byEx.length === 1 ? '' : 's') + ': ' + names(byEx) + '.'; }
+    else if (near(q).length) { h = '✅ <b>Probably yes.</b> Elevon has ' + names(near(q)) + ', the closest match for “' + esc(raw) + '”.'; }
     else { a.className = 'answer show no'; a.innerHTML = '❌ <b>No</b>, Elevon has no ready-made workout or exercise called “' + esc(raw) + '” yet.<div class="hint">Try a shorter word (e.g. “full body”, “abs”, “run”, “stretch”), or build it yourself with Custom workouts in the app.</div>'; return; }
     a.className = 'answer show yes'; a.innerHTML = h;
   }
@@ -429,11 +431,12 @@ var WORKOUTS = {{WORKOUTS_JSON}};
     var raw = $('q').value.trim(), q = norm(raw), lv = $('lvl').value;
     answer(raw, q);
     var list = WORKOUTS.filter(function (w) { return (!cat || w.cat === cat) && (!lv || w.level === lv) && matches(w, q); });
+    if (!list.length && q) list = near(q).filter(function (w) { return (!cat || w.cat === cat) && (!lv || w.level === lv); });
     $('count').textContent = list.length + ' workout' + (list.length === 1 ? '' : 's');
     $('grid').innerHTML = list.map(function (w) {
       var weeks = w.weeks && w.weeks !== '∞' ? w.weeks + ' weeks · ' : '';
       return '<button class="w" data-id="' + w.id + '">' +
-        '<div class="thumb" style="background-image:url(\'' + esc(w.img) + '\')"><span class="lvl">' + esc(w.level) + '</span></div>' +
+        '<div class="thumb"><img loading="lazy" alt="" src="' + esc(w.img) + '"><span class="lvl">' + esc(w.level) + '</span></div>' +
         '<div class="body"><div class="cat">' + esc(w.cat) + '</div><h3>' + esc(w.name) + '</h3>' +
         '<div class="meta"><span>' + weeks + w.days.length + ' day' + (w.days.length === 1 ? '' : 's') + '</span><span>' + w._ex.length + ' exercises</span><span>' + kcal(w) + '</span></div></div></button>';
     }).join('');

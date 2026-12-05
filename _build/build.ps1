@@ -37,12 +37,12 @@ $staticE = (($exAll.Keys | Sort-Object) | ForEach-Object { Enc $_ }) -join ' · 
 
 # FAQ (rendered as HTML and as FAQPage JSON-LD)
 $faq = @(
-  @('Is Elevon free?', "Yes. Elevon is free to download on Google Play and every workout and feature is included. The free version shows a short video ad before a workout and one ad halfway through. Elevon Premium (weekly, monthly or yearly, from about €1 per month) removes all ads."),
+  @('Is Elevon free?', "Yes. Elevon is free to download on Google Play and every workout and feature is included. The free version shows a short video ad before a workout and one ad halfway through. Elevon Premium removes all ads: €0.99 per month, with weekly and yearly plans too. New subscribers get the first 7 days free."),
   @('Do I need to create an account?', 'No. Elevon works without any sign-up, email or password. Download the app and start training.'),
-  @('How many workouts does Elevon have?', "Elevon has $NW ready-made workouts in $NC categories and $NE different guided exercises: strength programs (5x5, PHUL, Push/Pull/Legs, Powerbuilding), muscle groups, quick full-body sessions, HIIT, cardio, yoga and mobility, boxing, calisthenics, sport-specific plans, equipment-based workouts, 5-minute workouts and 30-day challenges."),
+  @('How many workouts does Elevon have?', "Elevon has $NW ready-made workouts in $NC categories and $NE different guided exercises: strength programs (5x5, 5/3/1, Starting Strength, Texas Method, PHUL, PHAT, German Volume Training, Push/Pull/Legs), gym splits, muscle groups, abs and core, legs and glutes, running plans (Couch to 5K, 10K, half marathon), hero WODs (Murph, Cindy, Barbara, Chelsea, Angie), HIIT and cardio, yoga and mobility, home and travel workouts, boxing and MMA, calisthenics and skills, beginner programs, 5-minute workouts and challenges."),
   @('How can I check if Elevon has a specific workout?', 'Type the workout or exercise name into the search on this page (lewetech.info/elevon.html#workouts). It tells you immediately whether Elevon has it. The full list of all workout names is also on this page. You can link a search directly, e.g. lewetech.info/elevon.html?q=yoga.'),
   @('Can I make my own workouts?', 'Yes. With Custom workouts you add exercises, reps and weight (kg or lb), choose the date and save the session to your workout history.'),
-  @('Does Elevon track runs?', 'Yes. Track Your Run uses GPS while you run to draw your route on a map and calculate distance, pace, splits and calories. Your runs are saved only on your phone.'),
+  @('Does Elevon track runs?', 'Yes. Track Your Run uses GPS while you run to draw your route live on a map and show current and average pace, splits per km or mile, distance, time, climb and calories. It pauses automatically when you stop, and your runs are saved only on your phone.'),
   @('Does Elevon work with smartwatches?', 'Yes, through Health Connect on Android and Apple Health on iPhone. Elevon reads steps, active calories, heart rate, resting heart rate, HRV, sleep and body weight (read-only) to show summaries and a daily readiness score.'),
   @('Does Elevon track nutrition and sleep?', 'Yes. Set a calorie goal (fat loss, maintain, muscle gain or custom), follow a meal plan and log meals with protein, carbs and fat. Log body weight and see your trend. For sleep, log quality, wake-ups, mood and habits and get a weekly sleep score, sleep debt and bedtime suggestions.'),
   @('Is Elevon Coach a real AI?', 'Elevon Coach is a built-in motivator that runs entirely on your phone. It does not send your messages anywhere.'),
@@ -58,7 +58,7 @@ $org = [ordered]@{ '@type'='Organization'; '@id'='https://lewetech.info/#org'; n
   address=[ordered]@{ '@type'='PostalAddress'; streetAddress='Papinkatu 8'; postalCode='33200'; addressLocality='Tampere'; addressCountry='FI' } }
 $features = @("$NW ready-made workouts", "$NE guided exercises with muscle visuals", 'Custom workout builder with workout history', 'GPS run tracking (route, distance, pace, splits, calories)',
   'Health Connect and Apple Health integration', 'Daily readiness score', 'Nutrition: calorie goals, meal plan, macros', 'Body weight log and trend',
-  'Sleep tracking, sleep score, sleep debt, bedtime suggestions', 'Elevon Coach motivator', 'Daily streaks, XP, levels and Skip Passes', 'Works offline, no account needed', 'Premium subscription removes ads')
+  'Sleep tracking, sleep score, sleep debt, bedtime suggestions', 'Elevon Coach motivator', 'Daily streaks, XP, levels and Skip Passes', 'Favourite programs', 'Progressive abs and core challenges', 'Works offline, no account needed', 'Premium subscription removes ads')
 $app = [ordered]@{ '@type'='MobileApplication'; '@id'='https://lewetech.info/elevon.html#app'; name='Elevon'; alternateName='Elevon workout app';
   url='https://lewetech.info/elevon.html'; image='https://lewetech.info/elevon/icon.png'; operatingSystem='Android, iOS';
   applicationCategory='HealthApplication'; applicationSubCategory='Fitness';
@@ -81,7 +81,10 @@ $html = Read-Utf8 "$dir\elevon.template.html"
 $html = $html.Replace('{{JSONLD}}', $ld).Replace('{{STATIC_WORKOUTS}}', $staticW).Replace('{{STATIC_EXERCISES}}', $staticE)
 $html = $html.Replace('{{FAQ_HTML}}', $fh.ToString().TrimEnd()).Replace('{{PRIVACY}}', (Read-Utf8 "$dir\elevon-privacy.html"))
 $html = $html.Replace('{{NW}}', "$NW").Replace('{{NE}}', "$NE").Replace('{{NC}}', "$NC").Replace('{{PLAY}}', $PLAY)
-$html = $html.Replace('{{WORKOUTS_JSON}}', ($raw -replace '</', '<\/'))
+# Embed a compact copy: long exercise descriptions are not shown on the page, so drop them.
+foreach ($w in $ALL) { foreach ($d in $w.days) { foreach ($e in $d.ex) { if (([string]$e.s).Length -gt 40) { $e.s = '' } } } }
+$compact = ConvertTo-Json -InputObject $ALL -Depth 10 -Compress
+$html = $html.Replace('{{WORKOUTS_JSON}}', ($compact -replace '</', '<\/'))
 if ($html -match '\{\{[A-Z_]+\}\}') { throw "Unreplaced placeholder: $($Matches[0])" }
 [IO.File]::WriteAllText("$root\elevon.html", $html, $utf8)
 "elevon.html built: $NW workouts, $NE exercises, $NC categories, $([math]::Round($html.Length/1KB)) KB"
@@ -98,14 +101,15 @@ $fsFaq = @(
   @('Mitä profiiliin tarvitaan?', "Nimi, syntymäpäivä (18+), alue, 1–6 kuvaa, lyhyt esittely ja vähintään 3 kiinnostusta. Valittavana on $NI kiinnostusta $NK kategoriassa. Lisäksi voit kertoa kielesi, elämäntilanteesi ja millaista seuraa haet."),
   @('Miten kuvat tarkistetaan?', 'Tekoäly tarkistaa jokaisen kuvan ennen kuin muut näkevät sen. Kuvissa ei saa olla alastomuutta, seksuaalista sisältöä, väkivaltaa eikä alaikäisiä.'),
   @('Voinko pitää taukoa?', 'Kyllä. Kun kytket arvonnan pois päältä, et saa uutta porukkaa ennen kuin palaat mukaan.'),
-  @('Voinko poistaa tilini?', 'Kyllä. Tilin poisto poistaa profiilisi, kuvasi ja tietosi pysyvästi.'),
+  @('Voinko poistaa tilini?', 'Kyllä. Sovelluksen asetuksista (Poista tili) profiilisi, kuvasi ja kirjautumistilisi poistetaan pysyvästi. Ilman sovellusta voit pyytää poistoa osoitteesta lenni@lewetech.info. Lisätietoja: lewetech.info/friendspin-privacy.html.'),
+  @('Mitä tietoja Friendspin kerää?', 'Google-kirjautumisen tiedot, profiilisi (nimi, syntymäpäivä, sukupuoli, alue, esittely, kuvat, kiinnostukset, kielet), suodattimet, porukat ja chat-viestit. Kuvat tarkistetaan tekoälyllä (Google Gemini). Tietoja ei myydä. Koko seloste: lewetech.info/friendspin-privacy.html.'),
   @('Milloin Friendspin julkaistaan?', 'Friendspin on tulossa pian Androidille (Google Play) ja iPhonelle (App Store). Voit pyytää ilmoituksen julkaisusta osoitteesta lenni@lewetech.info.'),
   @('Kuka tekee Friendspinin?', 'Friendspinin tekee Lewe Tech Oy, tamperelainen ohjelmistoyritys, joka tekee myös Elevon-treenisovelluksen ja HappyHuman-sovelluksen.')
 )
 $ffh = New-Object Text.StringBuilder
 foreach ($f in $fsFaq) { [void]$ffh.AppendLine("    <details><summary>$(Enc $f[0])</summary><p>$(Enc $f[1])</p></details>") }
 $fsApp = [ordered]@{ '@type'='MobileApplication'; '@id'='https://lewetech.info/friendspin.html#app'; name='Friendspin'; url='https://lewetech.info/friendspin.html';
-  image='https://lewetech.info/friendspin/icon.svg'; operatingSystem='Android, iOS'; applicationCategory='SocialNetworkingApplication'; inLanguage='fi';
+  image='https://lewetech.info/friendspin/icon.png'; operatingSystem='Android, iOS'; applicationCategory='SocialNetworkingApplication'; inLanguage='fi';
   description='Tamperelainen kaverisovellus: joka aamu klo 9 uusi 4 hengen porukka Tampereen seudulta yhteisten kiinnostusten perusteella. Friendship app for adults in Tampere, Finland: a new group of 4 every morning.';
   areaServed=@([ordered]@{ '@type'='City'; name='Tampere' }, [ordered]@{ '@type'='AdministrativeArea'; name='Pirkanmaa' });
   audience=[ordered]@{ '@type'='PeopleAudience'; suggestedMinAge=18 };
@@ -141,7 +145,7 @@ $L = New-Object Text.StringBuilder
 [void]$L.AppendLine("- Page: https://lewetech.info/elevon.html")
 [void]$L.AppendLine("- Google Play: $PLAY")
 [void]$L.AppendLine('- iPhone: coming soon to the App Store')
-[void]$L.AppendLine('- Price: free to download and use; shows ads (a short video before a workout and one ad halfway). Elevon Premium (weekly, monthly or yearly, from about EUR 1/month) removes all ads.')
+[void]$L.AppendLine('- Price: free to download and use; shows ads (a short video before a workout and one ad halfway). Elevon Premium removes all ads: EUR 0.99/month (weekly and yearly plans also available); new subscribers get the first 7 days free.')
 [void]$L.AppendLine('- No account or sign-up. Workouts, runs, meals, weight and sleep data stay on the device. Works offline.')
 [void]$L.AppendLine("- Content: $NW ready-made workouts in $NC categories, $NE different guided exercises.")
 [void]$L.AppendLine('- Features: ' + ($features -join '; '))
@@ -191,6 +195,8 @@ foreach ($f in $faq) { [void]$L.AppendLine("- Q: $($f[0])"); [void]$L.AppendLine
 foreach ($m in [regex]::Matches($fs.interests, '<summary><span>[^<]*</span> ([^<]+) <em>\d+</em></summary><p>([^<]*)</p>')) {
   [void]$L.AppendLine("- Interests – $(Plain $m.Groups[1].Value): $(Plain $m.Groups[2].Value)")
 }
+[void]$L.AppendLine('')
+[void]$L.AppendLine('- Privacy policy and account deletion: https://lewetech.info/friendspin-privacy.html (delete account: https://lewetech.info/friendspin-privacy.html#poista-tili)')
 [void]$L.AppendLine('')
 [void]$L.AppendLine('### Friendspin FAQ (Finnish)')
 foreach ($f in $fsFaq) { [void]$L.AppendLine("- K: $($f[0])"); [void]$L.AppendLine("  V: $($f[1])") }

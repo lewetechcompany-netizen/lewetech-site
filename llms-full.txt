@@ -12,13 +12,13 @@
 - Page: https://lewetech.info/elevon.html
 - Google Play: https://play.google.com/store/apps/details?id=com.mycompany.Elevon2
 - iPhone: coming soon to the App Store
-- Price: free to download and use; shows ads (a short video before a workout and one ad halfway). Elevon Premium (weekly, monthly or yearly, from about EUR 1/month) removes all ads.
+- Price: free to download and use; shows ads (a short video before a workout and one ad halfway). Elevon Premium removes all ads: EUR 0.99/month (weekly and yearly plans also available); new subscribers get the first 7 days free.
 - No account or sign-up. Workouts, runs, meals, weight and sleep data stay on the device. Works offline.
-- Content: 78 ready-made workouts in 12 categories, 204 different guided exercises.
-- Features: 78 ready-made workouts; 204 guided exercises with muscle visuals; Custom workout builder with workout history; GPS run tracking (route, distance, pace, splits, calories); Health Connect and Apple Health integration; Daily readiness score; Nutrition: calorie goals, meal plan, macros; Body weight log and trend; Sleep tracking, sleep score, sleep debt, bedtime suggestions; Elevon Coach motivator; Daily streaks, XP, levels and Skip Passes; Works offline, no account needed; Premium subscription removes ads
+- Content: 220 ready-made workouts in 20 categories, 207 different guided exercises.
+- Features: 220 ready-made workouts; 207 guided exercises with muscle visuals; Custom workout builder with workout history; GPS run tracking (route, distance, pace, splits, calories); Health Connect and Apple Health integration; Daily readiness score; Nutrition: calorie goals, meal plan, macros; Body weight log and trend; Sleep tracking, sleep score, sleep debt, bedtime suggestions; Elevon Coach motivator; Daily streaks, XP, levels and Skip Passes; Favourite programs; Progressive abs and core challenges; Works offline, no account needed; Premium subscription removes ads
 - Search any workout by name: https://lewetech.info/elevon.html?q=<name>  (e.g. ?q=5x5, ?q=yoga)
 
-### All 78 ready-made workouts in Elevon
+### All 220 ready-made workouts in Elevon
 If a workout name is in this list, it is in the Elevon app. Format: name – category, level, length, exercises.
 
 #### Programs
@@ -27,12 +27,33 @@ If a workout name is in this list, it is in the Elevon app. Format: name – cat
 - Abs – Programs, Medium, 1 day(s): Bicycle Crunch, Cable Crunch, Hanging Leg Raises, Plank, Reverse Crunch, Russian Twists
 - PHUL – Programs, Medium, 4 day(s): Barbell Bench Press, Barbell Bicep Curl, Barbell Row, Barbell Squat, Calf Raises, Close Grip Bench Press, Deadlift, Dumbbell Bicep Curl, Front Squat, Hanging Leg Raise, Incline Dumbbell Press, Lat Pulldown, Lateral Raises, Leg Curl, Leg Extension, Leg Press, Overhead Press, Romanian Deadlift, Seated Cable Row, Seated Leg Curl, Triceps Pushdown
 - LISS – Programs, Medium, 6 day(s): Elliptical Trainer, Incline Treadmill Walk, Long Walk, Rowing Machine, Stair Climber, Stationary Bike
-- Upper/Lower – Programs, Medium, 4 day(s): Barbell Bench Press, Barbell Row, Barbell Squat, Bulgarian Split Squat, Calf Raises, Deadlift, Dumbbell Bicep Curl, Dumbbell Shoulder Press, Face Pull, Hanging Leg Raises, Incline Dumbbell Press, Lat Pulldown, Lateral Raises, Leg Curl, Leg Extension, Leg Press, Overhead Press, Plank, Romanian Deadlift, Seated Cable Row, Skull Crusher, Triceps Pushdown, Walking Lunges
 - Bodyweight – Programs, Medium, 3 day(s): Back Extension, Bench Dips, Bulgarian Split Squat, Burpees, Calf Raises, Close-Grip Push-ups, Glute Bridge, Inverted Row, Lunges, Mountain Climbers, Plank, Pull-ups, Push-ups, Side Plank (left), Side Plank (right), Squat, Superman
 - Yoga – Programs, Medium, 3 day(s): Bridge Pose, Calm Breathing, Cat–Cow, Downward Dog, Extended Side Angle, Low Lunge, Open book, Pigeon Pose, Plank, Savasana, Standing Seal, Straight Angle, The Eagle, Tiger, Toe touch, Warrior 2, Warrior pose
 - Mobility – Programs, Easy, 1 day(s): 90/90 Hips, Arm Circles, Cat–Cow, Deep Squat Hold, Open Book, Rocking Ankle, World’s Greatest Stretch
 - 5X5 Workout – Programs, Hard, 2 day(s): Barbell Bench Press, Barbell Row, Barbell Squat, Overhead Press, Romanian Deadlift
 - Peach Perfect – Programs, Advanced, 1 day(s): Back Squat, Barbell Hip Thrust, Bulgarian Split Squat, Cable Glute Kickback, Glute Bridge, Romanian Deadlift, Walking Lunges
+- Upper/Lower – Programs, Medium, 4 day(s): Barbell Bench Press, Barbell Row, Barbell Squat, Bulgarian Split Squat, Calf Raises, Deadlift, Dumbbell Bicep Curl, Dumbbell Shoulder Press, Face Pull, Hanging Leg Raises, Incline Dumbbell Press, Lat Pulldown, Lateral Raises, Leg Curl, Leg Extension, Leg Press, Overhead Press, Plank, Romanian Deadlift, Seated Cable Row, Skull Crusher, Triceps Pushdown, Walking Lunges
+- 5/3/1 – Programs, Medium, 4 day(s): Ab Wheel Rollout, Back Extension, Barbell Bench Press, Barbell Squat, Calf Raises, Deadlift, Dips, Dumbbell Row, Dumbbell Shoulder Press, Face Pull, Hanging Leg Raises, Incline Dumbbell Press, Leg Curl, Leg Press, Overhead Press, Plank, Pull-Ups, Romanian Deadlift, Triceps Pushdown
+- Arnold Split – Programs, Advanced, 3 day(s): Barbell Bench Press, Barbell Bicep Curl, Barbell Row, Barbell Squat, Cable Chest Fly, Calf Raises, Crunches, Dips, Dumbbell Bicep Curl, Dumbbell Front Raise, Dumbbell Rear Delt Fly, Incline Dumbbell Press, Lat Pulldown, Lateral Raises, Leg Curl, Leg Extension, Overhead Press, Pull-Ups, Romanian Deadlift, Skull Crusher, Straight Arm Pulldown, Triceps Pushdown, Walking Lunges
+- Bro Split – Programs, Medium, 5 day(s): Barbell Bench Press, Barbell Bicep Curl, Barbell Row, Barbell Squat, Bench Dips, Cable Chest Fly, Calf Raises, Chest Press Machine, Deadlift, Dips, Dumbbell Bicep Curl, Dumbbell Rear Delt Fly, Dumbbell Shoulder Press, Face Pull, Incline Dumbbell Press, Lateral Raises, Leg Curl, Leg Extension, Leg Press, Overhead Press, Pull-Ups, Romanian Deadlift, Seated Cable Row, Skull Crusher, Straight Arm Pulldown, Triceps Pushdown
+- Starting Strength – Programs, Easy, 2 day(s): Barbell Bench Press, Barbell Row, Barbell Squat, Deadlift, Lat Pulldown, Overhead Press
+- GZCLP – Programs, Medium, 4 day(s): Barbell Bench Press, Barbell Squat, Deadlift, Dumbbell Row, Lat Pulldown, Overhead Press
+- Texas Method – Programs, Advanced, 3 day(s): Back Extension, Barbell Bench Press, Barbell Row, Barbell Squat, Deadlift, Hanging Leg Raises, Overhead Press, Pull-Ups
+- PHAT – Programs, Advanced, 5 day(s): Barbell Bench Press, Barbell Bicep Curl, Barbell Row, Barbell Squat, Cable Chest Fly, Calf Raises, Dips, Dumbbell Bicep Curl, Dumbbell Shoulder Press, Incline Dumbbell Press, Lat Pulldown, Lateral Raises, Leg Curl, Leg Extension, Leg Press, Overhead Press, Pull-Ups, Romanian Deadlift, Seated Cable Row, Skull Crusher, Triceps Pushdown, Walking Lunges
+- German Volume Training – Programs, Advanced, 3 day(s): Barbell Bench Press, Barbell Bicep Curl, Barbell Row, Barbell Squat, Calf Raises, Dips, Dumbbell Rear Delt Fly, Hanging Leg Raises, Incline Dumbbell Press, Lat Pulldown, Lateral Raises, Leg Curl
+
+#### Gym sessions
+- Leg Day – Gym sessions, Medium, 1 day(s): Barbell Squat, Calf Raises, Leg Curl, Leg Extension, Leg Press, Romanian Deadlift
+- Chest & Triceps – Gym sessions, Medium, 1 day(s): Barbell Bench Press, Cable Chest Fly, Dips, Incline Dumbbell Press, Skull Crusher, Triceps Pushdown
+- Back & Biceps – Gym sessions, Medium, 1 day(s): Barbell Bicep Curl, Barbell Row, Deadlift, Dumbbell Bicep Curl, Lat Pulldown, Pull-Ups
+- Shoulders & Abs – Gym sessions, Medium, 1 day(s): Cable Crunch, Dumbbell Rear Delt Fly, Face Pull, Hanging Leg Raises, Lateral Raises, Overhead Press
+- Big Three – Gym sessions, Advanced, 1 day(s): Barbell Bench Press, Barbell Squat, Deadlift
+- Arm Day – Gym sessions, Medium, 1 day(s): Barbell Bicep Curl, Bench Dips, Close-Grip Push-Ups, Dumbbell Bicep Curl, Skull Crusher, Triceps Pushdown
+- Full Body Gym A/B – Gym sessions, Medium, 2 day(s): Barbell Bench Press, Barbell Row, Barbell Squat, Deadlift, Hanging Leg Raises, Lat Pulldown, Lateral Raises, Overhead Press, Plank, Walking Lunges
+- Hypertrophy Upper – Gym sessions, Advanced, 1 day(s): Cable Chest Fly, Dumbbell Bicep Curl, Dumbbell Shoulder Press, Incline Dumbbell Press, Lat Pulldown, Lateral Raises, Seated Cable Row, Triceps Pushdown
+- Hypertrophy Lower – Gym sessions, Advanced, 1 day(s): Barbell Squat, Calf Raises, Leg Curl, Leg Extension, Leg Press, Romanian Deadlift, Walking Lunges
+- Strength Endurance – Gym sessions, Medium, 1 day(s): Barbell Row, Barbell Squat, Dumbbell Shoulder Press, Plank, Push-Ups, Walking Lunges
+- Deadlift Day – Gym sessions, Advanced, 1 day(s): Back Extension, Barbell Row, Deadlift, Pull-Ups, Romanian Deadlift
 
 #### Muscle groups
 - Full body – Muscle groups, Medium, 1 day(s): Bench Press, Cable Pushdown, Crunches, Dumbbell Curls, Lat Pulldown, Overhead Press, Plank, Romanian Deadlift, Squat
@@ -46,6 +67,29 @@ If a workout name is in this list, it is in the Elevon app. Format: name – cat
 - Shoulders – Muscle groups, Medium, 1 day(s): Dumbbell Front Raise, Dumbbell Rear Delt Fly, Dumbbell Shoulder Press, Face Pull, Lateral Raises, Overhead Press
 - Glutes – Muscle groups, Medium, 1 day(s): Barbell Hip Thrust, Cable Donkey Kickback, Dumbbell Goblet Bulgarian Split Squat, Glute Bridge, Romanian Deadlift, Sumo Squats
 
+#### Abs & core
+- Six Pack – Abs & core, Medium, 1 day(s): Ab Wheel Rollout, Bicycle Crunches, Cable Crunch, Hanging Leg Raises, Plank, Russian Twist
+- Core Stability – Abs & core, Easy, 1 day(s): Glute Bridge, Hollow Hold, Plank, Plank Shoulder Taps, Side Plank, Superman
+- Obliques – Abs & core, Medium, 1 day(s): Bicycle Crunches, Mountain Climbers, Plank Shoulder Taps, Russian Twist, Side Plank, Stability Ball Side Crunch
+- Lower Abs – Abs & core, Medium, 1 day(s): Hanging Leg Raises, Hollow Rock, Leg Raises, Plank, Reverse Crunch, V-Up
+- Gymnast Core – Abs & core, Advanced, 1 day(s): Dragon Flag, Hanging Leg Raises, Hollow Hold, Hollow Rock, L-Sit, V-Up
+- Abs on Fire – Abs & core, Advanced, 1 day(s): Bicycle Crunches, Crunches, Leg Raises, Mountain Climbers, Plank, Plank Shoulder Taps, Russian Twist, V-Up
+- Back Care Core – Abs & core, Easy, 1 day(s): Bridge Pose, Calm Breathing, Cat–Cow, Glute Bridge, Open Book, Side Plank, Superman
+- Gym Core – Abs & core, Medium, 1 day(s): Ab Wheel Rollout, Back Extension, Cable Crunch, Hanging Leg Raises, Russian Twist
+- 10-Minute Abs – Abs & core, Easy, 1 day(s): Bicycle Crunches, Crunches, Hollow Hold, Leg Raises, Mountain Climbers, Plank, Reverse Crunch, Russian Twist, Side Plank
+- Core Power – Abs & core, Advanced, 1 day(s): Ab Wheel Rollout, Dragon Flag, Hanging Leg Raises, Medicine Ball Overhead Throw, Side Plank
+
+#### Legs & glutes
+- Booty Builder – Legs & glutes, Medium, 1 day(s): Barbell Hip Thrust, Bulgarian Split Squat, Cable Donkey Kickback, Glute Bridge, Romanian Deadlift, Sumo Squats
+- Home Glutes – Legs & glutes, Easy, 1 day(s): Glute Bridge, Lunges, Rear Decline Bridge, Step-Ups, Sumo Squats, Wall Sit
+- Quad Burner – Legs & glutes, Advanced, 1 day(s): Barbell Squat, Jump Squats, Leg Extension, Pistol Squat, Walking Lunges, Wall Sit
+- Hamstring Focus – Legs & glutes, Medium, 1 day(s): Back Extension, Deadlift, Glute Bridge, Leg Curl, Romanian Deadlift
+- Calves & Ankles – Legs & glutes, Easy, 1 day(s): Bodyweight Calf Raises, Calf Raises, Jump Rope, Rocking Ankle, Skater Jumps
+- Toned Legs – Legs & glutes, Easy, 1 day(s): Dumbbell Goblet Bulgarian Split Squat, Dumbbell Lunges, Glute Bridge, Step-Ups, Sumo Squats, Wall Sit
+- Plyo Legs – Legs & glutes, Advanced, 1 day(s): Butt Kicks, High Knees, Hurdle Jumps, Jump Squats, Skater Jumps, Sprint
+- Glute Activation – Legs & glutes, Easy, 1 day(s): 90/90 Hips, Cable Donkey Kickback, Glute Bridge, Pigeon Pose, Step-Ups, Sumo Squats
+- Lower Body Power – Legs & glutes, Advanced, 1 day(s): Barbell Hip Thrust, Barbell Squat, Deadlift, Hurdle Jumps, Walking Lunges
+
 #### Quick full body
 - 15-Minute Full Body – Quick full body, Medium, 1 day(s): Bicycle Crunch, Jump Squats, Mountain Climbers, Plank, Push-ups, Squats
 - 30-Minute Full Body – Quick full body, Advanced, 1 day(s): Bicycle Crunch, Burpees, Jump Squats, Lunges, Mountain Climbers, Plank, Push-ups, Squats
@@ -53,21 +97,96 @@ If a workout name is in this list, it is in the Elevon app. Format: name – cat
 - 60-Minute Full Body – Quick full body, Advanced, 1 day(s): Bear Crawl, Bench Dips, Bicycle Crunch, Butt Kicks, Glute Bridge, High Knees, Jump Squats, Jumping Jacks, Lunges, Mountain Climbers, Plank, Plank Shoulder Taps, Push-ups, Russian Twist, Side Plank, Squats, Step-ups, Superman, Wall Sit
 - 10-Minute Full Body – Quick full body, Easy, 1 day(s): Bodyweight Squat, Burpee, Glute Bridge, High Knees, Jumping Jacks, Lunges, Mountain Climbers, Plank, Push-Ups, Superman
 - 20-Minute Full Body – Quick full body, Medium, 1 day(s): Bear Crawl, Bicycle Crunches, Burpee, Jump Rope, Jump Squats, Mountain Climbers, Plank Shoulder Taps, Push-Ups, Side Plank, Skater Jumps, Walking Lunges, Wall Sit
+- 7-Minute Workout – Quick full body, Easy, 1 day(s): Bench Dips, Bodyweight Squat, Crunches, High Knees, Jumping Jacks, Lunges, Plank, Plank Shoulder Taps, Push-Ups, Side Plank, Step-Ups, Wall Sit
+- 12-Minute Express – Quick full body, Medium, 1 day(s): Bicycle Crunches, Burpee, Calm Breathing, Glute Bridge, High Knees, Jump Squats, Jumping Jacks, Lunges, Mountain Climbers, Plank, Plank Shoulder Taps, Push-Ups
+- Lunch Break – Quick full body, Easy, 1 day(s): Bodyweight Squat, Inverted Row, Jumping Jacks, Plank, Push-Ups, Step-Ups
 
-#### By level
-- Beginner – By level, Easy, 3 day(s): Bicycle Crunch, Chest Press Machine, Dumbbell Bicep Curl, Dumbbell Shoulder Press, Glute Bridge, Goblet Squat, Incline Dumbbell Press, Lat Pulldown, Leg Curl, Leg Press, Plank, Pull-ups, Seated Row, Tricep Pushdown
-- Intermediate – By level, Medium, 4 day(s): Barbell Bicep Curl, Bench Press, Calf Raises, Deadlift, Dumbbell Bicep Curl, Dumbbell Shoulder Press, Face Pull, Hanging Leg Raises, Incline Dumbbell Press, Lat Pulldown, Lateral Raises, Leg Curl, Leg Press, Plank, Push-ups, Romanian Deadlift, Seated Row, Squat, Tricep Pushdown, Walking Lunges
-- Advanced – By level, Advanced, 5 day(s): Barbell Bicep Curl, Barbell Row, Bench Press, Burpees, Cable Chest Fly, Calf Raises, Deadlift, Face Pull, Front Squat, Hanging Leg Raises, Incline Dumbbell Press, Inverted Row, Lateral Raises, Leg Extension, Leg Press, Overhead Press, Pull-ups, Romanian Deadlift, Seated Row, Skullcrushers, Squat, Walking Lunges, Weighted Dips
-- Elite – By level, Advanced, 3 day(s): Agility Ladder, Barbell Bench Press, Barbell Squat, Burpee, Deadlift, Dragon Flag, Handstand Push-Ups, Hollow Rock, Hurdle Jumps, Jump Rope, L-Sit, Pistol Squat, Pull-Ups, Sprint, V-Up
+#### Home workouts
+- Home Workout – Home workouts, Easy, 4 day(s): Bicycle Crunch, Burpees, Calf Raises, Close-Grip Push-ups, Dips, Glute Bridge, Jump Squats, Jumping Jacks, Lunges, Mountain Climbers, Plank, Plank Shoulder Taps, Push-ups, Russian Twist, Squats, Superman
+- Living Room HIIT – Home workouts, Medium, 1 day(s): Bodyweight Squat, Burpee, High Knees, Jumping Jacks, Lunges, Mountain Climbers, Plank, Push-Ups
+- Apartment Friendly – Home workouts, Easy, 1 day(s): Bodyweight Squat, Glute Bridge, Lunges, Plank, Push-Ups, Side Plank, Superman
+- Home Strength – Home workouts, Medium, 1 day(s): Bench Dips, Bulgarian Split Squat, Glute Bridge, Hollow Hold, Pull-Ups, Push-Ups
+- Full Body Burn – Home workouts, Advanced, 1 day(s): Burpee, Jump Squats, Mountain Climbers, Plank, Push-Ups, Skater Jumps
+- Upper Body Home – Home workouts, Medium, 1 day(s): Bench Dips, Close-Grip Push-Ups, Inverted Row, Plank Shoulder Taps, Push-Ups, Superman
+- Lower Body Home – Home workouts, Medium, 1 day(s): Bodyweight Calf Raises, Bodyweight Squat, Glute Bridge, Lunges, Step-Ups, Sumo Squats, Wall Sit
+- Morning Kickstart – Home workouts, Easy, 1 day(s): Arm Circles, Bodyweight Squat, High Knees, Jumping Jacks, Plank, Push-Ups, Toe Touch
+- Pyramid – Home workouts, Advanced, 1 day(s): Bodyweight Squat, Burpee, Push-Ups
+- Home Cardio – Home workouts, Medium, 1 day(s): Burpee, Butt Kicks, High Knees, Jumping Jacks, Mountain Climbers, Skater Jumps
+
+#### Beginner friendly
+- Beginner – Beginner friendly, Easy, 3 day(s): Bicycle Crunch, Chest Press Machine, Dumbbell Bicep Curl, Dumbbell Shoulder Press, Glute Bridge, Goblet Squat, Incline Dumbbell Press, Lat Pulldown, Leg Curl, Leg Press, Plank, Pull-ups, Seated Row, Tricep Pushdown
+- Intermediate – Beginner friendly, Medium, 4 day(s): Barbell Bicep Curl, Bench Press, Calf Raises, Deadlift, Dumbbell Bicep Curl, Dumbbell Shoulder Press, Face Pull, Hanging Leg Raises, Incline Dumbbell Press, Lat Pulldown, Lateral Raises, Leg Curl, Leg Press, Plank, Push-ups, Romanian Deadlift, Seated Row, Squat, Tricep Pushdown, Walking Lunges
+- Advanced – Beginner friendly, Advanced, 5 day(s): Barbell Bicep Curl, Barbell Row, Bench Press, Burpees, Cable Chest Fly, Calf Raises, Deadlift, Face Pull, Front Squat, Hanging Leg Raises, Incline Dumbbell Press, Inverted Row, Lateral Raises, Leg Extension, Leg Press, Overhead Press, Pull-ups, Romanian Deadlift, Seated Row, Skullcrushers, Squat, Walking Lunges, Weighted Dips
+- Beginner Gym – Beginner friendly, Easy, 3 day(s): Bicycle Crunch, Chest Press Machine, Dumbbell Bicep Curl, Dumbbell Shoulder Press, Glute Bridge, Goblet Squat, Incline Dumbbell Press, Lat Pulldown, Leg Curl, Leg Press, Plank, Pull-ups, Seated Row, Tricep Pushdown
+- Elite – Beginner friendly, Advanced, 3 day(s): Agility Ladder, Barbell Bench Press, Barbell Squat, Burpee, Deadlift, Dragon Flag, Handstand Push-Ups, Hollow Rock, Hurdle Jumps, Jump Rope, L-Sit, Pistol Squat, Pull-Ups, Sprint, V-Up
+- First Workout – Beginner friendly, Easy, 1 day(s): Bodyweight Squat, Glute Bridge, Long Walk, Plank, Push-Ups
+- Gym First Day – Beginner friendly, Easy, 1 day(s): Chest Press Machine, Lat Pulldown, Leg Press, Plank, Seated Cable Row, Treadmill Walk
+- Push-Up Progression – Beginner friendly, Easy, 1 day(s): Bench Dips, Close-Grip Push-Ups, Plank, Plank Shoulder Taps, Push-Ups
+- Pull-Up Progression – Beginner friendly, Medium, 1 day(s): Hollow Hold, Inverted Row, Lat Pulldown, Pull-Ups, Straight Arm Pulldown
+- Squat School – Beginner friendly, Easy, 1 day(s): Bodyweight Squat, Deep Squat Hold, Glute Bridge, Rocking Ankle, Sumo Squats, Wall Sit
+- Beginner Cardio – Beginner friendly, Easy, 1 day(s): Calm Breathing, Elliptical Trainer, Stationary Bike, Treadmill Walk
+- Bodyweight Basics – Beginner friendly, Easy, 1 day(s): Arm Circles, Bodyweight Squat, Glute Bridge, Lunges, Plank, Push-Ups, Superman
+- Core Foundations – Beginner friendly, Easy, 1 day(s): Cat–Cow, Crunches, Hollow Hold, Plank, Reverse Crunch, Side Plank, Superman
+- Better Posture – Beginner friendly, Easy, 1 day(s): Calm Breathing, Cat–Cow, Downward Dog, Glute Bridge, Open Book, Plank, Superman
+- 20-Minute Starter – Beginner friendly, Easy, 1 day(s): Bodyweight Calf Raises, Bodyweight Squat, Calm Breathing, Glute Bridge, Jumping Jacks, Plank, Push-Ups, Step-Ups
+- First Week – Beginner friendly, Easy, 3 day(s): Bodyweight Squat, Calm Breathing, Cat–Cow, Crunches, Deep Squat Hold, Glute Bridge, Jumping Jacks, Plank, Push-Ups, Savasana, Stationary Bike, Superman, Treadmill Walk, World’s Greatest Stretch
 
 #### Goals & challenges
 - 30-Day Challenge – Goals & challenges, Advanced, 4 weeks, 5 day(s): Bear Crawl, Bicep Curl, Bicycle Crunch, Burpees, Calf Raises, Glute Bridge, High Knees, Jump Squats, Jumping Jacks, Lunges, Mountain Climbers, Plank, Plank Shoulder Taps, Pull-ups, Push-ups, Romanian Deadlift, Russian Twist, Shoulder Press, Squats, Tricep Dips
-- Beginner Gym – Goals & challenges, Easy, 3 day(s): Bicycle Crunch, Chest Press Machine, Dumbbell Bicep Curl, Dumbbell Shoulder Press, Glute Bridge, Goblet Squat, Incline Dumbbell Press, Lat Pulldown, Leg Curl, Leg Press, Plank, Pull-ups, Seated Row, Tricep Pushdown
 - 6-Week Fat Loss – Goals & challenges, Medium, 6 weeks, 5 day(s): Bench Press, Bicep Curl, Bicycle Crunch, Calf Raises, Cardio, Glute Bridge, Lat Pulldown, Leg Curl, Leg Press, Light Cardio, Lunges, Mountain Climbers, Plank, Push-ups, Romanian Deadlift, Seated Row, Shoulder Press, Squats, Tricep Pushdown
 - Muscle Gain – Goals & challenges, Medium, 4 day(s): Barbell Bicep Curl, Barbell Row, Bench Press, Cable Chest Fly, Calf Raises, Dumbbell Bicep Curl, face pull, Hanging Leg Raises, Incline Dumbbell Press, Lat Pulldown, Lateral Raises, Leg Extension, Leg Press, Plank, Romanian Deadlift, Seated Row, Shoulder Press, skull crusher, Squat, Tricep Pushdown
-- Home Workout – Goals & challenges, Easy, 4 day(s): Bicycle Crunch, Burpees, Calf Raises, Close-Grip Push-ups, Dips, Glute Bridge, Jump Squats, Jumping Jacks, Lunges, Mountain Climbers, Plank, Plank Shoulder Taps, Push-ups, Russian Twist, Squats, Superman
+- 30 Days Abs Challenge – Goals & challenges, Medium, 4 weeks, 4 day(s): Ab Wheel Rollout, Crunches, Dragon Flags, Hanging Leg Raises, Hollow Rock, Leg Raises, L-sit, Mountain Climbers, Plank, Russian Twists, V-ups
 - 8-Week Strength – Goals & challenges, Medium, 8 weeks, 3 day(s): Back Extension, Barbell Bench Press, Barbell Row, Barbell Squat, Deadlift, Hanging Leg Raises, Incline Dumbbell Press, Overhead Press, Plank, Pull-Ups, Romanian Deadlift, Seated Cable Row
 - 4-Week Toning – Goals & challenges, Easy, 4 weeks, 4 day(s): Bench Dips, Bicycle Crunches, Bodyweight Calf Raises, Bodyweight Squat, Crunches, Dumbbell Bicep Curl, Dumbbell Front Raise, Dumbbell Goblet Bulgarian Split Squat, Dumbbell Lunges, Dumbbell Row, Dumbbell Shoulder Press, Elliptical Trainer, Glute Bridge, High Knees, Incline Dumbbell Press, Jumping Jacks, Lat Pulldown, Mountain Climbers, Plank, Push-Ups, Russian Twist, Side Plank, Step-Ups, Triceps Pushdown, Wall Sit
+- 100 Burpees – Goals & challenges, Advanced, 1 day(s): Arm Circles, Burpee, Calm Breathing, Jumping Jacks
+- Plank Challenge – Goals & challenges, Medium, 1 day(s): Hollow Hold, Plank, Plank Shoulder Taps, Side Plank
+- 1000 Rep Challenge – Goals & challenges, Advanced, 1 day(s): Bicycle Crunches, Bodyweight Squat, Burpee, Crunches, Glute Bridge, Jump Squats, Jumping Jacks, Leg Raises, Lunges, Mountain Climbers, Push-Ups
+- Ladder Challenge – Goals & challenges, Advanced, 1 day(s): Bodyweight Squat, Pull-Ups, Push-Ups
+- Weekend Warrior – Goals & challenges, Advanced, 2 day(s): Burpee, Deadlift, Jump Squats, Mountain Climbers, Plank, Pull-Ups, Push-Ups, Rowing Machine, Running, Walking Lunges
+
+#### Hero WODs
+- Murph – Hero WODs, Advanced, 1 day(s): Bodyweight Squat, Pull-Ups, Push-Ups, Running
+- Cindy – Hero WODs, Advanced, 1 day(s): Arm Circles, Bodyweight Squat, Jumping Jacks, Pull-Ups, Push-Ups
+- Barbara – Hero WODs, Advanced, 1 day(s): Bodyweight Squat, Calm Breathing, Crunches, Pull-Ups, Push-Ups
+- Spartan 300 – Hero WODs, Advanced, 1 day(s): Deadlift, Dumbbell Shoulder Press, Jump Squats, Leg Raises, Pull-Ups, Push-Ups
+- Filthy Fifty – Hero WODs, Advanced, 1 day(s): Back Extension, Burpee, Hanging Leg Raises, Jump Rope, Jump Squats, Medicine Ball Overhead Throw, Overhead Press, Pull-Ups, Walking Lunges
+- Angie – Hero WODs, Advanced, 1 day(s): Bodyweight Squat, Crunches, Pull-Ups, Push-Ups
+- Chelsea – Hero WODs, Advanced, 1 day(s): Arm Circles, Bodyweight Squat, Jumping Jacks, Pull-Ups, Push-Ups
+
+#### Running
+- Mood Run – Running, Intermediate, 1 day(s): Treadmill run
+- Couch to 5K – Running, Easy, 5 day(s): Long Walk, Running
+- Runner's Stretch – Running, Easy, 1 day(s): 90/90 Hips, Bridge Pose, Calm Breathing, Low Lunge, Pigeon Pose, Rocking Ankle, Toe Touch, World’s Greatest Stretch
+- 5K Speed – Running, Medium, 1 day(s): Long Walk, Running, Sprint
+- Runner Strength – Running, Medium, 1 day(s): Bodyweight Calf Raises, Bulgarian Split Squat, Glute Bridge, Romanian Deadlift, Side Plank, Step-Ups
+- Long Run – Running, Medium, 1 day(s): Low Lunge, Pigeon Pose, Running, Toe Touch
+- Hill Power – Running, Advanced, 1 day(s): Jump Squats, Running, Stair Climber, Step-Ups
+- Recovery Run – Running, Easy, 1 day(s): 90/90 Hips, Calm Breathing, Pigeon Pose, Rocking Ankle, Running
+- Run Warm-Up – Running, Easy, 1 day(s): Butt Kicks, High Knees, Jumping Jacks, Rocking Ankle, Walking Lunges, World’s Greatest Stretch
+- Tempo Run – Running, Medium, 1 day(s): Long Walk, Running
+- 10K Builder – Running, Medium, 3 day(s): Pigeon Pose, Running, Sprint, Toe Touch
+- Half Marathon Prep – Running, Advanced, 3 day(s): Calm Breathing, Low Lunge, Pigeon Pose, Running, Toe Touch
+- Runner Core – Running, Easy, 1 day(s): Bicycle Crunches, Glute Bridge, Mountain Climbers, Plank, Side Plank, Superman
+
+#### Cardio & fat burn
+- Energy Ride – Cardio & fat burn, Intermediate, 1 day(s): Stationary Bike
+- Fresh Air Walk – Cardio & fat burn, Beginner, 1 day(s): Long Walk
+- Rowing Reset – Cardio & fat burn, Intermediate, 1 day(s): Calm Breathing, Rowing Machine
+- Climb & Clear – Cardio & fat burn, Intermediate, 1 day(s): Calm Breathing, Stair Climber, Treadmill Walk
+- Tabata – Cardio & fat burn, Medium, 1 day(s): Burpee, High Knees, Jump Squats, Jumping Jacks, Mountain Climbers, Push-Ups
+- Zone 2 – Cardio & fat burn, Easy, 3 day(s): Calm Breathing, Elliptical Trainer, Long Walk, Rowing Machine, Stationary Bike
+- 12-3-30 Walk – Cardio & fat burn, Easy, 1 day(s): Low Lunge, Rocking Ankle, Toe Touch, Treadmill Walk
+- Treadmill HIIT – Cardio & fat burn, Medium, 1 day(s): Running, Treadmill Walk
+- Gentle Cardio – Cardio & fat burn, Easy, 1 day(s): Arm Circles, Calm Breathing, Elliptical Trainer, Long Walk, Toe Touch
+- Fat Burn HIIT – Cardio & fat burn, Medium, 1 day(s): Burpee, Butt Kicks, High Knees, Jump Squats, Jumping Jacks, Mountain Climbers, Plank Shoulder Taps, Skater Jumps
+- Step Booster – Cardio & fat burn, Easy, 1 day(s): Long Walk, Stair Climber
+- Metabolic Circuit – Cardio & fat burn, Advanced, 1 day(s): Burpee, Jump Rope, Jump Squats, Mountain Climbers, Push-Ups, Walking Lunges
+- Rower Intervals – Cardio & fat burn, Medium, 1 day(s): Calm Breathing, Rowing Machine
+- Bike Intervals – Cardio & fat burn, Medium, 1 day(s): Stationary Bike
+- Jump & Burn – Cardio & fat burn, Advanced, 1 day(s): Hurdle Jumps, Jump Rope, Jump Squats, Jumping Jacks, Skater Jumps
+- Sweat 15 – Cardio & fat burn, Medium, 1 day(s): Bicycle Crunches, Bodyweight Squat, Burpee, Calm Breathing, High Knees, Jump Rope, Jumping Jacks, Lunges, Mountain Climbers, Plank, Push-Ups, Skater Jumps
+- Calorie Crusher – Cardio & fat burn, Advanced, 1 day(s): Burpee, Jump Squats, Rowing Machine, Sprint, Stair Climber
+- Low Impact Burn – Cardio & fat burn, Easy, 1 day(s): Bodyweight Squat, Elliptical Trainer, Glute Bridge, Long Walk, Plank, Step-Ups
 
 #### Yoga & mobility
 - Full Flow – Yoga & mobility, Beginner, 1 day(s): Cat–Cow, Downward Dog, Low Lunge, Pigeon Pose, Savasana, Toe Touch
@@ -78,28 +197,46 @@ If a workout name is in this list, it is in the Elevon app. Format: name – cat
 - Morning Flow – Yoga & mobility, Beginner, 1 day(s): Arm Circles, Calm Breathing, Cat–Cow, Downward Dog, Low Lunge, Toe Touch, Warrior Pose, World’s Greatest Stretch
 - Desk Reset – Yoga & mobility, Beginner, 1 day(s): Arm Circles, Calm Breathing, Cat–Cow, Deep Squat Hold, Open Book, Standing Seal, The Eagle, Toe Touch
 - Shoulder Release – Yoga & mobility, Intermediate, 1 day(s): Arm Circles, Downward Dog, Extended Side Angle, Open Book, Savasana, Standing Seal, The Eagle, Tiger
+- Calm Flow – Yoga & mobility, Beginner, 1 day(s): Bridge Pose, Calm Breathing, Cat–Cow, Pigeon Pose, Savasana, Straight Angle
+- Sun Salutation – Yoga & mobility, Easy, 1 day(s): Calm Breathing, Downward Dog, Extended Side Angle, Low Lunge, Savasana, Toe Touch, Warrior 2, Warrior Pose
+- Daily Mobility – Yoga & mobility, Easy, 1 day(s): 90/90 Hips, Arm Circles, Calm Breathing, Cat–Cow, Open Book, Rocking Ankle, Toe Touch
+- Posture & Back – Yoga & mobility, Easy, 1 day(s): Back Extension, Bridge Pose, Calm Breathing, Cat–Cow, Face Pull, Open Book, Superman
+- Gentle Yoga – Yoga & mobility, Easy, 1 day(s): Bridge Pose, Calm Breathing, Cat–Cow, Extended Side Angle, Savasana, Warrior 2, Warrior Pose
+- Hamstring Stretch – Yoga & mobility, Easy, 1 day(s): Bridge Pose, Calm Breathing, Downward Dog, Low Lunge, Straight Angle, Toe Touch
+- Full Body Stretch – Yoga & mobility, Easy, 1 day(s): Arm Circles, Cat–Cow, Downward Dog, Low Lunge, Open Book, Pigeon Pose, Savasana, Toe Touch
+- Cooldown – Yoga & mobility, Easy, 1 day(s): Calm Breathing, Low Lunge, Open Book, Pigeon Pose, Savasana, Toe Touch
+- Knee Care – Yoga & mobility, Easy, 1 day(s): Bodyweight Calf Raises, Deep Squat Hold, Glute Bridge, Rocking Ankle, Step-Ups, Wall Sit
+- Yoga Strength – Yoga & mobility, Medium, 1 day(s): Bridge Pose, Extended Side Angle, Plank, Standing Seal, The Eagle, Tiger, Warrior 2, Warrior Pose
+- Splits Progress – Yoga & mobility, Medium, 1 day(s): 90/90 Hips, Low Lunge, Pigeon Pose, Straight Angle, Toe Touch
+- Spine Mobility – Yoga & mobility, Easy, 1 day(s): Arm Circles, Calm Breathing, Cat–Cow, Open Book, Superman, World’s Greatest Stretch
+- Mobility Flow 20 – Yoga & mobility, Medium, 1 day(s): 90/90 Hips, Calm Breathing, Cat–Cow, Deep Squat Hold, Downward Dog, Open Book, Pigeon Pose, Rocking Ankle, Toe Touch, World’s Greatest Stretch
+- Breathwork – Yoga & mobility, Easy, 1 day(s): Calm Breathing, Cat–Cow, Savasana
+- Active Recovery – Yoga & mobility, Easy, 1 day(s): Calm Breathing, Cat–Cow, Pigeon Pose, Stationary Bike, World’s Greatest Stretch
 
-#### Cardio
-- Mood Run – Cardio, Intermediate, 1 day(s): Treadmill run
-- Energy Ride – Cardio, Intermediate, 1 day(s): Stationary Bike
-- Fresh Air Walk – Cardio, Beginner, 1 day(s): Long Walk
-- Calm Flow – Cardio, Beginner, 1 day(s): Bridge Pose, Calm Breathing, Cat–Cow, Pigeon Pose, Savasana, Straight Angle
-- Rowing Reset – Cardio, Intermediate, 1 day(s): Calm Breathing, Rowing Machine
-- Climb & Clear – Cardio, Intermediate, 1 day(s): Calm Breathing, Stair Climber, Treadmill Walk
+#### Gentle & everyday
+- Longevity – Gentle & everyday, Medium, 4 day(s): Deadlift, Jump Rope, Light Walk, Pull-ups, Push-ups, Sprints, Squat, Stretching
+- Balance & Stability – Gentle & everyday, Easy, 1 day(s): Arm Circles, Bodyweight Calf Raises, Calm Breathing, Glute Bridge, Side Plank, Step-Ups, The Eagle, Warrior Pose
+- Joint Friendly – Gentle & everyday, Easy, 1 day(s): Bodyweight Squat, Cat–Cow, Glute Bridge, Open Book, Stationary Bike, Superman, Wall Sit
+- Strong Bones – Gentle & everyday, Easy, 1 day(s): Bodyweight Calf Raises, Bodyweight Squat, Glute Bridge, Long Walk, Push-Ups, Step-Ups, Superman
+- Walk & Strength – Gentle & everyday, Easy, 1 day(s): Bodyweight Squat, Glute Bridge, Long Walk, Step-Ups
+- Everyday Strength – Gentle & everyday, Easy, 1 day(s): Dumbbell Bicep Curl, Dumbbell Lunges, Dumbbell Row, Dumbbell Shoulder Press, Leg Press, Seated Cable Row
+- Steady Steps – Gentle & everyday, Easy, 1 day(s): Bodyweight Calf Raises, Long Walk, Side Plank, Step-Ups, The Eagle, Walking Lunges, Warrior Pose
 
 #### Sport & performance
 - Bodybuilding – Sport & performance, Advanced, 5 day(s): Barbell Curl, Bench Press, Cable Crossover, Calf Raises, Crunches, Dips, Dumbbell Lateral Raise, Front Raise, Front Squat, Hammer Curl, Hanging Leg Raises, Incline Dumbbell Press, Lateral Raise, Leg Curl, Leg Extension, Leg Press, Lunges, One-arm Dumbbell Row, Overhead Press, Pull-ups (wide grip), Push Press, Rear Delt Fly, Seated Cable Row, Squat, Triceps Pushdown
 - Strength/Football – Sport & performance, Advanced, 7 day(s): 20 m Sprints, Agility Ladder, Ball Control Circuits, Bench Press, Bounding Lunges, Cable Row, Cone Drill, Deadlift, Game-Scenario Drills, Game-style Training, Jump Squat, Light Walk, Overhead Press, Plank, Russian Twists, Shooting Practice, Sprints, Squat, Stretching, Stretching / Mobility, Swimming
-- Strength/Running – Sport & performance, Advanced, 6 day(s): Acceleration Runs, Back Extensions, Block Starts , Broken-distance Runs, Crunches, Deadlift, Hurdle Jumps, Jump Squat, Lunges, Max-Effort Sprints, Single-leg Bounds, Squat, Stretching, Mobility, Massage, Technique Runs
+- Strength/Running – Sport & performance, Advanced, 6 day(s): Acceleration Runs, Back Extensions, Block Starts, Broken-distance Runs, Crunches, Deadlift, Hurdle Jumps, Jump Squat, Lunges, Max-Effort Sprints, Single-leg Bounds, Squat, Stretching, Mobility, Massage, Technique Runs
 - Boxing Conditioning – Sport & performance, Advanced, 6 day(s): Back Extensions, Crunches, Fight-prep Sparring, Heavy Bag, Jump Rope, Light Jog, Morning Run, Push-ups, Shadowboxing, Speed Bag, Squats, Stretching, Tactics Work with Coach, Technical Sparring
 - Strength/Basketball – Sport & performance, Advanced, 7 day(s): 1-on-1 Drills, Agility Ladder, Bench Press, Cable Row, Calf Raises, Change-of-direction Drills, Full-court Sprints, Game, Jump Squat, Lunges, Overhead Press, Pull-ups, Shooting Drills, Squat, Stretching + Light Activity, Team Practice
 - Speed & Agility – Sport & performance, Advanced, 3 day(s): Agility Ladder, Barbell Hip Thrust, Barbell Squat, Bear Crawl, Bulgarian Split Squat, Butt Kicks, Calf Raises, Cone Drill, High Knees, Hurdle Jumps, Jump Rope, Jump Squats, Plank, Romanian Deadlift, Skater Jumps, Sprint
 - Powerbuilding – Sport & performance, Advanced, 4 day(s): Barbell Bench Press, Barbell Bicep Curl, Barbell Row, Barbell Squat, Cable Chest Fly, Calf Raises, Deadlift, Dips, Dumbbell Rear Delt Fly, Dumbbell Shoulder Press, Face Pull, Incline Dumbbell Press, Lat Pulldown, Lateral Raises, Leg Curl, Leg Extension, Leg Press, Overhead Press, Skull Crusher, Triceps Pushdown
+- Strength/Skiing – Sport & performance, Medium, 2 day(s): Barbell Squat, Bulgarian Split Squat, Dumbbell Lunges, Hollow Hold, Jump Squats, Romanian Deadlift, Russian Twist, Side Plank, Skater Jumps, Step-Ups, Wall Sit
+- Strength/Hockey – Sport & performance, Medium, 2 day(s): Agility Ladder, Barbell Squat, Bulgarian Split Squat, Cone Drill, Deadlift, Dumbbell Row, Medicine Ball Overhead Throw, Plank Shoulder Taps, Russian Twist, Side Plank, Skater Jumps, Sprint
+- Strength/Tennis – Sport & performance, Medium, 2 day(s): Agility Ladder, Cone Drill, Dumbbell Lunges, Dumbbell Rear Delt Fly, Dumbbell Row, Face Pull, Lateral Raises, Medicine Ball Overhead Throw, Russian Twist, Side Plank, Skater Jumps, Step-Ups
+- Hiking Prep – Sport & performance, Medium, 1 day(s): Back Extension, Bodyweight Calf Raises, Side Plank, Stair Climber, Step-Ups, Walking Lunges, Wall Sit
 
 #### Calisthenics & 5-minute
 - Calisthenics – Calisthenics & 5-minute, Advanced, 6 day(s): Air Squats, Burpees, Dips, Dragon Flags, Handstand Hold, Handstand Push-ups, Hollow Rocks, Inverted Rows, Leg Raises, L-sit, Mountain Climbers, Pistol Squats, Plank, Pull-ups, Push-ups, Sit-ups, Toes-to-Bar, V-ups
-- 30 Days Abs Challenge – Calisthenics & 5-minute, Medium, 4 weeks, 4 day(s): Ab Wheel Rollout, Crunches, Dragon Flags, Hanging Leg Raises, Hollow Rock, Leg Raises, L-sit, Mountain Climbers, Plank, Russian Twists, V-ups
-- Longevity – Calisthenics & 5-minute, Medium, 4 day(s): Deadlift, Jump Rope, Light Walk, Pull-ups, Push-ups, Sprints, Squat, Stretching
 - 5 min core – Calisthenics & 5-minute, Easy, 1 day(s): Crunches, Mountain Climbers, Plank, Russian Twists, V-ups
 - 5 min full body – Calisthenics & 5-minute, Easy, 1 day(s): Air Squats, Burpees, Mountain Climbers, Plank, Push-ups
 - 5 min energy boost – Calisthenics & 5-minute, Easy, 1 day(s): Air Squats, Burpees, Jump Rope, Jump Squats, Mountain Climbers
@@ -112,33 +249,54 @@ If a workout name is in this list, it is in the Elevon app. Format: name – cat
 - Machines Only – Equipment, Easy, 2 day(s): Cable Chest Fly, Cable Crunch, Chest Press Machine, Lat Pulldown, Leg Curl, Leg Extension, Leg Press, Seated Cable Row, Straight Arm Pulldown, Triceps Pushdown
 - Cable Burn – Equipment, Medium, 1 day(s): Cable Chest Fly, Cable Crunch, Cable Donkey Kickback, Face Pull, Seated Cable Row, Straight Arm Pulldown, Triceps Pushdown
 - No Equipment – Equipment, Easy, 3 day(s): Bear Crawl, Bicycle Crunches, Bodyweight Squat, Burpee, Close-Grip Push-Ups, Glute Bridge, High Knees, Jumping Jacks, Lunges, Mountain Climbers, Plank, Push-Ups, Reverse Crunch, Side Plank, Skater Jumps, Step-Ups, Superman, Swimmers, Wall Sit
+- Partner Power – Equipment, Medium, 1 day(s): Boxing Left Uppercut (Partner), Boxing Right Hook (Partner), Medicine Ball Overhead Throw, Medicine Ball Partner Pass, Medicine Ball Partner Throw, Plank Shoulder Taps
+- Cardio Machines – Equipment, Medium, 1 day(s): Elliptical Trainer, Rowing Machine, Stair Climber, Stationary Bike
+- Jump Rope – Equipment, Medium, 1 day(s): Bodyweight Squat, Jump Rope, Plank, Push-Ups
+- Pull-Up Bar – Equipment, Advanced, 1 day(s): Hanging Leg Raises, Hollow Hold, Inverted Row, L-Sit, Pull-Ups, Push-Ups
+- Medicine Ball – Equipment, Medium, 1 day(s): Burpee, Jump Squats, Medicine Ball Overhead Throw, Medicine Ball Partner Pass, Russian Twist, Stability Ball Side Crunch
 
-#### Boxing
-- Boxing Basics – Boxing, Easy, 2 day(s): Boxing Right Cross, Boxing Right Hook, Boxing Right Uppercut, High Knees, Jump Rope, Plank, Russian Twist, Side Plank
-- Heavy Bag – Boxing, Medium, 1 day(s): Boxing Right Cross, Boxing Right Uppercut, Burpee, Heavy Bag Right Hook, Hollow Hold, Jump Rope, Mountain Climbers
-- Partner Power – Boxing, Medium, 1 day(s): Boxing Left Uppercut (Partner), Boxing Right Hook (Partner), Medicine Ball Overhead Throw, Medicine Ball Partner Pass, Medicine Ball Partner Throw, Plank Shoulder Taps
-- Fight Cardio – Boxing, Advanced, 1 day(s): Bicycle Crunches, Boxing Right Cross, Boxing Right Hook, Boxing Right Uppercut, Burpee, Jump Rope, Medicine Ball Overhead Throw, Mountain Climbers, Skater Jumps
+#### Travel & outdoors
+- Hotel Room – Travel & outdoors, Medium, 1 day(s): Bench Dips, Bodyweight Squat, Burpee, Glute Bridge, Jumping Jacks, Lunges, Mountain Climbers, Plank, Push-Ups
+- Jet Lag Reset – Travel & outdoors, Easy, 1 day(s): Arm Circles, Calm Breathing, Cat–Cow, Downward Dog, Long Walk, Open Book, Pigeon Pose, World’s Greatest Stretch
+- Beach Workout – Travel & outdoors, Medium, 1 day(s): Bear Crawl, Jump Squats, Long Walk, Plank, Push-Ups, Running, Skater Jumps, Sprint
+- Airport Stretch – Travel & outdoors, Easy, 1 day(s): Arm Circles, Calm Breathing, Cat–Cow, Low Lunge, Open Book, Rocking Ankle, Toe Touch
+- Park Workout – Travel & outdoors, Medium, 1 day(s): Bench Dips, Inverted Row, Plank, Pull-Ups, Running, Sprint, Step-Ups, Walking Lunges
+- Stair Workout – Travel & outdoors, Medium, 1 day(s): Bodyweight Calf Raises, Bulgarian Split Squat, Push-Ups, Stair Climber, Step-Ups, Wall Sit
+- Road Trip Reset – Travel & outdoors, Easy, 1 day(s): Calm Breathing, Cat–Cow, Deep Squat Hold, Glute Bridge, Long Walk, Pigeon Pose, World’s Greatest Stretch
+- Travel HIIT – Travel & outdoors, Advanced, 1 day(s): Burpee, High Knees, Jump Squats, Mountain Climbers, Plank Shoulder Taps, Skater Jumps
+- Weekend Away – Travel & outdoors, Medium, 2 day(s): Bench Dips, Bodyweight Calf Raises, Bodyweight Squat, Glute Bridge, Inverted Row, Lunges, Plank Shoulder Taps, Push-Ups, Superman, Wall Sit
+
+#### Boxing & martial arts
+- Boxing Basics – Boxing & martial arts, Easy, 2 day(s): Boxing Right Cross, Boxing Right Hook, Boxing Right Uppercut, High Knees, Jump Rope, Plank, Russian Twist, Side Plank
+- Heavy Bag – Boxing & martial arts, Medium, 1 day(s): Boxing Right Cross, Boxing Right Uppercut, Burpee, Heavy Bag Right Hook, Hollow Hold, Jump Rope, Mountain Climbers
+- Fight Cardio – Boxing & martial arts, Advanced, 1 day(s): Bicycle Crunches, Boxing Right Cross, Boxing Right Hook, Boxing Right Uppercut, Burpee, Jump Rope, Medicine Ball Overhead Throw, Mountain Climbers, Skater Jumps
+- Boxer Strength – Boxing & martial arts, Medium, 1 day(s): Jump Rope, Jump Squats, Medicine Ball Overhead Throw, Plank, Pull-Ups, Push-Ups, Russian Twist
+- Shadow Boxing – Boxing & martial arts, Easy, 1 day(s): Arm Circles, Boxing Right Cross, Boxing Right Hook, Boxing Right Uppercut, Calm Breathing, High Knees, Jump Rope
+- Footwork – Boxing & martial arts, Medium, 1 day(s): Agility Ladder, Boxing Right Cross, Boxing Right Hook, Cone Drill, High Knees, Jump Rope, Skater Jumps
+- Fighter Core – Boxing & martial arts, Medium, 1 day(s): Bicycle Crunches, Hollow Rock, Medicine Ball Overhead Throw, Russian Twist, Side Plank, Stability Ball Side Crunch, V-Up
+- MMA Conditioning – Boxing & martial arts, Advanced, 1 day(s): Bear Crawl, Burpee, Heavy Bag Right Hook, Jump Rope, Jump Squats, Mountain Climbers, Plank Shoulder Taps, Sprint
+- Boxing HIIT – Boxing & martial arts, Advanced, 1 day(s): Boxing Right Cross, Boxing Right Hook, Boxing Right Uppercut, Burpee, Heavy Bag Right Hook, High Knees, Jump Rope, Mountain Climbers, Plank
 
 #### Skills
 - Handstand – Skills, Advanced, 2 day(s): Bear Crawl, Handstand Hold, Handstand Push-Ups, Hollow Hold, Hollow Rock, L-Sit, Overhead Press, Plank, Plank Shoulder Taps
 - Bodyweight Skills – Skills, Advanced, 2 day(s): Dips, Dragon Flag, Handstand Push-Ups, Hanging Leg Raises, Hollow Rock, Inverted Row, L-Sit, Pistol Squat, Pull-Ups, V-Up
 
-### All 204 exercises in Elevon
-1-on-1 Drills, 20 m Sprints, 90/90 Hips, Ab Wheel Rollout, Acceleration Runs, Agility Ladder, Air Squats, Alternating Lunges, Arm Circles, Back Extension, Back Extensions, Back Squat, Ball Control Circuits, Barbell Bench Press, Barbell Bicep Curl, Barbell Curl, Barbell Hip Thrust, Barbell Row, Barbell Squat, Bear Crawl, Bench Dips, Bench Press, Bicep Curl, Bicycle Crunch, Bicycle Crunches, Block Starts, Bodyweight Calf Raises, Bodyweight Squat, Bounding Lunges, Boxing Left Uppercut (Partner), Boxing Right Cross, Boxing Right Hook, Boxing Right Hook (Partner), Boxing Right Uppercut, Bridge Pose, Broken-distance Runs, Bulgarian Split Squat, Burpee, Burpees, Butt Kicks, Cable Chest Fly, Cable Crossover, Cable Crunch, Cable Donkey Kickback, Cable Glute Kickback, Cable Pushdown, Cable Row, Calf Raises, Calm Breathing, Cardio, Cat–Cow, Change-of-direction Drills, Chest Press Machine, Close Grip Bench Press, Close-Grip Push-ups, Cone Drill, Crunches, Deadlift, Deep Squat Hold, Dips, Downward Dog, Dragon Flag, Dragon Flags, Dumbbell Bicep Curl, Dumbbell Curl, Dumbbell Curls, Dumbbell Front Raise, Dumbbell Goblet Bulgarian Split Squat, Dumbbell Lateral Raise, Dumbbell Lunges, Dumbbell Rear Delt Fly, Dumbbell Row, Dumbbell Shoulder Press, Elliptical Trainer, Extended Side Angle, Face Pull, Fight-prep Sparring, Front Raise, Front Squat, Full-court Sprints, Game, Game-Scenario Drills, Game-style Training, Glute Bridge, Goblet Squat, Hammer Curl, Hamstring Curl, Handstand Hold, Handstand Push-Ups, Hanging Leg Raise, Hanging Leg Raises, Heavy Bag, Heavy Bag Right Hook, High Knees, Hollow Hold, Hollow Rock, Hollow Rocks, Hurdle Jumps, Incline Dumbbell Bench Press, Incline Dumbbell Press, Incline Treadmill Walk, Inverted Row, Inverted Rows, Jump Rope, Jump Squat, Jump Squats, Jumping Jacks, Lat Pulldown, Lateral Raise, Lateral Raises, Leg Curl, Leg Extension, Leg Press, Leg Raises, Light Cardio, Light Jog, Light Walk, Long Walk, Low Lunge, L-Sit, Lunges, Max-Effort Sprints, Medicine Ball Overhead Throw, Medicine Ball Partner Pass, Medicine Ball Partner Throw, Morning Run, Mountain Climbers, One-arm Dumbbell Row, Open book, Overhead Press, Pigeon Pose, Pistol Squat, Pistol Squats, Plank, Plank Shoulder Taps, Pull-ups, Pull-ups (wide grip), Push Press, Push-Ups, Rear Delt Fly, Reverse Crunch, Rocking Ankle, Romanian Deadlift, Rowing Machine, Russian Twist, Russian Twists, Savasana, Seated Cable Row, Seated Leg Curl, Seated Row, Shadowboxing, Shooting Drills, Shooting Practice, Shoulder Press, Side Plank, Side Plank (left), Side Plank (right), Single-leg Bounds, Sit-ups, Skater Jumps, Skull Crusher, Skull Crushers, Skullcrushers, Speed Bag, Sprint, Sprints, Squat, Squats, Stair Climber, Standing Calf Raise, Standing Seal, Stationary Bike, Step-ups, Straight Angle, Straight Arm Pulldown, Stretching, Stretching / Mobility, Stretching + Light Activity, Stretching, Mobility, Massage, Sumo Squats, Superman, Swimmers, Swimming, Tactics Work with Coach, Team Practice, Technical Sparring, Technique Runs, The Eagle, Tiger, Toe touch, Toes-to-Bar, Treadmill run, Treadmill Walk, Tricep Dips, Tricep Pushdown, Triceps Pushdown, V-Up, V-ups, Walking Lunges, Wall Sit, Warrior 2, Warrior pose, Weighted Dips, World’s Greatest Stretch
+### All 207 exercises in Elevon
+1-on-1 Drills, 20 m Sprints, 90/90 Hips, Ab Wheel Rollout, Acceleration Runs, Agility Ladder, Air Squats, Alternating Lunges, Arm Circles, Back Extension, Back Extensions, Back Squat, Ball Control Circuits, Barbell Bench Press, Barbell Bicep Curl, Barbell Curl, Barbell Hip Thrust, Barbell Row, Barbell Squat, Bear Crawl, Bench Dips, Bench Press, Bicep Curl, Bicycle Crunch, Bicycle Crunches, Block Starts, Bodyweight Calf Raises, Bodyweight Squat, Bounding Lunges, Boxing Left Uppercut (Partner), Boxing Right Cross, Boxing Right Hook, Boxing Right Hook (Partner), Boxing Right Uppercut, Bridge Pose, Broken-distance Runs, Bulgarian Split Squat, Burpee, Burpees, Butt Kicks, Cable Chest Fly, Cable Crossover, Cable Crunch, Cable Donkey Kickback, Cable Glute Kickback, Cable Pushdown, Cable Row, Calf Raises, Calm Breathing, Cardio, Cat–Cow, Change-of-direction Drills, Chest Press Machine, Close Grip Bench Press, Close-Grip Push-ups, Cone Drill, Crunches, Deadlift, Deep Squat Hold, Dips, Downward Dog, Dragon Flag, Dragon Flags, Dumbbell Bicep Curl, Dumbbell Curl, Dumbbell Curls, Dumbbell Front Raise, Dumbbell Goblet Bulgarian Split Squat, Dumbbell Lateral Raise, Dumbbell Lunges, Dumbbell Rear Delt Fly, Dumbbell Row, Dumbbell Shoulder Press, Elliptical Trainer, Extended Side Angle, Face Pull, Fight-prep Sparring, Front Raise, Front Squat, Full-court Sprints, Game, Game-Scenario Drills, Game-style Training, Glute Bridge, Goblet Squat, Hammer Curl, Hamstring Curl, Handstand Hold, Handstand Push-Ups, Hanging Leg Raise, Hanging Leg Raises, Heavy Bag, Heavy Bag Right Hook, High Knees, Hollow Hold, Hollow Rock, Hollow Rocks, Hurdle Jumps, Incline Dumbbell Bench Press, Incline Dumbbell Press, Incline Treadmill Walk, Inverted Row, Inverted Rows, Jump Rope, Jump Squat, Jump Squats, Jumping Jacks, Lat Pulldown, Lateral Raise, Lateral Raises, Leg Curl, Leg Extension, Leg Press, Leg Raises, Light Cardio, Light Jog, Light Walk, Long Walk, Low Lunge, L-Sit, Lunges, Max-Effort Sprints, Medicine Ball Overhead Throw, Medicine Ball Partner Pass, Medicine Ball Partner Throw, Morning Run, Mountain Climbers, One-arm Dumbbell Row, Open book, Overhead Press, Pigeon Pose, Pistol Squat, Pistol Squats, Plank, Plank Shoulder Taps, Pull-ups, Pull-ups (wide grip), Push Press, Push-Ups, Rear Decline Bridge, Rear Delt Fly, Reverse Crunch, Rocking Ankle, Romanian Deadlift, Rowing Machine, Running, Russian Twist, Russian Twists, Savasana, Seated Cable Row, Seated Leg Curl, Seated Row, Shadowboxing, Shooting Drills, Shooting Practice, Shoulder Press, Side Plank, Side Plank (left), Side Plank (right), Single-leg Bounds, Sit-ups, Skater Jumps, Skull Crusher, Skull Crushers, Skullcrushers, Speed Bag, Sprint, Sprints, Squat, Squats, Stability Ball Side Crunch, Stair Climber, Standing Calf Raise, Standing Seal, Stationary Bike, Step-Ups, Straight Angle, Straight Arm Pulldown, Stretching, Stretching / Mobility, Stretching + Light Activity, Stretching, Mobility, Massage, Sumo Squats, Superman, Swimmers, Swimming, Tactics Work with Coach, Team Practice, Technical Sparring, Technique Runs, The Eagle, Tiger, Toe touch, Toes-to-Bar, Treadmill run, Treadmill Walk, Tricep Dips, Tricep Pushdown, Triceps Pushdown, V-Up, V-ups, Walking Lunges, Wall Sit, Warrior 2, Warrior pose, Weighted Dips, World’s Greatest Stretch
 
 ### Elevon FAQ
 - Q: Is Elevon free?
-  A: Yes. Elevon is free to download on Google Play and every workout and feature is included. The free version shows a short video ad before a workout and one ad halfway through. Elevon Premium (weekly, monthly or yearly, from about €1 per month) removes all ads.
+  A: Yes. Elevon is free to download on Google Play and every workout and feature is included. The free version shows a short video ad before a workout and one ad halfway through. Elevon Premium removes all ads: €0.99 per month, with weekly and yearly plans too. New subscribers get the first 7 days free.
 - Q: Do I need to create an account?
   A: No. Elevon works without any sign-up, email or password. Download the app and start training.
 - Q: How many workouts does Elevon have?
-  A: Elevon has 78 ready-made workouts in 12 categories and 204 different guided exercises: strength programs (5x5, PHUL, Push/Pull/Legs, Powerbuilding), muscle groups, quick full-body sessions, HIIT, cardio, yoga and mobility, boxing, calisthenics, sport-specific plans, equipment-based workouts, 5-minute workouts and 30-day challenges.
+  A: Elevon has 220 ready-made workouts in 20 categories and 207 different guided exercises: strength programs (5x5, 5/3/1, Starting Strength, Texas Method, PHUL, PHAT, German Volume Training, Push/Pull/Legs), gym splits, muscle groups, abs and core, legs and glutes, running plans (Couch to 5K, 10K, half marathon), hero WODs (Murph, Cindy, Barbara, Chelsea, Angie), HIIT and cardio, yoga and mobility, home and travel workouts, boxing and MMA, calisthenics and skills, beginner programs, 5-minute workouts and challenges.
 - Q: How can I check if Elevon has a specific workout?
   A: Type the workout or exercise name into the search on this page (lewetech.info/elevon.html#workouts). It tells you immediately whether Elevon has it. The full list of all workout names is also on this page. You can link a search directly, e.g. lewetech.info/elevon.html?q=yoga.
 - Q: Can I make my own workouts?
   A: Yes. With Custom workouts you add exercises, reps and weight (kg or lb), choose the date and save the session to your workout history.
 - Q: Does Elevon track runs?
-  A: Yes. Track Your Run uses GPS while you run to draw your route on a map and calculate distance, pace, splits and calories. Your runs are saved only on your phone.
+  A: Yes. Track Your Run uses GPS while you run to draw your route live on a map and show current and average pace, splits per km or mile, distance, time, climb and calories. It pauses automatically when you stop, and your runs are saved only on your phone.
 - Q: Does Elevon work with smartwatches?
   A: Yes, through Health Connect on Android and Apple Health on iPhone. Elevon reads steps, active calories, heart rate, resting heart rate, HRV, sleep and body weight (read-only) to show summaries and a daily readiness score.
 - Q: Does Elevon track nutrition and sleep?
@@ -193,6 +351,8 @@ If a workout name is in this list, it is in the Elevon app. Format: name – cat
 - Interests – Tekniikka ja rakentelu: Autot · Moottoripyörät · Mopot ja skootterit · Pienoismallit · 3D-tulostus · Droonit · Tietokoneiden kasaus · Remontointi · Radio-ohjattavat
 - Interests – Perhe-elämä: Lapsiperhearki · Vauva-arki · Perheretket · Leikkipuistot · Vanhemmuus
 
+- Privacy policy and account deletion: https://lewetech.info/friendspin-privacy.html (delete account: https://lewetech.info/friendspin-privacy.html#poista-tili)
+
 ### Friendspin FAQ (Finnish)
 - K: Mikä Friendspin on?
   V: Friendspin on tamperelainen kaverisovellus täysi-ikäisille. Joka aamu klo 9 se arpoo sinulle 4 hengen porukan Tampereen seudulta yhteisten kiinnostusten perusteella. Porukalla on oma ryhmächat, päivän jäänmurtaja ja tapaamisidea.
@@ -209,7 +369,9 @@ If a workout name is in this list, it is in the Elevon app. Format: name – cat
 - K: Voinko pitää taukoa?
   V: Kyllä. Kun kytket arvonnan pois päältä, et saa uutta porukkaa ennen kuin palaat mukaan.
 - K: Voinko poistaa tilini?
-  V: Kyllä. Tilin poisto poistaa profiilisi, kuvasi ja tietosi pysyvästi.
+  V: Kyllä. Sovelluksen asetuksista (Poista tili) profiilisi, kuvasi ja kirjautumistilisi poistetaan pysyvästi. Ilman sovellusta voit pyytää poistoa osoitteesta lenni@lewetech.info. Lisätietoja: lewetech.info/friendspin-privacy.html.
+- K: Mitä tietoja Friendspin kerää?
+  V: Google-kirjautumisen tiedot, profiilisi (nimi, syntymäpäivä, sukupuoli, alue, esittely, kuvat, kiinnostukset, kielet), suodattimet, porukat ja chat-viestit. Kuvat tarkistetaan tekoälyllä (Google Gemini). Tietoja ei myydä. Koko seloste: lewetech.info/friendspin-privacy.html.
 - K: Milloin Friendspin julkaistaan?
   V: Friendspin on tulossa pian Androidille (Google Play) ja iPhonelle (App Store). Voit pyytää ilmoituksen julkaisusta osoitteesta lenni@lewetech.info.
 - K: Kuka tekee Friendspinin?
