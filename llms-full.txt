@@ -1,0 +1,216 @@
+# Lewe Tech Oy – full app facts
+
+> Complete, plain-text facts about the apps made by Lewe Tech Oy (Tampere, Finland): Elevon, HappyHuman and Friendspin. Generated from the app data. Website: https://lewetech.info/
+
+## Company
+- Name: Lewe Tech Oy (Lewe Tech)
+- Address: Papinkatu 8, 33200 Tampere, Finland
+- Email: lenni@lewetech.info
+- Apps: Elevon (fitness), HappyHuman (digital wellbeing / content blocking), Friendspin (friendship app for Tampere)
+
+## Elevon (workout app)
+- Page: https://lewetech.info/elevon.html
+- Google Play: https://play.google.com/store/apps/details?id=com.mycompany.Elevon2
+- iPhone: coming soon to the App Store
+- Price: free to download and use; shows ads (a short video before a workout and one ad halfway). Elevon Premium (weekly, monthly or yearly, from about EUR 1/month) removes all ads.
+- No account or sign-up. Workouts, runs, meals, weight and sleep data stay on the device. Works offline.
+- Content: 78 ready-made workouts in 12 categories, 204 different guided exercises.
+- Features: 78 ready-made workouts; 204 guided exercises with muscle visuals; Custom workout builder with workout history; GPS run tracking (route, distance, pace, splits, calories); Health Connect and Apple Health integration; Daily readiness score; Nutrition: calorie goals, meal plan, macros; Body weight log and trend; Sleep tracking, sleep score, sleep debt, bedtime suggestions; Elevon Coach motivator; Daily streaks, XP, levels and Skip Passes; Works offline, no account needed; Premium subscription removes ads
+- Search any workout by name: https://lewetech.info/elevon.html?q=<name>  (e.g. ?q=5x5, ?q=yoga)
+
+### All 78 ready-made workouts in Elevon
+If a workout name is in this list, it is in the Elevon app. Format: name – category, level, length, exercises.
+
+#### Programs
+- Push/Pull/Legs – Programs, Easy, 3 day(s): Back Squat, Barbell Bench Press, Barbell Curl, Barbell Row, Calf Raises, Deadlift, Dumbbell Curl, Face Pull, Hanging Leg Raises, Incline Dumbbell Bench Press, Lat Pulldown, Lateral Raises, Leg Curl, Leg Press, Overhead Press, Romanian Deadlift, Skull Crushers, Triceps Pushdown
+- HIIT – Programs, Medium, 3 day(s): Alternating Lunges, Bench Dips, Bicycle Crunches, Burpees, Glute Bridge, High Knees, Hollow Hold, Jump Squats, Mountain Climbers, Plank, Plank Shoulder Taps, Push-Ups, Skater Jumps, Sumo Squats
+- Abs – Programs, Medium, 1 day(s): Bicycle Crunch, Cable Crunch, Hanging Leg Raises, Plank, Reverse Crunch, Russian Twists
+- PHUL – Programs, Medium, 4 day(s): Barbell Bench Press, Barbell Bicep Curl, Barbell Row, Barbell Squat, Calf Raises, Close Grip Bench Press, Deadlift, Dumbbell Bicep Curl, Front Squat, Hanging Leg Raise, Incline Dumbbell Press, Lat Pulldown, Lateral Raises, Leg Curl, Leg Extension, Leg Press, Overhead Press, Romanian Deadlift, Seated Cable Row, Seated Leg Curl, Triceps Pushdown
+- LISS – Programs, Medium, 6 day(s): Elliptical Trainer, Incline Treadmill Walk, Long Walk, Rowing Machine, Stair Climber, Stationary Bike
+- Upper/Lower – Programs, Medium, 4 day(s): Barbell Bench Press, Barbell Row, Barbell Squat, Bulgarian Split Squat, Calf Raises, Deadlift, Dumbbell Bicep Curl, Dumbbell Shoulder Press, Face Pull, Hanging Leg Raises, Incline Dumbbell Press, Lat Pulldown, Lateral Raises, Leg Curl, Leg Extension, Leg Press, Overhead Press, Plank, Romanian Deadlift, Seated Cable Row, Skull Crusher, Triceps Pushdown, Walking Lunges
+- Bodyweight – Programs, Medium, 3 day(s): Back Extension, Bench Dips, Bulgarian Split Squat, Burpees, Calf Raises, Close-Grip Push-ups, Glute Bridge, Inverted Row, Lunges, Mountain Climbers, Plank, Pull-ups, Push-ups, Side Plank (left), Side Plank (right), Squat, Superman
+- Yoga – Programs, Medium, 3 day(s): Bridge Pose, Calm Breathing, Cat–Cow, Downward Dog, Extended Side Angle, Low Lunge, Open book, Pigeon Pose, Plank, Savasana, Standing Seal, Straight Angle, The Eagle, Tiger, Toe touch, Warrior 2, Warrior pose
+- Mobility – Programs, Easy, 1 day(s): 90/90 Hips, Arm Circles, Cat–Cow, Deep Squat Hold, Open Book, Rocking Ankle, World’s Greatest Stretch
+- 5X5 Workout – Programs, Hard, 2 day(s): Barbell Bench Press, Barbell Row, Barbell Squat, Overhead Press, Romanian Deadlift
+- Peach Perfect – Programs, Advanced, 1 day(s): Back Squat, Barbell Hip Thrust, Bulgarian Split Squat, Cable Glute Kickback, Glute Bridge, Romanian Deadlift, Walking Lunges
+
+#### Muscle groups
+- Full body – Muscle groups, Medium, 1 day(s): Bench Press, Cable Pushdown, Crunches, Dumbbell Curls, Lat Pulldown, Overhead Press, Plank, Romanian Deadlift, Squat
+- Upper body – Muscle groups, Medium, 1 day(s): Bench Press, Dumbbell Bicep Curl, Dumbbell Shoulder Press, Lat Pulldown, Seated Row, Tricep Pushdown
+- Lower body – Muscle groups, Medium, 1 day(s): Calf Raises, Hamstring Curl, Leg Press, Romanian Deadlift, Squat
+- Arms – Muscle groups, Medium, 1 day(s): Barbell Curl, Bench Dips, Cable Pushdown, Dumbbell Curl, Skull Crusher
+- Legs – Muscle groups, Medium, 1 day(s): Barbell Squat, Leg Curl, Leg Extension, Leg Press, Romanian Deadlift, Standing Calf Raise, Walking Lunges
+- Core – Muscle groups, Medium, 1 day(s): Ab Wheel Rollout, Bicycle Crunch, Cable Crunch, Hanging Leg Raise, Leg Raises, Plank, Russian Twist
+- Back – Muscle groups, Medium, 1 day(s): Back Extension, Barbell Row, Face Pull, Lat Pulldown, Seated Cable Row, Straight Arm Pulldown
+- Chest – Muscle groups, Medium, 1 day(s): Bench Press, Cable Chest Fly, Chest Press Machine, Dips, Incline Dumbbell Press, Push-ups
+- Shoulders – Muscle groups, Medium, 1 day(s): Dumbbell Front Raise, Dumbbell Rear Delt Fly, Dumbbell Shoulder Press, Face Pull, Lateral Raises, Overhead Press
+- Glutes – Muscle groups, Medium, 1 day(s): Barbell Hip Thrust, Cable Donkey Kickback, Dumbbell Goblet Bulgarian Split Squat, Glute Bridge, Romanian Deadlift, Sumo Squats
+
+#### Quick full body
+- 15-Minute Full Body – Quick full body, Medium, 1 day(s): Bicycle Crunch, Jump Squats, Mountain Climbers, Plank, Push-ups, Squats
+- 30-Minute Full Body – Quick full body, Advanced, 1 day(s): Bicycle Crunch, Burpees, Jump Squats, Lunges, Mountain Climbers, Plank, Push-ups, Squats
+- 45-Minute Full Body – Quick full body, Advanced, 1 day(s): Bicycle Crunch, Burpees, Lunges, Plank Shoulder Taps, Pull-ups, Push-ups, Romanian Deadlift, Shoulder Press, Squats
+- 60-Minute Full Body – Quick full body, Advanced, 1 day(s): Bear Crawl, Bench Dips, Bicycle Crunch, Butt Kicks, Glute Bridge, High Knees, Jump Squats, Jumping Jacks, Lunges, Mountain Climbers, Plank, Plank Shoulder Taps, Push-ups, Russian Twist, Side Plank, Squats, Step-ups, Superman, Wall Sit
+- 10-Minute Full Body – Quick full body, Easy, 1 day(s): Bodyweight Squat, Burpee, Glute Bridge, High Knees, Jumping Jacks, Lunges, Mountain Climbers, Plank, Push-Ups, Superman
+- 20-Minute Full Body – Quick full body, Medium, 1 day(s): Bear Crawl, Bicycle Crunches, Burpee, Jump Rope, Jump Squats, Mountain Climbers, Plank Shoulder Taps, Push-Ups, Side Plank, Skater Jumps, Walking Lunges, Wall Sit
+
+#### By level
+- Beginner – By level, Easy, 3 day(s): Bicycle Crunch, Chest Press Machine, Dumbbell Bicep Curl, Dumbbell Shoulder Press, Glute Bridge, Goblet Squat, Incline Dumbbell Press, Lat Pulldown, Leg Curl, Leg Press, Plank, Pull-ups, Seated Row, Tricep Pushdown
+- Intermediate – By level, Medium, 4 day(s): Barbell Bicep Curl, Bench Press, Calf Raises, Deadlift, Dumbbell Bicep Curl, Dumbbell Shoulder Press, Face Pull, Hanging Leg Raises, Incline Dumbbell Press, Lat Pulldown, Lateral Raises, Leg Curl, Leg Press, Plank, Push-ups, Romanian Deadlift, Seated Row, Squat, Tricep Pushdown, Walking Lunges
+- Advanced – By level, Advanced, 5 day(s): Barbell Bicep Curl, Barbell Row, Bench Press, Burpees, Cable Chest Fly, Calf Raises, Deadlift, Face Pull, Front Squat, Hanging Leg Raises, Incline Dumbbell Press, Inverted Row, Lateral Raises, Leg Extension, Leg Press, Overhead Press, Pull-ups, Romanian Deadlift, Seated Row, Skullcrushers, Squat, Walking Lunges, Weighted Dips
+- Elite – By level, Advanced, 3 day(s): Agility Ladder, Barbell Bench Press, Barbell Squat, Burpee, Deadlift, Dragon Flag, Handstand Push-Ups, Hollow Rock, Hurdle Jumps, Jump Rope, L-Sit, Pistol Squat, Pull-Ups, Sprint, V-Up
+
+#### Goals & challenges
+- 30-Day Challenge – Goals & challenges, Advanced, 4 weeks, 5 day(s): Bear Crawl, Bicep Curl, Bicycle Crunch, Burpees, Calf Raises, Glute Bridge, High Knees, Jump Squats, Jumping Jacks, Lunges, Mountain Climbers, Plank, Plank Shoulder Taps, Pull-ups, Push-ups, Romanian Deadlift, Russian Twist, Shoulder Press, Squats, Tricep Dips
+- Beginner Gym – Goals & challenges, Easy, 3 day(s): Bicycle Crunch, Chest Press Machine, Dumbbell Bicep Curl, Dumbbell Shoulder Press, Glute Bridge, Goblet Squat, Incline Dumbbell Press, Lat Pulldown, Leg Curl, Leg Press, Plank, Pull-ups, Seated Row, Tricep Pushdown
+- 6-Week Fat Loss – Goals & challenges, Medium, 6 weeks, 5 day(s): Bench Press, Bicep Curl, Bicycle Crunch, Calf Raises, Cardio, Glute Bridge, Lat Pulldown, Leg Curl, Leg Press, Light Cardio, Lunges, Mountain Climbers, Plank, Push-ups, Romanian Deadlift, Seated Row, Shoulder Press, Squats, Tricep Pushdown
+- Muscle Gain – Goals & challenges, Medium, 4 day(s): Barbell Bicep Curl, Barbell Row, Bench Press, Cable Chest Fly, Calf Raises, Dumbbell Bicep Curl, face pull, Hanging Leg Raises, Incline Dumbbell Press, Lat Pulldown, Lateral Raises, Leg Extension, Leg Press, Plank, Romanian Deadlift, Seated Row, Shoulder Press, skull crusher, Squat, Tricep Pushdown
+- Home Workout – Goals & challenges, Easy, 4 day(s): Bicycle Crunch, Burpees, Calf Raises, Close-Grip Push-ups, Dips, Glute Bridge, Jump Squats, Jumping Jacks, Lunges, Mountain Climbers, Plank, Plank Shoulder Taps, Push-ups, Russian Twist, Squats, Superman
+- 8-Week Strength – Goals & challenges, Medium, 8 weeks, 3 day(s): Back Extension, Barbell Bench Press, Barbell Row, Barbell Squat, Deadlift, Hanging Leg Raises, Incline Dumbbell Press, Overhead Press, Plank, Pull-Ups, Romanian Deadlift, Seated Cable Row
+- 4-Week Toning – Goals & challenges, Easy, 4 weeks, 4 day(s): Bench Dips, Bicycle Crunches, Bodyweight Calf Raises, Bodyweight Squat, Crunches, Dumbbell Bicep Curl, Dumbbell Front Raise, Dumbbell Goblet Bulgarian Split Squat, Dumbbell Lunges, Dumbbell Row, Dumbbell Shoulder Press, Elliptical Trainer, Glute Bridge, High Knees, Incline Dumbbell Press, Jumping Jacks, Lat Pulldown, Mountain Climbers, Plank, Push-Ups, Russian Twist, Side Plank, Step-Ups, Triceps Pushdown, Wall Sit
+
+#### Yoga & mobility
+- Full Flow – Yoga & mobility, Beginner, 1 day(s): Cat–Cow, Downward Dog, Low Lunge, Pigeon Pose, Savasana, Toe Touch
+- Hip Reset – Yoga & mobility, Intermediate, 1 day(s): 90/90 Hips, Calm Breathing, Deep Squat Hold, Low Lunge, Pigeon Pose, World’s Greatest Stretch
+- Spine Reset – Yoga & mobility, Beginner, 1 day(s): Cat–Cow, Downward Dog, Open Book, Savasana, Straight Angle, Superman
+- Recovery Flow – Yoga & mobility, All, 1 day(s): Bridge Pose, Calm Breathing, Downward Dog, Low Lunge, Pigeon Pose, Standing Seal, Toe Touch
+- Night Flow – Yoga & mobility, Beginner, 1 day(s): 90/90 Hips, Bridge Pose, Calm Breathing, Cat–Cow, Pigeon Pose, Savasana
+- Morning Flow – Yoga & mobility, Beginner, 1 day(s): Arm Circles, Calm Breathing, Cat–Cow, Downward Dog, Low Lunge, Toe Touch, Warrior Pose, World’s Greatest Stretch
+- Desk Reset – Yoga & mobility, Beginner, 1 day(s): Arm Circles, Calm Breathing, Cat–Cow, Deep Squat Hold, Open Book, Standing Seal, The Eagle, Toe Touch
+- Shoulder Release – Yoga & mobility, Intermediate, 1 day(s): Arm Circles, Downward Dog, Extended Side Angle, Open Book, Savasana, Standing Seal, The Eagle, Tiger
+
+#### Cardio
+- Mood Run – Cardio, Intermediate, 1 day(s): Treadmill run
+- Energy Ride – Cardio, Intermediate, 1 day(s): Stationary Bike
+- Fresh Air Walk – Cardio, Beginner, 1 day(s): Long Walk
+- Calm Flow – Cardio, Beginner, 1 day(s): Bridge Pose, Calm Breathing, Cat–Cow, Pigeon Pose, Savasana, Straight Angle
+- Rowing Reset – Cardio, Intermediate, 1 day(s): Calm Breathing, Rowing Machine
+- Climb & Clear – Cardio, Intermediate, 1 day(s): Calm Breathing, Stair Climber, Treadmill Walk
+
+#### Sport & performance
+- Bodybuilding – Sport & performance, Advanced, 5 day(s): Barbell Curl, Bench Press, Cable Crossover, Calf Raises, Crunches, Dips, Dumbbell Lateral Raise, Front Raise, Front Squat, Hammer Curl, Hanging Leg Raises, Incline Dumbbell Press, Lateral Raise, Leg Curl, Leg Extension, Leg Press, Lunges, One-arm Dumbbell Row, Overhead Press, Pull-ups (wide grip), Push Press, Rear Delt Fly, Seated Cable Row, Squat, Triceps Pushdown
+- Strength/Football – Sport & performance, Advanced, 7 day(s): 20 m Sprints, Agility Ladder, Ball Control Circuits, Bench Press, Bounding Lunges, Cable Row, Cone Drill, Deadlift, Game-Scenario Drills, Game-style Training, Jump Squat, Light Walk, Overhead Press, Plank, Russian Twists, Shooting Practice, Sprints, Squat, Stretching, Stretching / Mobility, Swimming
+- Strength/Running – Sport & performance, Advanced, 6 day(s): Acceleration Runs, Back Extensions, Block Starts , Broken-distance Runs, Crunches, Deadlift, Hurdle Jumps, Jump Squat, Lunges, Max-Effort Sprints, Single-leg Bounds, Squat, Stretching, Mobility, Massage, Technique Runs
+- Boxing Conditioning – Sport & performance, Advanced, 6 day(s): Back Extensions, Crunches, Fight-prep Sparring, Heavy Bag, Jump Rope, Light Jog, Morning Run, Push-ups, Shadowboxing, Speed Bag, Squats, Stretching, Tactics Work with Coach, Technical Sparring
+- Strength/Basketball – Sport & performance, Advanced, 7 day(s): 1-on-1 Drills, Agility Ladder, Bench Press, Cable Row, Calf Raises, Change-of-direction Drills, Full-court Sprints, Game, Jump Squat, Lunges, Overhead Press, Pull-ups, Shooting Drills, Squat, Stretching + Light Activity, Team Practice
+- Speed & Agility – Sport & performance, Advanced, 3 day(s): Agility Ladder, Barbell Hip Thrust, Barbell Squat, Bear Crawl, Bulgarian Split Squat, Butt Kicks, Calf Raises, Cone Drill, High Knees, Hurdle Jumps, Jump Rope, Jump Squats, Plank, Romanian Deadlift, Skater Jumps, Sprint
+- Powerbuilding – Sport & performance, Advanced, 4 day(s): Barbell Bench Press, Barbell Bicep Curl, Barbell Row, Barbell Squat, Cable Chest Fly, Calf Raises, Deadlift, Dips, Dumbbell Rear Delt Fly, Dumbbell Shoulder Press, Face Pull, Incline Dumbbell Press, Lat Pulldown, Lateral Raises, Leg Curl, Leg Extension, Leg Press, Overhead Press, Skull Crusher, Triceps Pushdown
+
+#### Calisthenics & 5-minute
+- Calisthenics – Calisthenics & 5-minute, Advanced, 6 day(s): Air Squats, Burpees, Dips, Dragon Flags, Handstand Hold, Handstand Push-ups, Hollow Rocks, Inverted Rows, Leg Raises, L-sit, Mountain Climbers, Pistol Squats, Plank, Pull-ups, Push-ups, Sit-ups, Toes-to-Bar, V-ups
+- 30 Days Abs Challenge – Calisthenics & 5-minute, Medium, 4 weeks, 4 day(s): Ab Wheel Rollout, Crunches, Dragon Flags, Hanging Leg Raises, Hollow Rock, Leg Raises, L-sit, Mountain Climbers, Plank, Russian Twists, V-ups
+- Longevity – Calisthenics & 5-minute, Medium, 4 day(s): Deadlift, Jump Rope, Light Walk, Pull-ups, Push-ups, Sprints, Squat, Stretching
+- 5 min core – Calisthenics & 5-minute, Easy, 1 day(s): Crunches, Mountain Climbers, Plank, Russian Twists, V-ups
+- 5 min full body – Calisthenics & 5-minute, Easy, 1 day(s): Air Squats, Burpees, Mountain Climbers, Plank, Push-ups
+- 5 min energy boost – Calisthenics & 5-minute, Easy, 1 day(s): Air Squats, Burpees, Jump Rope, Jump Squats, Mountain Climbers
+- 5 min stretch – Calisthenics & 5-minute, Easy, 1 day(s): Cat–Cow, Downward Dog, Low Lunge, Open Book, Pigeon Pose, Toe Touch
+- 5 min cardio blast – Calisthenics & 5-minute, Easy, 1 day(s): Butt Kicks, High Knees, Jumping Jacks, Mountain Climbers, Skater Jumps
+
+#### Equipment
+- Dumbbell Only – Equipment, Medium, 3 day(s): Dumbbell Bicep Curl, Dumbbell Front Raise, Dumbbell Goblet Bulgarian Split Squat, Dumbbell Lunges, Dumbbell Rear Delt Fly, Dumbbell Row, Dumbbell Shoulder Press, Incline Dumbbell Press, Lateral Raises, Plank, Russian Twist, Step-Ups
+- Barbell Basics – Equipment, Medium, 2 day(s): Barbell Bench Press, Barbell Bicep Curl, Barbell Hip Thrust, Barbell Row, Barbell Squat, Deadlift, Overhead Press, Skull Crusher
+- Machines Only – Equipment, Easy, 2 day(s): Cable Chest Fly, Cable Crunch, Chest Press Machine, Lat Pulldown, Leg Curl, Leg Extension, Leg Press, Seated Cable Row, Straight Arm Pulldown, Triceps Pushdown
+- Cable Burn – Equipment, Medium, 1 day(s): Cable Chest Fly, Cable Crunch, Cable Donkey Kickback, Face Pull, Seated Cable Row, Straight Arm Pulldown, Triceps Pushdown
+- No Equipment – Equipment, Easy, 3 day(s): Bear Crawl, Bicycle Crunches, Bodyweight Squat, Burpee, Close-Grip Push-Ups, Glute Bridge, High Knees, Jumping Jacks, Lunges, Mountain Climbers, Plank, Push-Ups, Reverse Crunch, Side Plank, Skater Jumps, Step-Ups, Superman, Swimmers, Wall Sit
+
+#### Boxing
+- Boxing Basics – Boxing, Easy, 2 day(s): Boxing Right Cross, Boxing Right Hook, Boxing Right Uppercut, High Knees, Jump Rope, Plank, Russian Twist, Side Plank
+- Heavy Bag – Boxing, Medium, 1 day(s): Boxing Right Cross, Boxing Right Uppercut, Burpee, Heavy Bag Right Hook, Hollow Hold, Jump Rope, Mountain Climbers
+- Partner Power – Boxing, Medium, 1 day(s): Boxing Left Uppercut (Partner), Boxing Right Hook (Partner), Medicine Ball Overhead Throw, Medicine Ball Partner Pass, Medicine Ball Partner Throw, Plank Shoulder Taps
+- Fight Cardio – Boxing, Advanced, 1 day(s): Bicycle Crunches, Boxing Right Cross, Boxing Right Hook, Boxing Right Uppercut, Burpee, Jump Rope, Medicine Ball Overhead Throw, Mountain Climbers, Skater Jumps
+
+#### Skills
+- Handstand – Skills, Advanced, 2 day(s): Bear Crawl, Handstand Hold, Handstand Push-Ups, Hollow Hold, Hollow Rock, L-Sit, Overhead Press, Plank, Plank Shoulder Taps
+- Bodyweight Skills – Skills, Advanced, 2 day(s): Dips, Dragon Flag, Handstand Push-Ups, Hanging Leg Raises, Hollow Rock, Inverted Row, L-Sit, Pistol Squat, Pull-Ups, V-Up
+
+### All 204 exercises in Elevon
+1-on-1 Drills, 20 m Sprints, 90/90 Hips, Ab Wheel Rollout, Acceleration Runs, Agility Ladder, Air Squats, Alternating Lunges, Arm Circles, Back Extension, Back Extensions, Back Squat, Ball Control Circuits, Barbell Bench Press, Barbell Bicep Curl, Barbell Curl, Barbell Hip Thrust, Barbell Row, Barbell Squat, Bear Crawl, Bench Dips, Bench Press, Bicep Curl, Bicycle Crunch, Bicycle Crunches, Block Starts, Bodyweight Calf Raises, Bodyweight Squat, Bounding Lunges, Boxing Left Uppercut (Partner), Boxing Right Cross, Boxing Right Hook, Boxing Right Hook (Partner), Boxing Right Uppercut, Bridge Pose, Broken-distance Runs, Bulgarian Split Squat, Burpee, Burpees, Butt Kicks, Cable Chest Fly, Cable Crossover, Cable Crunch, Cable Donkey Kickback, Cable Glute Kickback, Cable Pushdown, Cable Row, Calf Raises, Calm Breathing, Cardio, Cat–Cow, Change-of-direction Drills, Chest Press Machine, Close Grip Bench Press, Close-Grip Push-ups, Cone Drill, Crunches, Deadlift, Deep Squat Hold, Dips, Downward Dog, Dragon Flag, Dragon Flags, Dumbbell Bicep Curl, Dumbbell Curl, Dumbbell Curls, Dumbbell Front Raise, Dumbbell Goblet Bulgarian Split Squat, Dumbbell Lateral Raise, Dumbbell Lunges, Dumbbell Rear Delt Fly, Dumbbell Row, Dumbbell Shoulder Press, Elliptical Trainer, Extended Side Angle, Face Pull, Fight-prep Sparring, Front Raise, Front Squat, Full-court Sprints, Game, Game-Scenario Drills, Game-style Training, Glute Bridge, Goblet Squat, Hammer Curl, Hamstring Curl, Handstand Hold, Handstand Push-Ups, Hanging Leg Raise, Hanging Leg Raises, Heavy Bag, Heavy Bag Right Hook, High Knees, Hollow Hold, Hollow Rock, Hollow Rocks, Hurdle Jumps, Incline Dumbbell Bench Press, Incline Dumbbell Press, Incline Treadmill Walk, Inverted Row, Inverted Rows, Jump Rope, Jump Squat, Jump Squats, Jumping Jacks, Lat Pulldown, Lateral Raise, Lateral Raises, Leg Curl, Leg Extension, Leg Press, Leg Raises, Light Cardio, Light Jog, Light Walk, Long Walk, Low Lunge, L-Sit, Lunges, Max-Effort Sprints, Medicine Ball Overhead Throw, Medicine Ball Partner Pass, Medicine Ball Partner Throw, Morning Run, Mountain Climbers, One-arm Dumbbell Row, Open book, Overhead Press, Pigeon Pose, Pistol Squat, Pistol Squats, Plank, Plank Shoulder Taps, Pull-ups, Pull-ups (wide grip), Push Press, Push-Ups, Rear Delt Fly, Reverse Crunch, Rocking Ankle, Romanian Deadlift, Rowing Machine, Russian Twist, Russian Twists, Savasana, Seated Cable Row, Seated Leg Curl, Seated Row, Shadowboxing, Shooting Drills, Shooting Practice, Shoulder Press, Side Plank, Side Plank (left), Side Plank (right), Single-leg Bounds, Sit-ups, Skater Jumps, Skull Crusher, Skull Crushers, Skullcrushers, Speed Bag, Sprint, Sprints, Squat, Squats, Stair Climber, Standing Calf Raise, Standing Seal, Stationary Bike, Step-ups, Straight Angle, Straight Arm Pulldown, Stretching, Stretching / Mobility, Stretching + Light Activity, Stretching, Mobility, Massage, Sumo Squats, Superman, Swimmers, Swimming, Tactics Work with Coach, Team Practice, Technical Sparring, Technique Runs, The Eagle, Tiger, Toe touch, Toes-to-Bar, Treadmill run, Treadmill Walk, Tricep Dips, Tricep Pushdown, Triceps Pushdown, V-Up, V-ups, Walking Lunges, Wall Sit, Warrior 2, Warrior pose, Weighted Dips, World’s Greatest Stretch
+
+### Elevon FAQ
+- Q: Is Elevon free?
+  A: Yes. Elevon is free to download on Google Play and every workout and feature is included. The free version shows a short video ad before a workout and one ad halfway through. Elevon Premium (weekly, monthly or yearly, from about €1 per month) removes all ads.
+- Q: Do I need to create an account?
+  A: No. Elevon works without any sign-up, email or password. Download the app and start training.
+- Q: How many workouts does Elevon have?
+  A: Elevon has 78 ready-made workouts in 12 categories and 204 different guided exercises: strength programs (5x5, PHUL, Push/Pull/Legs, Powerbuilding), muscle groups, quick full-body sessions, HIIT, cardio, yoga and mobility, boxing, calisthenics, sport-specific plans, equipment-based workouts, 5-minute workouts and 30-day challenges.
+- Q: How can I check if Elevon has a specific workout?
+  A: Type the workout or exercise name into the search on this page (lewetech.info/elevon.html#workouts). It tells you immediately whether Elevon has it. The full list of all workout names is also on this page. You can link a search directly, e.g. lewetech.info/elevon.html?q=yoga.
+- Q: Can I make my own workouts?
+  A: Yes. With Custom workouts you add exercises, reps and weight (kg or lb), choose the date and save the session to your workout history.
+- Q: Does Elevon track runs?
+  A: Yes. Track Your Run uses GPS while you run to draw your route on a map and calculate distance, pace, splits and calories. Your runs are saved only on your phone.
+- Q: Does Elevon work with smartwatches?
+  A: Yes, through Health Connect on Android and Apple Health on iPhone. Elevon reads steps, active calories, heart rate, resting heart rate, HRV, sleep and body weight (read-only) to show summaries and a daily readiness score.
+- Q: Does Elevon track nutrition and sleep?
+  A: Yes. Set a calorie goal (fat loss, maintain, muscle gain or custom), follow a meal plan and log meals with protein, carbs and fat. Log body weight and see your trend. For sleep, log quality, wake-ups, mood and habits and get a weekly sleep score, sleep debt and bedtime suggestions.
+- Q: Is Elevon Coach a real AI?
+  A: Elevon Coach is a built-in motivator that runs entirely on your phone. It does not send your messages anywhere.
+- Q: Where is my data stored?
+  A: Your workouts, runs, meals, weight and sleep logs are stored only on your device. If you delete the app, that data is deleted too. Health data is never sold or used for advertising.
+- Q: Which platforms are supported?
+  A: Elevon is available now for Android on Google Play. The iPhone version is coming soon to the App Store.
+- Q: Who makes Elevon?
+  A: Elevon is made by Lewe Tech Oy, a software company from Tampere, Finland. Contact: lenni@lewetech.info.
+
+## HappyHuman
+- Website: https://happyhuman.info (privacy: https://happyhuman.info/privacy.html)
+- Blocks what pulls you down across the whole phone, in every app and browser. Set up in 60 seconds, 7 days free.
+- Adult content: SafeSearch and NSFW filtering everywhere
+- Casinos and betting: gambling sites and apps blocked
+- Spending: pay-later, quick loans and impulse credit blocked
+- Short videos: Reels, Shorts and TikTok off; long videos still work
+- Scroll breaks: a calm pause after 20 minutes of scrolling
+- Strict mode: every block locked until the timer ends
+
+## Friendspin (friendship app, Tampere)
+- Page: https://lewetech.info/friendspin.html (Finnish, with an English summary)
+- Status: coming soon to Android (Google Play) and iPhone (App Store)
+- What it is: a friendship app (not a dating app) for adults 18+ in Tampere and Pirkanmaa, Finland. Every morning at 9:00 it matches you into a group of 4 people based on shared interests and your filters.
+- Each group gets a group chat, an icebreaker question of the day and a meet-up idea for a public place (e.g. coffee near the Tampere market hall, a walk on Pyynikki ridge, Rauhaniemi public sauna, frisbee golf at Kauppi, Tappara or Ilves games at Nokia Arena).
+- Chats of previous groups are kept. Pause mode. Block and report. AI checks every profile photo (no nudity, sexual content, violence or minors). Permanent account deletion.
+- Profile: 1–6 photos, short bio, area, birthday (18+), at least 3 of 272 interests in 17 categories, languages, life situation and what kind of company you are looking for.
+- Filters: age range, same-gender groups (optional), preferred interests, shared-interests-only mode.
+- Areas (Tampere): Keskusta · Kaakinmaa · Pyynikki · Amuri · Tammela · Kaleva · Pispala · Hyhky · Epilä · Lielahti · Lentävänniemi · Tesoma · Ikuri · Rahola · Hervanta · Hervantajärvi · Vuores · Hatanpää · Härmälä · Rautaharju · Peltolammi · Multisilta · Nekala · Vihioja · Kissanmaa · Kaukajärvi · Annala · Messukylä · Linnainmaa · Hallila · Takahuhti · Atala · Tasanne · Lukonmäki · Ojala · Sorila · Aitolahti · Teisko · Kämmenniemi · Muu Tampere
+- Areas (around Tampere): Pirkkala · Nokia · Kangasala · Lempäälä · Ylöjärvi · Orivesi · Vesilahti · Hämeenkyrö · Muu Pirkanmaa
+- Looking for: Uusia kavereita · Liikuntaseuraa · Kahvi- ja lounasseuraa · Peli-iltoja · Opiskelukavereita · Harrastusporukkaa · Kulttuuriseuraa · Viikonloppuseuraa · Juttuseuraa · Tutustua Tampereeseen · Kielitandemia
+- Life situations: Opiskelija · Työssäkäyvä · Yrittäjä · Etätyöläinen · Vuorotyöläinen · Uusi Tampereella · Vaihto-opiskelija · Työnhakija · Perheellinen · Eläkeläinen · Varusmies / siviilipalvelus · Välivuosi
+- Languages: Suomi · Englanti · Ruotsi · Viro · Venäjä · Ukraina · Arabia · Somali · Persia · Kurdi · Turkki · Espanja · Saksa · Ranska · Italia · Kiina · Vietnam · Thai · Hindi · Tagalog · Puola · Portugali · Viittomakieli
+- Interests – Liikunta ja urheilu: Juoksu · Polkujuoksu · Kävely · Kuntosali · Crossfit · Jooga · Pilates · Uinti · Pyöräily · Maastopyöräily · Spinning · Triathlon · Frisbeegolf · Golf · Tennis · Padel · Sulkapallo · Squash · Pöytätennis · Salibandy · Jalkapallo · Futsal · Koripallo · Lentopallo · Rantalentopallo · Jääkiekko · Pesäpallo · Käsipallo · Amerikkalainen jalkapallo · Rugby · Luistelu · Retkiluistelu · Hiihto · Laskettelu · Lumilautailu · Kiipeily · Boulderointi · Nyrkkeily · Kuntonyrkkeily · Kamppailulajit · Brasilialainen jujutsu · Tanssi · Paritanssi · Zumba · Ratsastus · Melonta · SUP-lautailu · Purjehdus · Suunnistus · Rullaluistelu · Skeittaus · Keilailu · Biljardi · Darts · Parkour · Kehonhuolto
+- Interests – Luonto ja ulkoilu: Retkeily · Vaellus · Telttailu · Kansallispuistot · Marjastus · Sienestys · Kalastus · Pilkkiminen · Lintubongaus · Luontokuvaus · Geokätköily · Revontulien bongaus · Mökkeily · Veneily · Puutarhanhoito · Viherkasvit · Metsästys · Eräretket
+- Interests – Suomalaista elämää: Sauna · Avantouinti · Kansankylpylät · Mölkky · Karaoke · Suomipop · Iskelmä · Kahvittelu · Kesätorit · Juhannus · Pulkkamäki · Kirppisten kiertely
+- Interests – Tampere: Tappara · Ilves · Särkänniemi · Pyynikin munkit · Mustamakkara · Tampereen kauppahalli · Näsinneula · Vapriikki · Muumimuseo · Tampereen teatterit · Tammerkosken rannat · Pispala · Hervanta · Tampereen saunat · Nokia Arenan tapahtumat · Tampereen festivaalit · Opiskelijatapahtumat · Näsijärvi ja Pyhäjärvi
+- Interests – Musiikki: Keikat · Festarit · Laulaminen · Kuorolaulu · Kitara · Piano · Rummut · Bändisoitto · Musiikin tekeminen · DJ-ys · Rock · Metalli · Pop · Suomirap · Hip hop · Elektroninen musiikki · Jazz · Klassinen musiikki · Indie · K-pop · Vinyylit · Musikaalit · Ooppera
+- Interests – Kulttuuri ja viihde: Teatteri · Elokuvat · Leffateatteri · Sarjat · Anime · Stand up · Improvisaatioteatteri · Museot · Taidenäyttelyt · Podcastit · Dokumentit · Kirjallisuus · Lukupiirit · Runous · Kirjoittaminen · Historia · Arkkitehtuuri · Sarjakuvat
+- Interests – Taide ja käsityöt: Piirtäminen · Maalaus · Valokuvaus · Keramiikka · Kuvanveisto · Neulominen · Virkkaus · Ompelu · Kirjonta · Puutyöt · Korujen teko · Kalligrafia · Graafinen suunnittelu · Digitaalinen taide · Askartelu · Tee se itse -projektit · Tuunaus ja kierrätys
+- Interests – Pelit: Videopelit · Konsolipelit · PC-pelit · Mobiilipelit · Lautapelit · Korttipelit · Roolipelit · Dungeons & Dragons · Shakki · Pakohuoneet · Pubivisat · Palapelit · E-urheilu · Retropelit · Keräilykorttipelit
+- Interests – Ruoka ja juoma: Ruoanlaitto · Leivonta · Kasvisruoka · Vegaaninen ruoka · Grillaus · Kahvilat · Kahvi · Tee · Ravintolat · Brunssit · Street food · Viinit · Pienpanimo-oluet · Alkoholittomat juomat · Fermentointi · Aasialainen keittiö · Italialainen keittiö · Meksikolainen keittiö · Sushi · Ruokatorit · Kokkikurssit
+- Interests – Oppiminen ja ura: Kielten opiskelu · Ohjelmointi · Teknologia · Tekoäly · Startupit · Yrittäjyys · Sijoittaminen · Talous · Tiede · Avaruus · Psykologia · Filosofia · Yhteiskunta ja politiikka · Tenttiseura · Itsensä kehittäminen · Verkostoituminen · Pelikehitys · Elektroniikka
+- Interests – Hyvinvointi: Meditaatio · Mindfulness · Hengitysharjoitukset · Terveellinen ruoka · Mielen hyvinvointi · Päihteetön elämäntapa · Venyttely · Unirytmi
+- Interests – Matkailu ja kulttuurit: Matkustaminen · Reppureissaus · Interrail · Kaupunkilomat · Eri kulttuurit · Vaihto-opiskelu · Kansainväliset ystävät · Ruokamatkailu · Matkailuautot · Lomat Lapissa
+- Interests – Yhteisö ja vaikuttaminen: Vapaaehtoistyö · Ympäristö ja ilmasto · Eläinten hyvinvointi · Järjestötoiminta · Partio · Usko ja hengellisyys · Sateenkaariyhteisö · Opiskelijajärjestöt · Kestävä elämäntapa · Kansalaisopiston kurssit
+- Interests – Eläimet: Koirat · Koiralenkit · Kissat · Hevoset · Lemmikit · Akvaariot · Matelijat
+- Interests – Tyyli ja muoti: Muoti · Second hand · Vintage · Kauneus ja meikit · Tatuoinnit · Sneakerit · Kellot
+- Interests – Tekniikka ja rakentelu: Autot · Moottoripyörät · Mopot ja skootterit · Pienoismallit · 3D-tulostus · Droonit · Tietokoneiden kasaus · Remontointi · Radio-ohjattavat
+- Interests – Perhe-elämä: Lapsiperhearki · Vauva-arki · Perheretket · Leikkipuistot · Vanhemmuus
+
+### Friendspin FAQ (Finnish)
+- K: Mikä Friendspin on?
+  V: Friendspin on tamperelainen kaverisovellus täysi-ikäisille. Joka aamu klo 9 se arpoo sinulle 4 hengen porukan Tampereen seudulta yhteisten kiinnostusten perusteella. Porukalla on oma ryhmächat, päivän jäänmurtaja ja tapaamisidea.
+- K: Onko Friendspin deittisovellus?
+  V: Ei ole. Friendspin on kaverisovellus, jonka tarkoitus on löytää uusia kavereita ja seuraa harrastuksiin, kahville tai peli-iltoihin.
+- K: Missä Friendspin toimii?
+  V: Tampereella ja sen kehyskunnissa: Pirkkala, Nokia, Kangasala, Lempäälä, Ylöjärvi, Orivesi, Vesilahti, Hämeenkyrö ja muu Pirkanmaa.
+- K: Milloin porukka arvotaan?
+  V: Joka aamu klo 9 Suomen aikaa. Porukassa on 4 henkeä, ja arvonta suosii ihmisiä, joilla on kanssasi yhteisiä kiinnostuksia ja jotka sopivat suodattimiisi.
+- K: Mitä profiiliin tarvitaan?
+  V: Nimi, syntymäpäivä (18+), alue, 1–6 kuvaa, lyhyt esittely ja vähintään 3 kiinnostusta. Valittavana on 272 kiinnostusta 17 kategoriassa. Lisäksi voit kertoa kielesi, elämäntilanteesi ja millaista seuraa haet.
+- K: Miten kuvat tarkistetaan?
+  V: Tekoäly tarkistaa jokaisen kuvan ennen kuin muut näkevät sen. Kuvissa ei saa olla alastomuutta, seksuaalista sisältöä, väkivaltaa eikä alaikäisiä.
+- K: Voinko pitää taukoa?
+  V: Kyllä. Kun kytket arvonnan pois päältä, et saa uutta porukkaa ennen kuin palaat mukaan.
+- K: Voinko poistaa tilini?
+  V: Kyllä. Tilin poisto poistaa profiilisi, kuvasi ja tietosi pysyvästi.
+- K: Milloin Friendspin julkaistaan?
+  V: Friendspin on tulossa pian Androidille (Google Play) ja iPhonelle (App Store). Voit pyytää ilmoituksen julkaisusta osoitteesta lenni@lewetech.info.
+- K: Kuka tekee Friendspinin?
+  V: Friendspinin tekee Lewe Tech Oy, tamperelainen ohjelmistoyritys, joka tekee myös Elevon-treenisovelluksen ja HappyHuman-sovelluksen.

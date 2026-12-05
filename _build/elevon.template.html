@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Elevon – Free workout app with {{NW}} ready-made workouts | Lewe Tech</title>
+<meta name="description" content="Elevon is a free workout app by Lewe Tech Oy (Finland): {{NW}} ready-made workouts, {{NE}} guided exercises, run tracking with GPS, Health Connect & Apple Health readiness score, nutrition, sleep tracking, streaks and Elevon Coach. No sign-up. Search every workout by name.">
+<link rel="canonical" href="https://lewetech.info/elevon.html">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#04060d">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Lewe Tech">
+<meta property="og:title" content="Elevon – {{NW}} ready-made workouts. No sign-up. Just train.">
+<meta property="og:description" content="Strength, HIIT, yoga, boxing, calisthenics, run tracking, nutrition and sleep in one free app. Search every workout in Elevon by name.">
+<meta property="og:url" content="https://lewetech.info/elevon.html">
+<meta property="og:image" content="https://lewetech.info/elevon/feature.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="elevon/icon.png">
+<link rel="apple-touch-icon" href="elevon/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">{{JSONLD}}</script>
+<script>if(location.hash==='#privacy-policy'){location.hash='#privacy'}</script>
+<style>
+:root{--bg:#04060d;--bg2:#0a0f1e;--card:#0d1426;--card2:#101a33;--line:#1b2744;--text:#eaf1ff;--muted:#8d9bbb;--blue:#2f7bff;--cyan:#39d0ff;--ok:#2ee6a6;--no:#ff6b7a;--glow:0 0 40px rgba(47,123,255,.35)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{background:var(--bg);color:var(--text);font-family:Inter,system-ui,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.wrap{max-width:1160px;margin:0 auto;padding:0 22px}
+.display{font-family:Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.01em;line-height:.95;font-weight:400}
+.grad{background:linear-gradient(180deg,#8fd8ff,var(--blue));-webkit-background-clip:text;background-clip:text;color:transparent}
+.kicker{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--cyan);border:1px solid var(--line);background:rgba(47,123,255,.08);padding:6px 14px;border-radius:999px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 26px;border-radius:999px;font-weight:700;font-size:16px;background:linear-gradient(135deg,#4a9bff,var(--blue));color:#fff;box-shadow:var(--glow);transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.ghost{background:transparent;border:1px solid var(--line);box-shadow:none}
+.btn svg{width:20px;height:20px}
+nav{position:sticky;top:0;z-index:20;background:rgba(4,6,13,.8);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid rgba(27,39,68,.6)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;font-family:Anton,sans-serif;font-size:22px;letter-spacing:.12em}
+.logo img{width:32px;height:32px;border-radius:8px}
+.logo small{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.04em;color:var(--muted);font-weight:500}
+nav .links{display:flex;gap:24px;font-size:14px;color:var(--muted);align-items:center}
+nav .links a:hover{color:var(--text)}
+nav .links .pill{border:1px solid var(--line);border-radius:999px;padding:6px 14px;color:var(--text)}
+header{position:relative;overflow:hidden;padding:80px 0 60px;background:radial-gradient(ellipse at 70% 20%,rgba(47,123,255,.25),transparent 60%),radial-gradient(ellipse at 10% 90%,rgba(57,208,255,.12),transparent 50%)}
+header .hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+header h1{font-size:clamp(56px,9vw,112px);margin:18px 0 16px}
+header p.lead{font-size:19px;color:var(--muted);max-width:540px;margin-bottom:28px}
+.ctas{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.soon{font-size:13px;color:var(--muted);margin-top:14px}
+.hero-shot{border-radius:28px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.6),var(--glow);border:1px solid var(--line);max-width:380px;justify-self:center;transform:rotate(2deg)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:56px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
+.stat b{display:block;font-family:Anton,sans-serif;font-weight:400;font-size:40px;line-height:1;color:#fff}
+.stat span{color:var(--muted);font-size:14px}
+section{padding:80px 0}
+h2{font-size:clamp(40px,6vw,68px);margin:14px 0 12px}
+.sub{color:var(--muted);font-size:17px;max-width:680px}
+.features{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:40px}
+.feature{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
+.feature img{aspect-ratio:9/16;object-fit:cover;object-position:top}
+.feature div{padding:16px 18px 20px}
+.feature h3{font-size:17px;margin-bottom:4px}
+.feature p{color:var(--muted);font-size:14px}
+.more{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+.group{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:20px;padding:22px 22px 18px}
+.group h3{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--cyan);margin-bottom:10px}
+.group ul{list-style:none;display:grid;gap:7px}
+.group li{font-size:14.5px;color:#c8d3ea;padding-left:20px;position:relative}
+.group li:before{content:"";position:absolute;left:0;top:9px;width:8px;height:8px;border-radius:50%;background:var(--blue);box-shadow:0 0 10px var(--blue)}
+.group li b{color:#fff;font-weight:600}
+.shots{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px 2px 18px;margin-top:34px}
+.shots{align-items:flex-start}.shots img{flex:0 0 auto;width:220px;height:auto;scroll-snap-align:start;border-radius:20px;border:1px solid var(--line)}
+.toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:30px 0 14px}
+.search{flex:1 1 280px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:15px 22px;color:var(--text);font:inherit;font-size:16px;outline:none}
+.search:focus{border-color:var(--blue);box-shadow:0 0 0 4px rgba(47,123,255,.18)}
+select{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:14px 16px;color:var(--text);font:inherit}
+.answer{display:none;border-radius:16px;padding:14px 18px;margin-bottom:18px;font-size:15.5px;border:1px solid}
+.answer.show{display:block}
+.answer.yes{background:rgba(46,230,166,.08);border-color:rgba(46,230,166,.35)}
+.answer.no{background:rgba(255,107,122,.08);border-color:rgba(255,107,122,.35)}
+.answer b{color:#fff}
+.answer .hint{color:var(--muted);font-size:14px;margin-top:4px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:8px 14px;border-radius:999px;font:600 13px Inter,sans-serif;cursor:pointer}
+.chip.on{background:var(--blue);border-color:var(--blue);color:#fff}
+.count{color:var(--muted);font-size:14px;margin-bottom:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
+.w{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;cursor:pointer;transition:transform .15s,border-color .15s;text-align:left;color:inherit;font:inherit;padding:0}
+.w:hover{transform:translateY(-3px);border-color:var(--blue)}
+.w .thumb{aspect-ratio:16/9;background:#0b1630 center/cover no-repeat;position:relative}
+.w .thumb .lvl{position:absolute;top:10px;left:10px;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;background:rgba(4,6,13,.75);padding:4px 10px;border-radius:999px}
+.w .body{padding:14px 16px 16px}
+.w h3{font-family:Anton,sans-serif;font-weight:400;font-size:24px;letter-spacing:.02em;text-transform:uppercase;line-height:1.05;margin-bottom:6px}
+.w .meta{display:flex;flex-wrap:wrap;gap:6px 12px;color:var(--muted);font-size:13px}
+.w .cat{color:var(--cyan);font-size:12px;font-weight:600;margin-bottom:4px}
+.index{margin-top:56px;border-top:1px solid var(--line);padding-top:40px}
+.index h3{font-size:22px;margin-bottom:6px}
+.cols{columns:3 260px;column-gap:28px;margin-top:20px}
+.cat-block{break-inside:avoid;margin-bottom:22px}
+.cat-block h4{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--cyan);margin-bottom:6px}
+.cat-block ul{list-style:none}
+.cat-block li{font-size:14.5px;padding:3px 0;border-bottom:1px dashed rgba(27,39,68,.7);display:flex;justify-content:space-between;gap:10px}
+.cat-block li a:hover{color:var(--cyan)}
+.cat-block li span{color:var(--muted);font-size:12.5px;white-space:nowrap}
+details.ex{margin-top:26px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px 20px}
+details.ex summary{cursor:pointer;font-weight:700}
+details.ex p{columns:4 180px;column-gap:20px;font-size:13.5px;color:#c8d3ea;margin-top:14px;line-height:1.9}
+dialog{margin:auto;border:1px solid var(--line);border-radius:22px;background:var(--bg2);color:var(--text);max-width:720px;width:calc(100% - 32px);padding:0;max-height:88vh}
+dialog::backdrop{background:rgba(0,0,0,.7);backdrop-filter:blur(4px)}
+.dhead{position:relative;aspect-ratio:21/8;background:#0b1630 center/cover no-repeat}
+.dhead button{position:absolute;top:12px;right:12px;width:38px;height:38px;border-radius:50%;border:0;background:rgba(4,6,13,.8);color:#fff;font-size:20px;cursor:pointer}
+.dbody{padding:22px 24px 28px}
+.dbody h3{font-family:Anton,sans-serif;font-weight:400;font-size:40px;text-transform:uppercase;line-height:1}
+.day{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin-top:12px}
+.day h4{display:flex;justify-content:space-between;font-size:15px;margin-bottom:8px}
+.day h4 span{color:var(--muted);font-weight:500}
+.day ol{list-style:none;counter-reset:e}
+.day li{counter-increment:e;display:flex;gap:10px;justify-content:space-between;padding:7px 0;border-top:1px solid rgba(27,39,68,.6);font-size:14.5px}
+.day li:first-child{border-top:0}
+.day li::before{content:counter(e);color:var(--blue);font-weight:700;width:18px;flex:none}
+.day li b{flex:1;font-weight:500}
+.day li i{color:var(--muted);font-style:normal;white-space:nowrap}
+.plans{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:36px;max-width:860px}
+.plan{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:28px}
+.plan.pro{background:radial-gradient(ellipse at 80% 0,rgba(47,123,255,.3),transparent 60%),var(--card2);border-color:rgba(47,123,255,.6);box-shadow:var(--glow)}
+.plan h3{font-family:Anton,sans-serif;font-weight:400;font-size:34px;text-transform:uppercase;line-height:1}
+.plan .price{color:var(--muted);margin:8px 0 16px}
+.plan .price b{color:#fff;font-size:22px}
+.plan ul{list-style:none;display:grid;gap:8px;font-size:15px;color:#c8d3ea}
+.plan li:before{content:"✓";color:var(--ok);font-weight:800;margin-right:10px}
+.plan li.x:before{content:"•";color:var(--muted)}
+.faq{max-width:860px;margin-top:30px}
+.faq details{border-bottom:1px solid var(--line);padding:18px 4px}
+.faq summary{cursor:pointer;font-weight:600;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"+";color:var(--cyan);font-size:22px;line-height:1}
+.faq details[open] summary:after{content:"–"}
+.faq details p{color:var(--muted);margin-top:10px;font-size:15.5px}
+.policy{max-width:860px;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:36px}
+.policy .date{color:var(--muted);margin-bottom:18px}
+.policy h3{font-size:18px;margin:26px 0 8px}
+.policy p,.policy li{color:#c8d3ea;font-size:15.5px}
+.policy ul{padding-left:20px}
+.policy a{color:var(--cyan);text-decoration:underline}
+.cta{text-align:center;background:radial-gradient(ellipse at 50% 0,rgba(47,123,255,.3),transparent 70%);border-top:1px solid var(--line)}
+.cta h2{margin-bottom:18px}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:28px}
+.fact{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
+.fact small{display:block;color:var(--muted);text-transform:uppercase;letter-spacing:.12em;font-size:11px;margin-bottom:4px}
+.fact a{color:var(--cyan)}
+footer{border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-size:13px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+footer a:hover{color:var(--text)}
+@media (max-width:900px){
+  header .hero{grid-template-columns:1fr}
+  .hero-shot{max-width:300px}
+  .features{grid-template-columns:repeat(2,1fr)}
+  .more,.facts{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .plans{grid-template-columns:1fr}
+  nav .links a:not(.pill){display:none}
+  .policy{padding:24px 20px}
+}
+@media (max-width:560px){
+  .features{grid-template-columns:1fr}
+  .feature{flex-direction:row;align-items:center}
+  .feature img{width:40%;flex:none}
+  .w h3{font-size:22px}
+  .shots img{width:170px}
+}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="logo" href="#top"><img src="elevon/icon.png" alt="Elevon">ELEVON <small>by Lewe Tech</small></a>
+  <div class="links"><a href="#features">Features</a><a href="#workouts">Workouts</a><a href="#premium">Premium</a><a href="#faq">FAQ</a><a href="#privacy">Privacy</a><a class="pill" href="index.html">Lewe Tech</a></div>
+</div></nav>
+
+<main>
+<header id="top"><div class="wrap hero">
+  <div>
+    <span class="kicker">⚡ Free · No sign-up · Just train</span>
+    <h1 class="display">Train like<br><span class="grad">a beast</span></h1>
+    <p class="lead">Elevon is a free fitness app with {{NW}} ready-made workouts and {{NE}} guided exercises – strength, muscle gain, fat loss, HIIT, yoga, boxing, calisthenics and more – plus run tracking, nutrition, sleep and a daily readiness score. No account needed.</p>
+    <div class="ctas">
+      <a class="btn" href="{{PLAY}}" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.6 1.8 13.5 12l-9.9 10.2c-.4-.2-.6-.6-.6-1.1V2.9c0-.5.2-.9.6-1.1Zm11.3 8.8 2.6-2.6 3.5 2c1 .6 1 1.6 0 2.2l-3.5 2-2.6-2.6L13.5 12l1.4-1.4ZM5 1.2l11 6.3-2.6 2.6L5 1.2Zm0 21.6 8.4-8.9 2.6 2.6L5 22.8Z"/></svg>Get it on Google Play</a>
+      <a class="btn ghost" href="#workouts">Search workouts</a>
+    </div>
+    <p class="soon">Android: available now on Google Play · iPhone: coming soon to the App Store</p>
+  </div>
+  <img class="hero-shot" src="elevon/train-like-a-beast.jpg" alt="Elevon app showing workout programs for every goal" width="380" height="676">
+</div>
+<div class="wrap"><div class="stats">
+  <div class="stat"><b>{{NW}}</b><span>ready-made workouts</span></div>
+  <div class="stat"><b>{{NE}}</b><span>guided exercises</span></div>
+  <div class="stat"><b>{{NC}}</b><span>training styles</span></div>
+  <div class="stat"><b>0</b><span>sign-ups needed</span></div>
+</div></div></header>
+
+<section id="features"><div class="wrap">
+  <span class="kicker">Everything in the app</span>
+  <h2 class="display">Built to <span class="grad">keep you going</span></h2>
+  <p class="sub">Not just a list of exercises. Elevon plans your training, guides every rep, tracks your runs, food and sleep, and keeps you motivated.</p>
+  <div class="features">
+    <div class="feature"><img src="elevon/train-like-a-beast.jpg" alt="Elevon workout programs" loading="lazy"><div><h3>Programs for every goal</h3><p>{{NW}} ready-made workouts: splits, full body, challenges and sport-specific plans, from 5 to 60 minutes.</p></div></div>
+    <div class="feature"><img src="elevon/build-real-strength.jpg" alt="Elevon strength programs" loading="lazy"><div><h3>Real strength programs</h3><p>Classic 5×5, PHUL, Push/Pull/Legs, Powerbuilding and an 8-week strength plan.</p></div></div>
+    <div class="feature"><img src="elevon/master-every-move.jpg" alt="Elevon exercise guides" loading="lazy"><div><h3>Exercise guides</h3><p>Visual guides show the muscles you work, with sets, reps, a timer and sound cues.</p></div></div>
+    <div class="feature"><img src="elevon/your-personal-motivator.jpg" alt="Elevon Coach" loading="lazy"><div><h3>Elevon Coach</h3><p>Your personal motivator. Tap “Motivate me” and it cheers you on, right on your phone.</p></div></div>
+    <div class="feature"><img src="elevon/build-your-own-workout.jpg" alt="Build your own workout in Elevon" loading="lazy"><div><h3>Build your own workout</h3><p>Add exercises, reps and weight in kg or lb, and keep a history of every set.</p></div></div>
+    <div class="feature"><img src="elevon/never-miss-a-day.jpg" alt="Elevon daily streak" loading="lazy"><div><h3>Streaks, XP &amp; levels</h3><p>Check in daily, grow your streak, earn XP, level up and use Skip Passes on rest days.</p></div></div>
+    <div class="feature"><img src="elevon/fuel-your-gains.jpg" alt="Elevon nutrition tracking" loading="lazy"><div><h3>Nutrition</h3><p>Calorie goals for fat loss, maintenance or muscle gain, a meal plan and meals with full macros.</p></div></div>
+    <div class="feature"><img src="elevon/recover-like-a-pro.jpg" alt="Elevon sleep tracking" loading="lazy"><div><h3>Sleep &amp; recovery</h3><p>Sleep score, sleep debt, bedtime suggestions and a daily readiness score.</p></div></div>
+  </div>
+
+  <div class="more">
+    <div class="group"><h3>Training</h3><ul>
+      <li><b>{{NW}} ready-made workouts</b> in {{NC}} categories</li>
+      <li><b>{{NE}} guided exercises</b> with muscle visuals</li>
+      <li>Sets, reps and rest for every day of every plan</li>
+      <li>Built-in workout timer and sound cues</li>
+      <li>Custom workouts with reps, weight and date</li>
+      <li>Full workout history and progress analysis</li>
+      <li>Estimated calories for every session</li>
+    </ul></div>
+    <div class="group"><h3>Running &amp; health data</h3><ul>
+      <li><b>Track Your Run</b> with GPS: route map, distance, pace, splits and calories</li>
+      <li>Run history saved on your phone</li>
+      <li><b>Health Connect</b> (Android) and <b>Apple Health</b> (iOS)</li>
+      <li>Steps, active calories, heart rate, resting heart rate and HRV</li>
+      <li>Sleep and body weight from your watch or band</li>
+      <li><b>Daily readiness score</b> from your activity, heart and sleep</li>
+    </ul></div>
+    <div class="group"><h3>Nutrition, weight &amp; sleep</h3><ul>
+      <li>Calorie goals: fat loss, maintain, muscle gain or custom</li>
+      <li>Meal plan and calorie log with protein, carbs and fat</li>
+      <li>Body weight log, weight goal and weight trend</li>
+      <li>Sleep quality, wake-ups, mood on waking and habits</li>
+      <li>Weekly sleep score, sleep debt and bedtime suggestions</li>
+      <li>Meal, check-in and wind-down reminders</li>
+    </ul></div>
+    <div class="group"><h3>Motivation</h3><ul>
+      <li><b>Elevon Coach</b> personal motivator</li>
+      <li>Daily check-ins, current streak and best streak</li>
+      <li>XP, levels and Skip Passes</li>
+      <li>30-day challenges, including 30 Days Abs</li>
+    </ul></div>
+    <div class="group"><h3>Privacy</h3><ul>
+      <li><b>No account</b>: no email, password or profile</li>
+      <li>Workouts, meals, weight and sleep stay <b>on your device</b></li>
+      <li>Works offline at the gym</li>
+      <li>Health data is never sold or used for ads</li>
+    </ul></div>
+    <div class="group"><h3>Premium</h3><ul>
+      <li>Free to download and use</li>
+      <li><b>Elevon Premium</b> removes every ad</li>
+      <li>Weekly, monthly or yearly subscription</li>
+      <li>Cancel any time in Google Play or the App Store</li>
+    </ul></div>
+  </div>
+</div></section>
+
+<section id="screens" style="padding-top:20px"><div class="wrap">
+  <span class="kicker">Screenshots</span>
+  <h2 class="display">See it <span class="grad">in action</span></h2>
+  <div class="shots">
+    <img src="s1.webp" alt="Elevon screenshot 1" loading="lazy"><img src="s2.webp" alt="Elevon screenshot 2" loading="lazy"><img src="s3.webp" alt="Elevon screenshot 3" loading="lazy"><img src="s4.webp" alt="Elevon screenshot 4" loading="lazy"><img src="s5.webp" alt="Elevon screenshot 5" loading="lazy"><img src="s6.webp" alt="Elevon screenshot 6" loading="lazy"><img src="s7.webp" alt="Elevon screenshot 7" loading="lazy"><img src="s8.webp" alt="Elevon screenshot 8" loading="lazy">
+  </div>
+</div></section>
+
+<section id="workouts" style="background:var(--bg2)"><div class="wrap">
+  <span class="kicker">The library</span>
+  <h2 class="display">Is your workout <span class="grad">in Elevon?</span></h2>
+  <p class="sub">Type a workout name or an exercise (for example <i>5x5</i>, <i>push pull legs</i>, <i>yoga</i>, <i>squat</i> or <i>boxing</i>). You'll see straight away whether Elevon has it. Tap any workout to see every day, exercise, and the sets and reps.</p>
+  <div class="toolbar">
+    <input class="search" id="q" type="search" placeholder="Search a workout or exercise name…" aria-label="Search Elevon workouts by name" autocomplete="off">
+    <select id="lvl" aria-label="Filter by level"><option value="">All levels</option></select>
+  </div>
+  <div class="answer" id="ans" role="status" aria-live="polite"></div>
+  <div class="chips" id="chips"></div>
+  <div class="count" id="count"></div>
+  <div class="grid" id="grid"></div>
+
+  <div class="index" id="all-workouts">
+    <h3>All {{NW}} ready-made workouts in Elevon</h3>
+    <p class="sub" style="font-size:15px">The complete list of workouts in the app, by category. If a name is here, the workout is in Elevon.</p>
+    <div class="cols">
+{{STATIC_WORKOUTS}}
+    </div>
+    <details class="ex" id="all-exercises">
+      <summary>All {{NE}} exercises used in Elevon's workouts (A–Z)</summary>
+      <p>{{STATIC_EXERCISES}}</p>
+    </details>
+  </div>
+</div></section>
+
+<section id="premium"><div class="wrap">
+  <span class="kicker">Free &amp; Premium</span>
+  <h2 class="display">Free to train. <span class="grad">Premium</span> for zero ads.</h2>
+  <p class="sub">Every workout and feature is in the free app. Premium removes the ads.</p>
+  <div class="plans">
+    <div class="plan">
+      <h3>Free</h3>
+      <p class="price"><b>€0</b> · no account needed</p>
+      <ul>
+        <li>All {{NW}} workouts and {{NE}} exercises</li>
+        <li>Run tracking, nutrition, sleep and readiness</li>
+        <li>Custom workouts, streaks and Elevon Coach</li>
+        <li class="x">A short video ad before a workout and one ad halfway through</li>
+      </ul>
+    </div>
+    <div class="plan pro">
+      <h3>Premium</h3>
+      <p class="price">from <b>€1</b> / month</p>
+      <ul>
+        <li>Everything in Free</li>
+        <li>No ads, ever</li>
+        <li>Weekly, monthly or yearly plan</li>
+        <li>Monthly plan may include a free trial</li>
+        <li>Cancel any time in Google Play or the App Store</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<section id="faq" style="background:var(--bg2)"><div class="wrap">
+  <span class="kicker">FAQ</span>
+  <h2 class="display">Questions?</h2>
+  <div class="faq">
+{{FAQ_HTML}}
+  </div>
+</div></section>
+
+<section id="privacy"><div class="wrap">
+  <div class="policy">
+    <h2 class="display">Privacy <span class="grad">Policy</span></h2>
+{{PRIVACY}}
+  </div>
+</div></section>
+
+<section id="contact" style="background:var(--bg2)"><div class="wrap">
+  <span class="kicker">About us</span>
+  <h2 class="display">Made in <span class="grad">Finland</span></h2>
+  <p class="sub">Elevon is made by Lewe Tech Oy, a software company from Tampere, Finland. We also make <a href="https://happyhuman.info" style="color:var(--cyan)">HappyHuman</a> and <a href="friendspin.html" style="color:var(--cyan)">FriendSpin</a>.</p>
+  <div class="facts">
+    <div class="fact"><small>Company</small>Lewe Tech Oy</div>
+    <div class="fact"><small>Address</small>Papinkatu 8, 33200 Tampere, Finland</div>
+    <div class="fact"><small>Email</small><a href="mailto:lenni@lewetech.info">lenni@lewetech.info</a></div>
+  </div>
+</div></section>
+
+<section class="cta" id="download"><div class="wrap">
+  <img src="elevon/icon.png" alt="" style="width:84px;height:84px;border-radius:20px;margin:0 auto 18px;box-shadow:var(--glow)">
+  <h2 class="display">No sign-up. <span class="grad">Just train.</span></h2>
+  <p class="sub" style="margin:0 auto 26px">Download Elevon and start your first workout in seconds.</p>
+  <a class="btn" href="{{PLAY}}" rel="noopener">Get Elevon on Google Play</a>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <span>© <span id="yr">2026</span> Lewe Tech Oy · <a href="index.html">lewetech.info</a> · <a href="#privacy">Privacy</a> · <a href="friendspin.html">FriendSpin</a> · <a href="https://happyhuman.info">HappyHuman</a></span>
+  <span>Calories are estimates. Check with a doctor before starting a new training program.</span>
+</div></footer>
+
+<dialog id="dlg"><div class="dhead" id="dhead"><button type="button" aria-label="Close" onclick="dlg.close()">×</button></div><div class="dbody" id="dbody"></div></dialog>
+
+<script>
+var WORKOUTS = {{WORKOUTS_JSON}};
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  $('yr').textContent = new Date().getFullYear();
+  var esc = function (s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
+  var norm = function (s) { return String(s).toLowerCase().replace(/×/g, 'x').replace(/&/g, 'and').replace(/[^a-z0-9]+/g, ''); };
+  var cats = [], levels = [];
+  WORKOUTS.forEach(function (w) {
+    if (cats.indexOf(w.cat) < 0) cats.push(w.cat);
+    if (w.level && levels.indexOf(w.level) < 0) levels.push(w.level);
+    var ex = {}; w.days.forEach(function (d) { d.ex.forEach(function (e) { ex[e.n] = 1; }); });
+    w._ex = Object.keys(ex); w._n = norm(w.name); w._exn = w._ex.map(norm);
+  });
+  levels.forEach(function (l) { var o = document.createElement('option'); o.value = l; o.textContent = l; $('lvl').appendChild(o); });
+
+  var cat = '';
+  function chips() {
+    $('chips').innerHTML = ['All'].concat(cats).map(function (c) {
+      var on = (c === 'All' && !cat) || c === cat;
+      return '<button class="chip' + (on ? ' on' : '') + '" data-c="' + esc(c) + '">' + esc(c) + '</button>';
+    }).join('');
+  }
+  $('chips').addEventListener('click', function (e) {
+    var b = e.target.closest('.chip'); if (!b) return;
+    cat = b.dataset.c === 'All' ? '' : b.dataset.c; chips(); render();
+  });
+  function kcal(w) {
+    var k = w.days.map(function (d) { return d.kcal; }).filter(Boolean);
+    if (!k.length) return '';
+    var lo = Math.min.apply(null, k), hi = Math.max.apply(null, k);
+    return (lo === hi ? '~' + lo : '~' + lo + '–' + hi) + ' kcal';
+  }
+  function matches(w, q) {
+    if (!q) return true;
+    if (w._n.indexOf(q) >= 0 || norm(w.cat + w.level).indexOf(q) >= 0) return true;
+    return w._exn.some(function (e) { return e.indexOf(q) >= 0; });
+  }
+  function names(list) {
+    var s = list.slice(0, 6).map(function (w) { return '<b>' + esc(w.name) + '</b>'; }).join(', ');
+    return s + (list.length > 6 ? ' and ' + (list.length - 6) + ' more' : '');
+  }
+  function answer(raw, q) {
+    var a = $('ans');
+    if (!q) { a.className = 'answer'; a.innerHTML = ''; return; }
+    var exact = WORKOUTS.filter(function (w) { return w._n === q; });
+    var byName = WORKOUTS.filter(function (w) { return w._n.indexOf(q) >= 0; });
+    var exNames = {}; var byEx = WORKOUTS.filter(function (w) {
+      return w._ex.some(function (e, i) { if (w._exn[i].indexOf(q) >= 0) { exNames[e] = 1; return true; } return false; });
+    });
+    var h;
+    if (exact.length) h = '✅ <b>Yes!</b> Elevon has a ready-made workout called <b>“' + esc(exact[0].name) + '”</b> (' + esc(exact[0].cat) + ', ' + esc(exact[0].level) + ', ' + exact[0].days.length + ' day' + (exact[0].days.length === 1 ? '' : 's') + '). Tap it below to see every exercise.';
+    else if (byName.length) h = '✅ <b>Yes</b>, ' + byName.length + ' workout' + (byName.length === 1 ? ' in Elevon matches “' : 's in Elevon match “') + esc(raw) + '”: ' + names(byName) + '.';
+    else if (byEx.length) { var en = Object.keys(exNames); h = '✅ <b>Yes</b>, “' + esc(raw) + '” is in Elevon as an exercise (' + en.slice(0, 4).map(esc).join(', ') + (en.length > 4 ? '…' : '') + '). It is used in ' + byEx.length + ' workout' + (byEx.length === 1 ? '' : 's') + ': ' + names(byEx) + '.'; }
+    else { a.className = 'answer show no'; a.innerHTML = '❌ <b>No</b>, Elevon has no ready-made workout or exercise called “' + esc(raw) + '” yet.<div class="hint">Try a shorter word (e.g. “full body”, “abs”, “run”, “stretch”), or build it yourself with Custom workouts in the app.</div>'; return; }
+    a.className = 'answer show yes'; a.innerHTML = h;
+  }
+  var t;
+  function render() {
+    var raw = $('q').value.trim(), q = norm(raw), lv = $('lvl').value;
+    answer(raw, q);
+    var list = WORKOUTS.filter(function (w) { return (!cat || w.cat === cat) && (!lv || w.level === lv) && matches(w, q); });
+    $('count').textContent = list.length + ' workout' + (list.length === 1 ? '' : 's');
+    $('grid').innerHTML = list.map(function (w) {
+      var weeks = w.weeks && w.weeks !== '∞' ? w.weeks + ' weeks · ' : '';
+      return '<button class="w" data-id="' + w.id + '">' +
+        '<div class="thumb" style="background-image:url(\'' + esc(w.img) + '\')"><span class="lvl">' + esc(w.level) + '</span></div>' +
+        '<div class="body"><div class="cat">' + esc(w.cat) + '</div><h3>' + esc(w.name) + '</h3>' +
+        '<div class="meta"><span>' + weeks + w.days.length + ' day' + (w.days.length === 1 ? '' : 's') + '</span><span>' + w._ex.length + ' exercises</span><span>' + kcal(w) + '</span></div></div></button>';
+    }).join('');
+    clearTimeout(t);
+    t = setTimeout(function () {
+      var u = new URL(location.href);
+      if (raw) u.searchParams.set('q', raw); else u.searchParams.delete('q');
+      history.replaceState(null, '', u.pathname + u.search + u.hash);
+    }, 400);
+  }
+  $('q').addEventListener('input', render);
+  $('lvl').addEventListener('change', render);
+  $('grid').addEventListener('click', function (e) {
+    var b = e.target.closest('.w'); if (!b) return;
+    var w = WORKOUTS.filter(function (x) { return String(x.id) === b.dataset.id; })[0]; if (!w) return;
+    $('dhead').style.backgroundImage = "url('" + w.img.replace(/'/g, '%27') + "')";
+    var weeks = w.weeks && w.weeks !== '∞' ? ' · ' + w.weeks + ' weeks' : '';
+    $('dbody').innerHTML = '<div class="kicker" style="margin-bottom:10px">' + esc(w.cat) + ' · ' + esc(w.level) + esc(weeks) + '</div>' +
+      '<h3>' + esc(w.name) + '</h3>' +
+      w.days.map(function (d) {
+        return '<div class="day"><h4>Day ' + d.day + '<span>' + d.ex.length + ' exercises' + (d.kcal ? ' · ~' + d.kcal + ' kcal' : '') + '</span></h4><ol>' +
+          d.ex.map(function (x) { var s = x.s && x.s.length <= 32 ? x.s : ''; return '<li><b>' + esc(x.n) + '</b><i>' + esc(s) + '</i></li>'; }).join('') + '</ol></div>';
+      }).join('');
+    $('dlg').showModal();
+    $('dlg').scrollTop = 0;
+  });
+  $('dlg').addEventListener('click', function (e) { if (e.target === $('dlg')) $('dlg').close(); });
+  var start = new URLSearchParams(location.search).get('q');
+  if (start) $('q').value = start;
+  chips(); render();
+  if (start) setTimeout(function () { $('workouts').scrollIntoView(); }, 50);
+})();
+</script>
+</body>
+</html>
