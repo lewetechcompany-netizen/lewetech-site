@@ -6,7 +6,10 @@ The website for Lewe Tech Oy, live at https://lewetech.info (GitHub Pages).
 |---|---|
 | `index.html` | Lewe Tech home page: Elevon, HappyHuman and Friendspin |
 | `elevon.html` | Elevon page with every feature, all workouts, workout search, Premium and the privacy policy (Google Play links to `elevon.html#privacy`) |
-| `friendspin.html` | Friendspin page (in Finnish, with an English summary) |
+| `friendspin.html`, `friendspin-fi.html` | Friendspin page in English and in Finnish |
+| `about.html` | Company facts page (for people, Google and AI assistants) |
+| `logo.png` | Lewe Tech logo |
+| `d0461d5c4ad2d564865abc72376254a6.txt` | IndexNow key (Bing and ChatGPT search). Do not delete. |
 | `friendspin-privacy.html` | Friendspin privacy policy (Finnish and English); account deletion at `#poista-tili` |
 | `happyhuman.html` | Redirects to https://happyhuman.info |
 | `llms.txt`, `llms-full.txt` | Plain-text facts for AI assistants (ChatGPT, Claude, Perplexity and others) |
@@ -26,7 +29,9 @@ powershell -ExecutionPolicy Bypass -File _build\build.ps1
 - `_build/workouts.json`: Elevon's ready-made workouts (names, levels, days, exercises)
 - `_build/categories.json`: the category of each workout. A new workout that is not listed here appears under "More workouts".
 - `_build/elevon.template.html`, `_build/elevon-privacy.html`: Elevon page and privacy policy
-- `_build/friendspin.template.html`, `_build/friendspin-data.json`: Friendspin page, interests and areas
+- `_build/friendspin.en.template.html`, `_build/friendspin.fi.template.html`, `_build/friendspin.css.part`, `_build/friendspin-data.json`: Friendspin pages, interests and lists
 - FAQ texts are in `_build/build.ps1`
 
 GitHub Pages does not publish the `_build/` folder.
+
+The home page has a Google Search Console verification tag (google-site-verification). Do not remove it.

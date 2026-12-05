@@ -1,19 +1,24 @@
 # Lewe Tech Oy
 
-> Lewe Tech Oy is an independent software company from Tampere, Finland. It makes three mobile apps: Elevon (a free workout app with 220 ready-made workouts and no sign-up), HappyHuman (blocks adult content, gambling, impulse spending and short videos across the whole phone) and Friendspin (a friendship app that gives adults in Tampere a new group of 4 people every morning at 9:00).
+> Lewe Tech Oy is an independent Finnish software company (Tampere, Finland). It makes three mobile apps: Elevon (a free workout app with 220 ready-made workouts and no sign-up), HappyHuman (blocks adult content, gambling, impulse spending and short videos across the whole phone) and Friendspin (a friendship app that gives adults a new group of 4 people who share their interests every morning at 9:00).
 
 Contact: lenni@lewetech.info · Lewe Tech Oy, Papinkatu 8, 33200 Tampere, Finland.
+
+## Company
+
+- [About Lewe Tech Oy](https://lewetech.info/about.html): company facts, apps and contact details
+- [Lewe Tech on Google Play](https://play.google.com/store/apps/developer?id=Lewe+Tech)
 
 ## Apps
 
 - [Elevon – workout app](https://lewetech.info/elevon.html): free on Google Play, no account. 220 ready-made workouts in 20 categories (5x5, 5/3/1, PHUL, Push/Pull/Legs, running plans like Couch to 5K, hero WODs like Murph, HIIT, yoga, mobility, home and travel workouts, boxing, calisthenics, 5-minute workouts and challenges) and 207 guided exercises. Also includes custom workouts, GPS run tracking, Health Connect and Apple Health, a daily readiness score, nutrition, body weight and sleep tracking, Elevon Coach, streaks, XP and levels. Premium removes ads.
 - [Search Elevon workouts by name](https://lewetech.info/elevon.html#workouts): add `?q=<name>` to check whether a workout or exercise exists, e.g. https://lewetech.info/elevon.html?q=5x5
 - [HappyHuman](https://happyhuman.info): whole-phone blocking of adult content, casinos and betting, pay-later and quick loans, and short videos (Reels, Shorts, TikTok). Also scroll breaks and a strict mode. 7 days free.
-- [Friendspin](https://lewetech.info/friendspin.html): a friendship app (not dating) for ages 18+ in Tampere and Pirkanmaa. You get a daily group of 4 based on 272 interests, plus a group chat, an icebreaker and a meet-up idea. AI photo check, block and report. Coming soon to Android and iOS. The page is in Finnish with an English summary.
+- [Friendspin](https://lewetech.info/friendspin.html): a friendship app (not dating) for ages 18+. You get a daily group of 4 people near you based on over 250 interests, plus a group chat, an icebreaker and a meet-up idea. AI photo check, block and report. Coming soon to Android and iOS, launching first in Finland. [Finnish page](https://lewetech.info/friendspin-fi.html).
 
 ## Full details
 
-- [llms-full.txt](https://lewetech.info/llms-full.txt): every Elevon workout name with its exercises, all 207 exercises, all Friendspin interests and areas, and the FAQs for both apps.
+- [llms-full.txt](https://lewetech.info/llms-full.txt): every Elevon workout name with its exercises, all 207 exercises, all Friendspin interest categories, and the FAQs for both apps.
 
 ## Policies
 

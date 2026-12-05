@@ -1,8 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://lewetech.info/</loc><lastmod>2026-12-05</lastmod><priority>1.0</priority></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://lewetech.info/</loc><lastmod>2026-12-05</lastmod><priority>1</priority></url>
   <url><loc>https://lewetech.info/elevon.html</loc><lastmod>2026-12-05</lastmod><priority>0.9</priority></url>
-  <url><loc>https://lewetech.info/friendspin.html</loc><lastmod>2026-12-05</lastmod><priority>0.9</priority></url>
+  <url><loc>https://lewetech.info/friendspin.html</loc><lastmod>2026-12-05</lastmod><priority>0.9</priority><xhtml:link rel="alternate" hreflang="en" href="https://lewetech.info/friendspin.html"/><xhtml:link rel="alternate" hreflang="fi" href="https://lewetech.info/friendspin-fi.html"/></url>
+  <url><loc>https://lewetech.info/friendspin-fi.html</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority><xhtml:link rel="alternate" hreflang="en" href="https://lewetech.info/friendspin.html"/><xhtml:link rel="alternate" hreflang="fi" href="https://lewetech.info/friendspin-fi.html"/></url>
+  <url><loc>https://lewetech.info/about.html</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
   <url><loc>https://lewetech.info/friendspin-privacy.html</loc><lastmod>2026-12-05</lastmod><priority>0.6</priority></url>
   <url><loc>https://lewetech.info/llms.txt</loc><lastmod>2026-12-05</lastmod><priority>0.5</priority></url>
   <url><loc>https://lewetech.info/llms-full.txt</loc><lastmod>2026-12-05</lastmod><priority>0.5</priority></url>

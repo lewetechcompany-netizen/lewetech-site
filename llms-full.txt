@@ -1,12 +1,15 @@
-# Lewe Tech Oy – full app facts
+# Lewe Tech Oy – full facts
 
-> Complete, plain-text facts about the apps made by Lewe Tech Oy (Tampere, Finland): Elevon, HappyHuman and Friendspin. Generated from the app data. Website: https://lewetech.info/
+> Complete, plain-text facts about Lewe Tech Oy, a Finnish software company, and its apps Elevon, HappyHuman and Friendspin. Generated from the app data. Website: https://lewetech.info/
 
 ## Company
-- Name: Lewe Tech Oy (Lewe Tech)
-- Address: Papinkatu 8, 33200 Tampere, Finland
+- Name: Lewe Tech Oy (also written Lewe Tech, LeweTech)
+- What it does: designs and builds privacy-first mobile apps for fitness, digital wellbeing and friendship
+- Country: Finland. Address: Papinkatu 8, 33200 Tampere, Finland
 - Email: lenni@lewetech.info
-- Apps: Elevon (fitness), HappyHuman (digital wellbeing / content blocking), Friendspin (friendship app for Tampere)
+- Website: https://lewetech.info/ · About page: https://lewetech.info/about.html
+- Google Play developer page: https://play.google.com/store/apps/developer?id=Lewe+Tech
+- Apps: Elevon (workout and fitness app), HappyHuman (blocks adult content, gambling, impulse spending and short videos), Friendspin (friendship app)
 
 ## Elevon (workout app)
 - Page: https://lewetech.info/elevon.html
@@ -16,7 +19,7 @@
 - No account or sign-up. Workouts, runs, meals, weight and sleep data stay on the device. Works offline.
 - Content: 220 ready-made workouts in 20 categories, 207 different guided exercises.
 - Features: 220 ready-made workouts; 207 guided exercises with muscle visuals; Custom workout builder with workout history; GPS run tracking (route, distance, pace, splits, calories); Health Connect and Apple Health integration; Daily readiness score; Nutrition: calorie goals, meal plan, macros; Body weight log and trend; Sleep tracking, sleep score, sleep debt, bedtime suggestions; Elevon Coach motivator; Daily streaks, XP, levels and Skip Passes; Favourite programs; Progressive abs and core challenges; Works offline, no account needed; Premium subscription removes ads
-- Search any workout by name: https://lewetech.info/elevon.html?q=<name>  (e.g. ?q=5x5, ?q=yoga)
+- Search any workout by name: https://lewetech.info/elevon.html?q=<name>  (e.g. ?q=5x5, ?q=murph, ?q=couch%20to%205k)
 
 ### All 220 ready-made workouts in Elevon
 If a workout name is in this list, it is in the Elevon app. Format: name – category, level, length, exercises.
@@ -320,59 +323,55 @@ If a workout name is in this list, it is in the Elevon app. Format: name – cat
 - Scroll breaks: a calm pause after 20 minutes of scrolling
 - Strict mode: every block locked until the timer ends
 
-## Friendspin (friendship app, Tampere)
-- Page: https://lewetech.info/friendspin.html (Finnish, with an English summary)
-- Status: coming soon to Android (Google Play) and iPhone (App Store)
-- What it is: a friendship app (not a dating app) for adults 18+ in Tampere and Pirkanmaa, Finland. Every morning at 9:00 it matches you into a group of 4 people based on shared interests and your filters.
-- Each group gets a group chat, an icebreaker question of the day and a meet-up idea for a public place (e.g. coffee near the Tampere market hall, a walk on Pyynikki ridge, Rauhaniemi public sauna, frisbee golf at Kauppi, Tappara or Ilves games at Nokia Arena).
+## Friendspin (friendship app)
+- Page (English): https://lewetech.info/friendspin.html · Finnish: https://lewetech.info/friendspin-fi.html
+- Status: coming soon to Android (Google Play) and iPhone (App Store), launching first in Finland. The app is in Finnish.
+- What it is: a friendship app (not a dating app) for adults 18+. Every morning at 9:00 it matches you into a group of 4 people near you, based on shared interests and your filters.
+- Each group gets a group chat, an icebreaker question of the day and a meet-up idea for a public place (coffee, a walk, a public sauna, board games, frisbee golf, an escape room).
 - Chats of previous groups are kept. Pause mode. Block and report. AI checks every profile photo (no nudity, sexual content, violence or minors). Permanent account deletion.
-- Profile: 1–6 photos, short bio, area, birthday (18+), at least 3 of 272 interests in 17 categories, languages, life situation and what kind of company you are looking for.
+- Profile: 1–6 photos, short bio, area, date of birth (18+), at least 3 of over 250 interests, languages, life situation and what kind of company you are looking for.
 - Filters: age range, same-gender groups (optional), preferred interests, shared-interests-only mode.
-- Areas (Tampere): Keskusta · Kaakinmaa · Pyynikki · Amuri · Tammela · Kaleva · Pispala · Hyhky · Epilä · Lielahti · Lentävänniemi · Tesoma · Ikuri · Rahola · Hervanta · Hervantajärvi · Vuores · Hatanpää · Härmälä · Rautaharju · Peltolammi · Multisilta · Nekala · Vihioja · Kissanmaa · Kaukajärvi · Annala · Messukylä · Linnainmaa · Hallila · Takahuhti · Atala · Tasanne · Lukonmäki · Ojala · Sorila · Aitolahti · Teisko · Kämmenniemi · Muu Tampere
-- Areas (around Tampere): Pirkkala · Nokia · Kangasala · Lempäälä · Ylöjärvi · Orivesi · Vesilahti · Hämeenkyrö · Muu Pirkanmaa
-- Looking for: Uusia kavereita · Liikuntaseuraa · Kahvi- ja lounasseuraa · Peli-iltoja · Opiskelukavereita · Harrastusporukkaa · Kulttuuriseuraa · Viikonloppuseuraa · Juttuseuraa · Tutustua Tampereeseen · Kielitandemia
-- Life situations: Opiskelija · Työssäkäyvä · Yrittäjä · Etätyöläinen · Vuorotyöläinen · Uusi Tampereella · Vaihto-opiskelija · Työnhakija · Perheellinen · Eläkeläinen · Varusmies / siviilipalvelus · Välivuosi
-- Languages: Suomi · Englanti · Ruotsi · Viro · Venäjä · Ukraina · Arabia · Somali · Persia · Kurdi · Turkki · Espanja · Saksa · Ranska · Italia · Kiina · Vietnam · Thai · Hindi · Tagalog · Puola · Portugali · Viittomakieli
-- Interests – Liikunta ja urheilu: Juoksu · Polkujuoksu · Kävely · Kuntosali · Crossfit · Jooga · Pilates · Uinti · Pyöräily · Maastopyöräily · Spinning · Triathlon · Frisbeegolf · Golf · Tennis · Padel · Sulkapallo · Squash · Pöytätennis · Salibandy · Jalkapallo · Futsal · Koripallo · Lentopallo · Rantalentopallo · Jääkiekko · Pesäpallo · Käsipallo · Amerikkalainen jalkapallo · Rugby · Luistelu · Retkiluistelu · Hiihto · Laskettelu · Lumilautailu · Kiipeily · Boulderointi · Nyrkkeily · Kuntonyrkkeily · Kamppailulajit · Brasilialainen jujutsu · Tanssi · Paritanssi · Zumba · Ratsastus · Melonta · SUP-lautailu · Purjehdus · Suunnistus · Rullaluistelu · Skeittaus · Keilailu · Biljardi · Darts · Parkour · Kehonhuolto
-- Interests – Luonto ja ulkoilu: Retkeily · Vaellus · Telttailu · Kansallispuistot · Marjastus · Sienestys · Kalastus · Pilkkiminen · Lintubongaus · Luontokuvaus · Geokätköily · Revontulien bongaus · Mökkeily · Veneily · Puutarhanhoito · Viherkasvit · Metsästys · Eräretket
-- Interests – Suomalaista elämää: Sauna · Avantouinti · Kansankylpylät · Mölkky · Karaoke · Suomipop · Iskelmä · Kahvittelu · Kesätorit · Juhannus · Pulkkamäki · Kirppisten kiertely
-- Interests – Tampere: Tappara · Ilves · Särkänniemi · Pyynikin munkit · Mustamakkara · Tampereen kauppahalli · Näsinneula · Vapriikki · Muumimuseo · Tampereen teatterit · Tammerkosken rannat · Pispala · Hervanta · Tampereen saunat · Nokia Arenan tapahtumat · Tampereen festivaalit · Opiskelijatapahtumat · Näsijärvi ja Pyhäjärvi
-- Interests – Musiikki: Keikat · Festarit · Laulaminen · Kuorolaulu · Kitara · Piano · Rummut · Bändisoitto · Musiikin tekeminen · DJ-ys · Rock · Metalli · Pop · Suomirap · Hip hop · Elektroninen musiikki · Jazz · Klassinen musiikki · Indie · K-pop · Vinyylit · Musikaalit · Ooppera
-- Interests – Kulttuuri ja viihde: Teatteri · Elokuvat · Leffateatteri · Sarjat · Anime · Stand up · Improvisaatioteatteri · Museot · Taidenäyttelyt · Podcastit · Dokumentit · Kirjallisuus · Lukupiirit · Runous · Kirjoittaminen · Historia · Arkkitehtuuri · Sarjakuvat
-- Interests – Taide ja käsityöt: Piirtäminen · Maalaus · Valokuvaus · Keramiikka · Kuvanveisto · Neulominen · Virkkaus · Ompelu · Kirjonta · Puutyöt · Korujen teko · Kalligrafia · Graafinen suunnittelu · Digitaalinen taide · Askartelu · Tee se itse -projektit · Tuunaus ja kierrätys
-- Interests – Pelit: Videopelit · Konsolipelit · PC-pelit · Mobiilipelit · Lautapelit · Korttipelit · Roolipelit · Dungeons & Dragons · Shakki · Pakohuoneet · Pubivisat · Palapelit · E-urheilu · Retropelit · Keräilykorttipelit
-- Interests – Ruoka ja juoma: Ruoanlaitto · Leivonta · Kasvisruoka · Vegaaninen ruoka · Grillaus · Kahvilat · Kahvi · Tee · Ravintolat · Brunssit · Street food · Viinit · Pienpanimo-oluet · Alkoholittomat juomat · Fermentointi · Aasialainen keittiö · Italialainen keittiö · Meksikolainen keittiö · Sushi · Ruokatorit · Kokkikurssit
-- Interests – Oppiminen ja ura: Kielten opiskelu · Ohjelmointi · Teknologia · Tekoäly · Startupit · Yrittäjyys · Sijoittaminen · Talous · Tiede · Avaruus · Psykologia · Filosofia · Yhteiskunta ja politiikka · Tenttiseura · Itsensä kehittäminen · Verkostoituminen · Pelikehitys · Elektroniikka
-- Interests – Hyvinvointi: Meditaatio · Mindfulness · Hengitysharjoitukset · Terveellinen ruoka · Mielen hyvinvointi · Päihteetön elämäntapa · Venyttely · Unirytmi
-- Interests – Matkailu ja kulttuurit: Matkustaminen · Reppureissaus · Interrail · Kaupunkilomat · Eri kulttuurit · Vaihto-opiskelu · Kansainväliset ystävät · Ruokamatkailu · Matkailuautot · Lomat Lapissa
-- Interests – Yhteisö ja vaikuttaminen: Vapaaehtoistyö · Ympäristö ja ilmasto · Eläinten hyvinvointi · Järjestötoiminta · Partio · Usko ja hengellisyys · Sateenkaariyhteisö · Opiskelijajärjestöt · Kestävä elämäntapa · Kansalaisopiston kurssit
-- Interests – Eläimet: Koirat · Koiralenkit · Kissat · Hevoset · Lemmikit · Akvaariot · Matelijat
-- Interests – Tyyli ja muoti: Muoti · Second hand · Vintage · Kauneus ja meikit · Tatuoinnit · Sneakerit · Kellot
-- Interests – Tekniikka ja rakentelu: Autot · Moottoripyörät · Mopot ja skootterit · Pienoismallit · 3D-tulostus · Droonit · Tietokoneiden kasaus · Remontointi · Radio-ohjattavat
-- Interests – Perhe-elämä: Lapsiperhearki · Vauva-arki · Perheretket · Leikkipuistot · Vanhemmuus
+- Looking for: New friends · Workout buddies · Coffee and lunch company · Game nights · Study buddies · A hobby group · Culture company · Weekend company · Someone to talk to · Language tandem
+- Life situations: Student · Working · Entrepreneur · Remote worker · Shift worker · Exchange student · Job seeker · Parent · Retired · Conscript / civilian service · Gap year
+- Languages: Finnish · English · Swedish · Estonian · Russian · Ukrainian · Arabic · Somali · Persian · Kurdish · Turkish · Spanish · German · French · Italian · Chinese · Vietnamese · Thai · Hindi · Tagalog · Polish · Portuguese · Sign language
+- Interests – Sports & fitness (56): Running, gym, yoga, padel, floorball, ice hockey, climbing, dancing
+- Interests – Nature & outdoors (18): Hiking, camping, berry picking, fishing, birdwatching, northern lights
+- Interests – Finnish life (12): Sauna, ice swimming, mölkky, karaoke, summer markets, Midsummer
+- Interests – Music (23): Gigs, festivals, choir, guitar, metal, Finnish rap, K-pop
+- Interests – Culture & entertainment (18): Theatre, movies, anime, stand-up, museums, book clubs
+- Interests – Art & crafts (17): Drawing, photography, ceramics, knitting, woodwork, DIY
+- Interests – Games (15): Video games, board games, D&D, chess, escape rooms, pub quizzes
+- Interests – Food & drink (21): Cooking, baking, vegan food, brunch, street food, craft beer
+- Interests – Learning & career (18): Languages, coding, AI, startups, investing, space
+- Interests – Wellbeing (8): Meditation, mindfulness, breathing exercises, sober lifestyle
+- Interests – Travel & cultures (10): Backpacking, Interrail, city breaks, exchange studies, Lapland
+- Interests – Community & causes (10): Volunteering, climate, animal welfare, scouts, LGBTQ+ community
+- Interests – Animals (7): Dogs, dog walks, cats, horses, pets
+- Interests – Style & fashion (7): Fashion, second hand, vintage, tattoos, sneakers
+- Interests – Tech & making (9): Cars, motorcycles, 3D printing, drones, PC building
+- Interests – Family life (5): Everyday family life, baby life, family trips, playgrounds, parenting
+- Privacy policy and account deletion: https://lewetech.info/friendspin-privacy.html (delete account: https://lewetech.info/friendspin-privacy.html#delete-account)
 
-- Privacy policy and account deletion: https://lewetech.info/friendspin-privacy.html (delete account: https://lewetech.info/friendspin-privacy.html#poista-tili)
-
-### Friendspin FAQ (Finnish)
-- K: Mikä Friendspin on?
-  V: Friendspin on tamperelainen kaverisovellus täysi-ikäisille. Joka aamu klo 9 se arpoo sinulle 4 hengen porukan Tampereen seudulta yhteisten kiinnostusten perusteella. Porukalla on oma ryhmächat, päivän jäänmurtaja ja tapaamisidea.
-- K: Onko Friendspin deittisovellus?
-  V: Ei ole. Friendspin on kaverisovellus, jonka tarkoitus on löytää uusia kavereita ja seuraa harrastuksiin, kahville tai peli-iltoihin.
-- K: Missä Friendspin toimii?
-  V: Tampereella ja sen kehyskunnissa: Pirkkala, Nokia, Kangasala, Lempäälä, Ylöjärvi, Orivesi, Vesilahti, Hämeenkyrö ja muu Pirkanmaa.
-- K: Milloin porukka arvotaan?
-  V: Joka aamu klo 9 Suomen aikaa. Porukassa on 4 henkeä, ja arvonta suosii ihmisiä, joilla on kanssasi yhteisiä kiinnostuksia ja jotka sopivat suodattimiisi.
-- K: Mitä profiiliin tarvitaan?
-  V: Nimi, syntymäpäivä (18+), alue, 1–6 kuvaa, lyhyt esittely ja vähintään 3 kiinnostusta. Valittavana on 272 kiinnostusta 17 kategoriassa. Lisäksi voit kertoa kielesi, elämäntilanteesi ja millaista seuraa haet.
-- K: Miten kuvat tarkistetaan?
-  V: Tekoäly tarkistaa jokaisen kuvan ennen kuin muut näkevät sen. Kuvissa ei saa olla alastomuutta, seksuaalista sisältöä, väkivaltaa eikä alaikäisiä.
-- K: Voinko pitää taukoa?
-  V: Kyllä. Kun kytket arvonnan pois päältä, et saa uutta porukkaa ennen kuin palaat mukaan.
-- K: Voinko poistaa tilini?
-  V: Kyllä. Sovelluksen asetuksista (Poista tili) profiilisi, kuvasi ja kirjautumistilisi poistetaan pysyvästi. Ilman sovellusta voit pyytää poistoa osoitteesta lenni@lewetech.info. Lisätietoja: lewetech.info/friendspin-privacy.html.
-- K: Mitä tietoja Friendspin kerää?
-  V: Google-kirjautumisen tiedot, profiilisi (nimi, syntymäpäivä, sukupuoli, alue, esittely, kuvat, kiinnostukset, kielet), suodattimet, porukat ja chat-viestit. Kuvat tarkistetaan tekoälyllä (Google Gemini). Tietoja ei myydä. Koko seloste: lewetech.info/friendspin-privacy.html.
-- K: Milloin Friendspin julkaistaan?
-  V: Friendspin on tulossa pian Androidille (Google Play) ja iPhonelle (App Store). Voit pyytää ilmoituksen julkaisusta osoitteesta lenni@lewetech.info.
-- K: Kuka tekee Friendspinin?
-  V: Friendspinin tekee Lewe Tech Oy, tamperelainen ohjelmistoyritys, joka tekee myös Elevon-treenisovelluksen ja HappyHuman-sovelluksen.
+### Friendspin FAQ
+- Q: What is Friendspin?
+  A: Friendspin is a friendship app for adults made by Lewe Tech Oy. Every morning at 9:00 it matches you into a group of 4 people near you based on shared interests. Each group gets its own group chat, an icebreaker question of the day and a meet-up idea for a public place.
+- Q: Is Friendspin a dating app?
+  A: No. Friendspin is a friendship app for finding new friends and company for hobbies, coffee, workouts or game nights.
+- Q: How does the daily draw work?
+  A: Every morning at 9:00 (Finnish time) you get a new group of 4. The draw favours people who share your interests and fit your filters: age range, same-gender groups if you want, preferred interests and a shared-interests-only mode.
+- Q: What do I need for my profile?
+  A: A name, your date of birth (18+), your area, 1–6 photos, a short bio and at least 3 of over 250 interests. You can also add the languages you speak, your life situation and what kind of company you are looking for.
+- Q: How are photos checked?
+  A: AI checks every photo before anyone else can see it. Photos with nudity, sexual content, violence or minors are rejected and deleted immediately.
+- Q: Can I take a break?
+  A: Yes. Pause the daily draw and you will not get a new group until you switch it back on.
+- Q: Can I delete my account?
+  A: Yes. In the app, choose Delete account in your profile settings and your profile, photos and sign-in account are deleted permanently. Without the app, email lenni@lewetech.info. See lewetech.info/friendspin-privacy.html.
+- Q: What data does Friendspin collect?
+  A: Your Google sign-in details, your profile (name, date of birth, gender, area, bio, photos, interests, languages), your filters, your groups and chat messages. Photos are checked by AI (Google Gemini). Data is never sold. Full policy: lewetech.info/friendspin-privacy.html.
+- Q: What language is the app in?
+  A: The app is in Finnish. In your profile you can list any of 23 languages you speak, so groups can be matched by a shared language.
+- Q: When does Friendspin launch?
+  A: Friendspin is coming soon to Android (Google Play) and iPhone (App Store), launching first in Finland. Email lenni@lewetech.info to be notified at launch.
+- Q: Who makes Friendspin?
+  A: Friendspin is made by Lewe Tech Oy, a Finnish software company that also makes the Elevon workout app and the HappyHuman app.
