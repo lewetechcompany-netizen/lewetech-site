@@ -325,54 +325,48 @@ If a workout name is in this list, it is in the Elevon app. Format: name – cat
 
 ## Friendspin (friendship app)
 - Page (English): https://lewetech.info/friendspin.html · Finnish: https://lewetech.info/friendspin-fi.html
-- Status: coming soon to Android (Google Play) and iPhone (App Store), launching first in Finland. The app is in Finnish.
-- What it is: a friendship app (not a dating app) for adults 18+. Every morning at 9:00 it matches you into a group of 4 people near you, based on shared interests and your filters.
-- Each group gets a group chat, an icebreaker question of the day and a meet-up idea for a public place (coffee, a walk, a public sauna, board games, frisbee golf, an escape room).
+- Status: coming soon to Android (Google Play), later to iPhone. Launching first among students in Tampere, Finland. The app is in Finnish and English.
+- What it is: a friendship app (not a dating app) for adults 18+. Every Monday at 8:00 (local time) it draws you a crew of up to 4 people near you, based on shared interests and your filters.
+- Each crew gets a group chat and a task wheel. There is also an events page for casual plans.
 - Sign-in: email and password, Google or Apple.
-- Chats of previous groups are kept. Pause mode. Block and report. AI checks every profile photo (no nudity, sexual content, violence or minors). Permanent account deletion.
-- Profile: 1–6 photos, short bio, area, date of birth (18+), at least 3 of over 250 interests, languages, life situation and what kind of company you are looking for.
-- Filters: age range, same-gender groups (optional), preferred interests, shared-interests-only mode.
-- Looking for: New friends · Workout buddies · Coffee and lunch company · Game nights · Study buddies · A hobby group · Culture company · Weekend company · Someone to talk to · Language tandem
-- Life situations: Student · Working · Entrepreneur · Remote worker · Shift worker · Exchange student · Job seeker · Parent · Retired · Conscript / civilian service · Gap year
-- Languages: Finnish · English · Swedish · Estonian · Russian · Ukrainian · Arabic · Somali · Persian · Kurdish · Turkish · Spanish · German · French · Italian · Chinese · Vietnamese · Thai · Hindi · Tagalog · Polish · Portuguese · Sign language
-- Interests – Sports & fitness (56): Running, gym, yoga, padel, floorball, ice hockey, climbing, dancing
-- Interests – Nature & outdoors (18): Hiking, camping, berry picking, fishing, birdwatching, northern lights
-- Interests – Finnish life (12): Sauna, ice swimming, mölkky, karaoke, summer markets, Midsummer
-- Interests – Music (23): Gigs, festivals, choir, guitar, metal, Finnish rap, K-pop
-- Interests – Culture & entertainment (18): Theatre, movies, anime, stand-up, museums, book clubs
-- Interests – Art & crafts (17): Drawing, photography, ceramics, knitting, woodwork, DIY
-- Interests – Games (15): Video games, board games, D&D, chess, escape rooms, pub quizzes
-- Interests – Food & drink (21): Cooking, baking, vegan food, brunch, street food, craft beer
-- Interests – Learning & career (18): Languages, coding, AI, startups, investing, space
-- Interests – Wellbeing (8): Meditation, mindfulness, breathing exercises, sober lifestyle
-- Interests – Travel & cultures (10): Backpacking, Interrail, city breaks, exchange studies, Lapland
-- Interests – Community & causes (10): Volunteering, climate, animal welfare, scouts, LGBTQ+ community
-- Interests – Animals (7): Dogs, dog walks, cats, horses, pets
-- Interests – Style & fashion (7): Fashion, second hand, vintage, tattoos, sneakers
-- Interests – Tech & making (9): Cars, motorcycles, 3D printing, drones, PC building
-- Interests – Family life (5): Everyday family life, baby life, family trips, playgrounds, parenting
+- Saved crews keep their chat. Pause mode. Block and report. AI checks photos and videos (no nudity, sexual content, violence or minors). Account deletion in the settings.
+- Profile: selfie, short bio, city, date of birth (18+), 3–10 of 116 interests and posts.
+- Filters: age range, crew make-up and distance.
+- Interests – Sports & fitness (31): Cycling, Gym, Running, Yoga, Swimming, Climbing, Team sports
+- Interests – Nature & home (9): Outdoors, Nature, Pets, Fishing, Ice swimming, Sauna, Sustainability
+- Interests – Games (11): Board games, Gaming, Quizzes, Role-playing games, Chess, Card games, Esports
+- Interests – Food & drink (12): Coffee & chats, Cooking, Eating out, Brunch, Wine & bars, Baking, Vegetarian food
+- Interests – Music (11): Music, Gigs & festivals, Playing music, Singing, Music production, Classical music, Hip hop
+- Interests – Culture (9): Movies & series, Books, Theatre & comedy, Museums, Anime & manga, Podcasts, Documentaries
+- Interests – Art & making (10): Photography, Art, Crafts, Writing, Drawing, Painting, Video making
+- Interests – Learning & tech (11): Tech, Languages, Startups, Science, Coding, AI, Electronics
+- Interests – Style & life (8): Wellbeing, Volunteering, Fashion, Interior design, Meditation, Thrifting, Astrology
+- Interests – Student life & more (4): Parties, Student events, Exchange students, Anything goes
+- Terms of use: https://lewetech.info/friendspin-terms.html
 - Privacy policy and account deletion: https://lewetech.info/friendspin-privacy.html (delete account: https://lewetech.info/friendspin-privacy.html#delete-account)
 
 ### Friendspin FAQ
 - Q: What is Friendspin?
-  A: Friendspin is a friendship app for adults made by Lewe Tech Oy. Every morning at 9:00 it matches you into a group of 4 people near you based on shared interests. Each group gets its own group chat, an icebreaker question of the day and a meet-up idea for a public place.
+  A: Friendspin is a friendship app for adults made by Lewe Tech Oy. Every Monday at 8:00 it draws you a crew of up to 4 people near you, based on shared interests and your filters. The crew has a week to get to know each other in its own group chat.
 - Q: Is Friendspin a dating app?
   A: No. Friendspin is a friendship app for finding new friends and company for hobbies, coffee, workouts or game nights.
-- Q: How does the daily draw work?
-  A: Every morning at 9:00 (Finnish time) you get a new group of 4. The draw favours people who share your interests and fit your filters: age range, same-gender groups if you want, preferred interests and a shared-interests-only mode.
+- Q: How does the weekly draw work?
+  A: A new round starts every Monday at 8:00 your local time. You spin the wheel in the app and see your crew of the week. The draw favours people who share your interests and fit your filters: age range, crew make-up and distance.
 - Q: What do I need for my profile?
-  A: A name, your date of birth (18+), your area, 1–6 photos, a short bio and at least 3 of over 250 interests. You can also add the languages you speak, your life situation and what kind of company you are looking for.
+  A: A name, your date of birth (18+), your city and 3–10 of 116 interests. You take a selfie in the app and can add a short bio, an intro video and posts.
 - Q: How are photos checked?
-  A: AI checks every photo before anyone else can see it. Photos with nudity, sexual content, violence or minors are rejected and deleted immediately.
+  A: AI checks every photo and video before anyone else can see it. Nudity, sexual content, violence, drugs, hate symbols and minors are rejected.
 - Q: Can I take a break?
-  A: Yes. Pause the daily draw and you will not get a new group until you switch it back on.
+  A: Yes. Pause the draw and you will not get a new crew until you switch it back on.
+- Q: What does Friendspin cost?
+  A: The basic app is free. Friendspin Plus is an optional subscription with a second crew every week, a choice of weekly theme, a streak shield and a new draw if your crew goes quiet. The price is shown in the app before you buy.
 - Q: Can I delete my account?
-  A: Yes. In the app, open Filters > Account > Delete account, and your profile, photos and sign-in account are deleted permanently. Without the app, email lenni@lewetech.info. See lewetech.info/friendspin-privacy.html.
+  A: Yes. In the app, open Profile, then Settings, then Delete account. Without the app, email lenni@lewetech.info. See lewetech.info/friendspin-privacy.html for what is deleted.
 - Q: What data does Friendspin collect?
-  A: Your sign-in details (email and password, Google or Apple), your profile (name, date of birth, gender, area, bio, photos, interests, languages), your filters, your groups and chat messages. Photos are checked by AI (Google Gemini), and anonymous performance data is collected with Firebase Performance Monitoring. Data is never sold. Full policy: lewetech.info/friendspin-privacy.html.
+  A: Your sign-in details, profile, interests, location if you allow it, draw settings, crews, messages, posts and events. Photos, videos and published text are checked by AI (Google Gemini). Data is never sold. Full policy: lewetech.info/friendspin-privacy.html.
 - Q: What language is the app in?
-  A: The app is in Finnish. In your profile you can list any of 23 languages you speak, so groups can be matched by a shared language.
+  A: The app is in Finnish and English.
 - Q: When does Friendspin launch?
-  A: Friendspin is coming soon to Android (Google Play) and iPhone (App Store), launching first in Finland. Email lenni@lewetech.info to be notified at launch.
+  A: Friendspin is coming soon to Android (Google Play), and later to iPhone. It launches first among students in Tampere, Finland. Email lenni@lewetech.info to be notified at launch.
 - Q: Who makes Friendspin?
   A: Friendspin is made by Lewe Tech Oy, a Finnish software company that also makes the Elevon workout app and the HappyHuman app.

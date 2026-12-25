@@ -11,6 +11,7 @@ The website for Lewe Tech Oy, live at https://lewetech.info (GitHub Pages).
 | `logo.png` | Lewe Tech logo |
 | `d0461d5c4ad2d564865abc72376254a6.txt` | IndexNow key (Bing and ChatGPT search). Do not delete. |
 | `friendspin-privacy.html` | Friendspin privacy policy (Finnish and English); account deletion at `#poista-tili` |
+| `friendspin-terms.html` | Friendspin terms of use (Finnish and English) |
 | `happyhuman.html` | Redirects to https://happyhuman.info |
 | `llms.txt`, `llms-full.txt` | Plain-text facts for AI assistants (ChatGPT, Claude, Perplexity and others) |
 | `robots.txt`, `sitemap.xml` | For search engines and AI crawlers |

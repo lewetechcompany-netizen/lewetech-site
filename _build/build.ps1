@@ -104,22 +104,16 @@ $enHaen  = 'New friends · Workout buddies · Coffee and lunch company · Game n
 $enElama = 'Student · Working · Entrepreneur · Remote worker · Shift worker · Exchange student · Job seeker · Parent · Retired · Conscript / civilian service · Gap year'
 $enKielet = 'Finnish · English · Swedish · Estonian · Russian · Ukrainian · Arabic · Somali · Persian · Kurdish · Turkish · Spanish · German · French · Italian · Chinese · Vietnamese · Thai · Hindi · Tagalog · Polish · Portuguese · Sign language'
 $enCats = [ordered]@{
-  'Liikunta ja urheilu' = @('Sports & fitness', 'Running, gym, yoga, padel, floorball, ice hockey, climbing, dancing')
-  'Luonto ja ulkoilu' = @('Nature & outdoors', 'Hiking, camping, berry picking, fishing, birdwatching, northern lights')
-  'Suomalaista elämää' = @('Finnish life', 'Sauna, ice swimming, mölkky, karaoke, summer markets, Midsummer')
-  'Musiikki' = @('Music', 'Gigs, festivals, choir, guitar, metal, Finnish rap, K-pop')
-  'Kulttuuri ja viihde' = @('Culture & entertainment', 'Theatre, movies, anime, stand-up, museums, book clubs')
-  'Taide ja käsityöt' = @('Art & crafts', 'Drawing, photography, ceramics, knitting, woodwork, DIY')
-  'Pelit' = @('Games', 'Video games, board games, D&D, chess, escape rooms, pub quizzes')
-  'Ruoka ja juoma' = @('Food & drink', 'Cooking, baking, vegan food, brunch, street food, craft beer')
-  'Oppiminen ja ura' = @('Learning & career', 'Languages, coding, AI, startups, investing, space')
-  'Hyvinvointi' = @('Wellbeing', 'Meditation, mindfulness, breathing exercises, sober lifestyle')
-  'Matkailu ja kulttuurit' = @('Travel & cultures', 'Backpacking, Interrail, city breaks, exchange studies, Lapland')
-  'Yhteisö ja vaikuttaminen' = @('Community & causes', 'Volunteering, climate, animal welfare, scouts, LGBTQ+ community')
-  'Eläimet' = @('Animals', 'Dogs, dog walks, cats, horses, pets')
-  'Tyyli ja muoti' = @('Style & fashion', 'Fashion, second hand, vintage, tattoos, sneakers')
-  'Tekniikka ja rakentelu' = @('Tech & making', 'Cars, motorcycles, 3D printing, drones, PC building')
-  'Perhe-elämä' = @('Family life', 'Everyday family life, baby life, family trips, playgrounds, parenting')
+  'Liikunta' = @('Sports & fitness', 'Cycling, Gym, Running, Yoga, Swimming, Climbing, Team sports')
+  'Luonto ja koti' = @('Nature & home', 'Outdoors, Nature, Pets, Fishing, Ice swimming, Sauna, Sustainability')
+  'Pelit' = @('Games', 'Board games, Gaming, Quizzes, Role-playing games, Chess, Card games, Esports')
+  'Ruoka ja juoma' = @('Food & drink', 'Coffee & chats, Cooking, Eating out, Brunch, Wine & bars, Baking, Vegetarian food')
+  'Musiikki' = @('Music', 'Music, Gigs & festivals, Playing music, Singing, Music production, Classical music, Hip hop')
+  'Kulttuuri' = @('Culture', 'Movies & series, Books, Theatre & comedy, Museums, Anime & manga, Podcasts, Documentaries')
+  'Taide ja tekeminen' = @('Art & making', 'Photography, Art, Crafts, Writing, Drawing, Painting, Video making')
+  'Oppiminen ja tekniikka' = @('Learning & tech', 'Tech, Languages, Startups, Science, Coding, AI, Electronics')
+  'Tyyli ja elämä' = @('Style & life', 'Wellbeing, Volunteering, Fashion, Interior design, Meditation, Thrifting, Astrology')
+  'Opiskelijaelämä ja muu' = @('Student life & more', 'Parties, Student events, Exchange students, Anything goes')
 }
 $cb = New-Object Text.StringBuilder
 $enInterestLines = @()
@@ -131,39 +125,42 @@ foreach ($m in [regex]::Matches($fsInterests, '<summary><span>([^<]*)</span> ([^
 }
 
 $fsFaqEn = @(
-  @('What is Friendspin?', 'Friendspin is a friendship app for adults made by Lewe Tech Oy. Every morning at 9:00 it matches you into a group of 4 people near you based on shared interests. Each group gets its own group chat, an icebreaker question of the day and a meet-up idea for a public place.'),
+  @('What is Friendspin?', 'Friendspin is a friendship app for adults made by Lewe Tech Oy. Every Monday at 8:00 it draws you a crew of up to 4 people near you, based on shared interests and your filters. The crew has a week to get to know each other in its own group chat.'),
   @('Is Friendspin a dating app?', 'No. Friendspin is a friendship app for finding new friends and company for hobbies, coffee, workouts or game nights.'),
-  @('How does the daily draw work?', 'Every morning at 9:00 (Finnish time) you get a new group of 4. The draw favours people who share your interests and fit your filters: age range, same-gender groups if you want, preferred interests and a shared-interests-only mode.'),
-  @('What do I need for my profile?', "A name, your date of birth (18+), your area, 1–6 photos, a short bio and at least 3 of over 250 interests. You can also add the languages you speak, your life situation and what kind of company you are looking for."),
-  @('How are photos checked?', 'AI checks every photo before anyone else can see it. Photos with nudity, sexual content, violence or minors are rejected and deleted immediately.'),
-  @('Can I take a break?', 'Yes. Pause the daily draw and you will not get a new group until you switch it back on.'),
-  @('Can I delete my account?', 'Yes. In the app, open Filters > Account > Delete account, and your profile, photos and sign-in account are deleted permanently. Without the app, email lenni@lewetech.info. See lewetech.info/friendspin-privacy.html.'),
-  @('What data does Friendspin collect?', 'Your sign-in details (email and password, Google or Apple), your profile (name, date of birth, gender, area, bio, photos, interests, languages), your filters, your groups and chat messages. Photos are checked by AI (Google Gemini), and anonymous performance data is collected with Firebase Performance Monitoring. Data is never sold. Full policy: lewetech.info/friendspin-privacy.html.'),
-  @('What language is the app in?', 'The app is in Finnish. In your profile you can list any of 23 languages you speak, so groups can be matched by a shared language.'),
-  @('When does Friendspin launch?', 'Friendspin is coming soon to Android (Google Play) and iPhone (App Store), launching first in Finland. Email lenni@lewetech.info to be notified at launch.'),
+  @('How does the weekly draw work?', 'A new round starts every Monday at 8:00 your local time. You spin the wheel in the app and see your crew of the week. The draw favours people who share your interests and fit your filters: age range, crew make-up and distance.'),
+  @('What do I need for my profile?', 'A name, your date of birth (18+), your city and 3–10 of 116 interests. You take a selfie in the app and can add a short bio, an intro video and posts.'),
+  @('How are photos checked?', 'AI checks every photo and video before anyone else can see it. Nudity, sexual content, violence, drugs, hate symbols and minors are rejected.'),
+  @('Can I take a break?', 'Yes. Pause the draw and you will not get a new crew until you switch it back on.'),
+  @('What does Friendspin cost?', 'The basic app is free. Friendspin Plus is an optional subscription with a second crew every week, a choice of weekly theme, a streak shield and a new draw if your crew goes quiet. The price is shown in the app before you buy.'),
+  @('Can I delete my account?', 'Yes. In the app, open Profile, then Settings, then Delete account. Without the app, email lenni@lewetech.info. See lewetech.info/friendspin-privacy.html for what is deleted.'),
+  @('What data does Friendspin collect?', 'Your sign-in details, profile, interests, location if you allow it, draw settings, crews, messages, posts and events. Photos, videos and published text are checked by AI (Google Gemini). Data is never sold. Full policy: lewetech.info/friendspin-privacy.html.'),
+  @('What language is the app in?', 'The app is in Finnish and English.'),
+  @('When does Friendspin launch?', 'Friendspin is coming soon to Android (Google Play), and later to iPhone. It launches first among students in Tampere, Finland. Email lenni@lewetech.info to be notified at launch.'),
   @('Who makes Friendspin?', 'Friendspin is made by Lewe Tech Oy, a Finnish software company that also makes the Elevon workout app and the HappyHuman app.')
 )
 $fsFaqFi = @(
-  @('Mikä Friendspin on?', 'Friendspin on Lewe Tech Oy:n kaverisovellus täysi-ikäisille. Joka aamu klo 9 se arpoo sinulle 4 hengen porukan läheltäsi yhteisten kiinnostusten perusteella. Porukalla on oma ryhmächat, päivän jäänmurtaja ja tapaamisidea.'),
+  @('Mikä Friendspin on?', 'Friendspin on Lewe Tech Oy:n kaverisovellus täysi-ikäisille. Joka maanantai klo 8 se arpoo sinulle läheltäsi enintään 4 hengen porukan yhteisten kiinnostusten ja suodattimiesi perusteella. Porukalla on viikko aikaa tutustua omassa ryhmächatissa.'),
   @('Onko Friendspin deittisovellus?', 'Ei ole. Friendspin on kaverisovellus, jonka tarkoitus on löytää uusia kavereita ja seuraa harrastuksiin, kahville, treeneihin tai peli-iltoihin.'),
-  @('Milloin porukka arvotaan?', 'Joka aamu klo 9 Suomen aikaa. Porukassa on 4 henkeä, ja arvonta suosii ihmisiä, joilla on kanssasi yhteisiä kiinnostuksia ja jotka sopivat suodattimiisi.'),
-  @('Mitä profiiliin tarvitaan?', 'Nimi, syntymäpäivä (18+), alue, 1–6 kuvaa, lyhyt esittely ja vähintään 3 kiinnostusta yli 250 vaihtoehdosta. Lisäksi voit kertoa kielesi, elämäntilanteesi ja millaista seuraa haet.'),
-  @('Miten kuvat tarkistetaan?', 'Tekoäly tarkistaa jokaisen kuvan ennen kuin muut näkevät sen. Kuvissa ei saa olla alastomuutta, seksuaalista sisältöä, väkivaltaa eikä alaikäisiä.'),
+  @('Milloin porukka arvotaan?', 'Uusi kierros alkaa joka maanantai klo 8 omaa paikallista aikaasi. Pyöräytät pyörää sovelluksessa ja näet viikon porukkasi. Arvonta suosii ihmisiä, joilla on kanssasi yhteisiä kiinnostuksia ja jotka sopivat suodattimiisi: ikä, kokoonpano ja etäisyys.'),
+  @('Mitä profiiliin tarvitaan?', 'Nimi, syntymäaika (18+), kaupunki ja 3–10 kiinnostusta 116 vaihtoehdosta. Otat selfien sovelluksessa, ja voit lisätä esittelytekstin, esittelyvideon ja postauksia.'),
+  @('Miten kuvat tarkistetaan?', 'Tekoäly tarkistaa jokaisen kuvan ja videon ennen kuin muut näkevät sen. Alastomuus, seksuaalinen sisältö, väkivalta, huumeet, vihasymbolit ja alaikäiset hylätään.'),
   @('Voinko pitää taukoa?', 'Kyllä. Kun kytket arvonnan pois päältä, et saa uutta porukkaa ennen kuin palaat mukaan.'),
-  @('Voinko poistaa tilini?', 'Kyllä. Sovelluksessa: Suodattimet > Tili > Poista tili. Profiilisi, kuvasi ja kirjautumistilisi poistetaan pysyvästi. Ilman sovellusta voit pyytää poistoa osoitteesta lenni@lewetech.info. Lisätietoja: lewetech.info/friendspin-privacy.html.'),
-  @('Mitä tietoja Friendspin kerää?', 'Kirjautumistiedot (sähköposti ja salasana, Google tai Apple), profiilisi (nimi, syntymäpäivä, sukupuoli, alue, esittely, kuvat, kiinnostukset, kielet), suodattimet, porukat ja chat-viestit. Kuvat tarkistetaan tekoälyllä (Google Gemini), ja sovelluksen suorituskykyä seurataan Firebase Performance Monitoringilla. Tietoja ei myydä. Koko seloste: lewetech.info/friendspin-privacy.html.'),
-  @('Milloin Friendspin julkaistaan?', 'Friendspin on tulossa pian Androidille (Google Play) ja iPhonelle (App Store), ensin Suomessa. Voit pyytää ilmoituksen julkaisusta osoitteesta lenni@lewetech.info.'),
+  @('Mitä Friendspin maksaa?', 'Perussovellus on maksuton. Friendspin Plus on vapaaehtoinen tilaus, jolla saat toisen porukan joka viikko, viikon teeman valinnan, putken suojan ja uuden arvonnan, jos porukka hiljenee. Hinta näkyy sovelluksessa ennen ostoa.'),
+  @('Voinko poistaa tilini?', 'Kyllä. Avaa sovelluksessa Profiili, sitten Asetukset ja Poista tili. Ilman sovellusta voit pyytää poistoa osoitteesta lenni@lewetech.info. Osoitteessa lewetech.info/friendspin-privacy.html kerrotaan, mitä poistetaan.'),
+  @('Mitä tietoja Friendspin kerää?', 'Kirjautumistiedot, profiilin, kiinnostukset, sijainnin jos annat luvan, arvonnan asetukset, porukat, viestit, postaukset ja tapahtumat. Kuvat, videot ja julkaistavat tekstit tarkistetaan tekoälyllä (Google Gemini). Tietoja ei myydä. Koko seloste: lewetech.info/friendspin-privacy.html.'),
+  @('Millä kielellä sovellus on?', 'Sovellus on suomeksi ja englanniksi.'),
+  @('Milloin Friendspin julkaistaan?', 'Friendspin on tulossa pian Androidille (Google Play) ja myöhemmin iPhonelle, ensin Tampereen opiskelijoille. Voit pyytää ilmoituksen julkaisusta osoitteesta lenni@lewetech.info.'),
   @('Kuka tekee Friendspinin?', 'Friendspinin tekee Lewe Tech Oy, suomalainen ohjelmistoyritys, joka tekee myös Elevon-treenisovelluksen ja HappyHuman-sovelluksen.')
 )
 function FaqHtml($list) { $sb = New-Object Text.StringBuilder; foreach ($f in $list) { [void]$sb.AppendLine("    <details><summary>$(Enc $f[0])</summary><p>$(Enc $f[1])</p></details>") }; $sb.ToString().TrimEnd() }
 function FaqLd($list, $lang) { [ordered]@{ '@type'='FAQPage'; inLanguage=$lang; mainEntity=@($list | ForEach-Object { [ordered]@{ '@type'='Question'; name=$_[0]; acceptedAnswer=[ordered]@{ '@type'='Answer'; text=$_[1] } } }) } }
 $fsApp = [ordered]@{ '@type'='MobileApplication'; '@id'='https://lewetech.info/friendspin.html#app'; name='Friendspin'; url='https://lewetech.info/friendspin.html';
   sameAs=@('https://lewetech.info/friendspin-fi.html');
-  image='https://lewetech.info/friendspin/icon.png'; operatingSystem='Android, iOS'; applicationCategory='SocialNetworkingApplication'; inLanguage='fi';
-  description='Friendship app for adults: every morning at 9:00 a new group of 4 people near you, based on shared interests, with a group chat, an icebreaker of the day and a meet-up idea. Not a dating app. Coming soon.';
+  image='https://lewetech.info/friendspin/icon.png'; operatingSystem='Android, iOS'; applicationCategory='SocialNetworkingApplication'; inLanguage=@('fi','en');
+  description='Friendship app for adults: every Monday a new crew of up to 4 people near you, based on shared interests, with a group chat, events and meet-ups. Not a dating app. Coming soon.';
   areaServed=[ordered]@{ '@type'='Country'; name='Finland' };
   audience=[ordered]@{ '@type'='PeopleAudience'; suggestedMinAge=18 };
-  featureList=@('Daily group of 4 at 9:00', 'Over 250 interests', 'Filters: age range, same-gender groups, preferred interests, shared interests only', 'Group chat', 'Icebreaker of the day', 'Meet-up ideas for public places', 'Previous groups', 'AI photo moderation', 'Block and report', 'Pause mode', 'Permanent account deletion');
+  featureList=@('Weekly crew of up to 4, every Monday at 8:00', '116 interests', 'Filters: age range, crew make-up, distance', 'Group chat', 'Events feed', 'Task wheel for the crew', 'Photo and video moderation', 'Optional identity verification', 'Block and report', 'Pause mode', 'Account deletion');
   publisher=@{ '@id'='https://lewetech.info/#org' } }
 function Crumbs($name, $url) { [ordered]@{ '@type'='BreadcrumbList'; itemListElement=@(
   [ordered]@{ '@type'='ListItem'; position=1; name='Lewe Tech'; item='https://lewetech.info/' },
@@ -238,17 +235,15 @@ Add '- Strict mode: every block locked until the timer ends'
 Add ''
 Add '## Friendspin (friendship app)'
 Add '- Page (English): https://lewetech.info/friendspin.html · Finnish: https://lewetech.info/friendspin-fi.html'
-Add '- Status: coming soon to Android (Google Play) and iPhone (App Store), launching first in Finland. The app is in Finnish.'
-Add '- What it is: a friendship app (not a dating app) for adults 18+. Every morning at 9:00 it matches you into a group of 4 people near you, based on shared interests and your filters.'
-Add '- Each group gets a group chat, an icebreaker question of the day and a meet-up idea for a public place (coffee, a walk, a public sauna, board games, frisbee golf, an escape room).'
+Add '- Status: coming soon to Android (Google Play), later to iPhone. Launching first among students in Tampere, Finland. The app is in Finnish and English.'
+Add '- What it is: a friendship app (not a dating app) for adults 18+. Every Monday at 8:00 (local time) it draws you a crew of up to 4 people near you, based on shared interests and your filters.'
+Add '- Each crew gets a group chat and a task wheel. There is also an events page for casual plans.'
 Add '- Sign-in: email and password, Google or Apple.'
-Add '- Chats of previous groups are kept. Pause mode. Block and report. AI checks every profile photo (no nudity, sexual content, violence or minors). Permanent account deletion.'
-Add '- Profile: 1–6 photos, short bio, area, date of birth (18+), at least 3 of over 250 interests, languages, life situation and what kind of company you are looking for.'
-Add '- Filters: age range, same-gender groups (optional), preferred interests, shared-interests-only mode.'
-Add "- Looking for: $enHaen"
-Add "- Life situations: $enElama"
-Add "- Languages: $enKielet"
+Add '- Saved crews keep their chat. Pause mode. Block and report. AI checks photos and videos (no nudity, sexual content, violence or minors). Account deletion in the settings.'
+Add '- Profile: selfie, short bio, city, date of birth (18+), 3–10 of 116 interests and posts.'
+Add '- Filters: age range, crew make-up and distance.'
 foreach ($line in $enInterestLines) { Add "- Interests – $line" }
+Add '- Terms of use: https://lewetech.info/friendspin-terms.html'
 Add '- Privacy policy and account deletion: https://lewetech.info/friendspin-privacy.html (delete account: https://lewetech.info/friendspin-privacy.html#delete-account)'
 Add ''
 Add '### Friendspin FAQ'
