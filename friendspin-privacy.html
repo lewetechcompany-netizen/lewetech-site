@@ -7,8 +7,8 @@
 <meta name="description" content="Friendspin-kaverisovelluksen tietosuojaseloste: mitä tietoja käsittelemme, kuka ne näkee, kuinka kauan säilytämme ne ja miten poistat tilisi. Privacy policy for the Friendspin friendship app by Lewe Tech Oy.">
 <link rel="canonical" href="https://lewetech.info/friendspin-privacy.html">
 <meta name="robots" content="index,follow">
-<meta name="theme-color" content="#14131f">
-<link rel="icon" href="friendspin/icon.png" type="image/png">
+<meta name="theme-color" content="#FFC93C">
+<link rel="icon" href="friendspin/icon.png?v=2" type="image/png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -18,7 +18,7 @@
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:76px}
 body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.65;-webkit-font-smoothing:antialiased}
-a{color:#ffb4a0}
+a{color:#15151a;text-decoration:underline}
 .wrap{max-width:900px;margin:0 auto;padding:0 22px}
 nav{position:sticky;top:0;z-index:10;background:rgba(15,14,24,.85);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
 nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;max-width:1140px}
@@ -49,11 +49,19 @@ footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-s
 footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;max-width:1140px}
 footer a{color:var(--muted);text-decoration:none}
 @media(max-width:640px){.policy{padding:24px 18px}nav .links a.hide{display:none}table,thead,tbody,tr,th,td{display:block}thead{display:none}td{border:0;padding:4px 0}tr{border-bottom:1px solid var(--line);padding:10px 0}td:first-child{font-weight:600;color:#fff}}
+/* Friendspin theme: yellow #FFC93C as the only accent, ink #15151A, light greys */
+:root{--bg:#f5f5f7;--card:#fff;--line:#e3e3e8;--text:#15151a;--muted:#5f5f6b;--coral:#15151a;--violet:#15151a}
+a{color:#15151a}nav{background:rgba(255,255,255,.94)}
+header{background:#ffc93c;padding:48px 0 32px}.meta{color:#3a3218}
+.grad{background:none;color:inherit}
+.toc a{border-color:#15151a}
+main.wrap{padding-top:1px}@media(max-width:640px){nav .links a:last-child{display:none}}
+.policy p,.policy li{color:#2c2c34}.policy b{color:#15151a}
 </style>
 </head>
 <body>
 <nav><div class="wrap">
-  <a class="logo" href="friendspin.html"><img src="friendspin/icon.png" alt="">Friendspin</a>
+  <a class="logo" href="friendspin.html"><img src="friendspin/icon.png?v=2" alt="">Friendspin</a>
   <div class="links"><a href="#fi">Suomeksi</a><a href="#en">English</a><a class="hide" href="friendspin-terms.html">Käyttöehdot</a><a class="hide" href="#poista-tili">Poista tili</a><a href="friendspin-fi.html">Friendspin</a></div>
 </div></nav>
 

@@ -85,4 +85,30 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 footer a:hover{color:var(--text)}
 @media(max-width:920px){.cats{grid-template-columns:1fr 1fr}.hero{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}.feats{grid-template-columns:1fr 1fr}.safety,.lists{grid-template-columns:1fr}nav .links a:not(.pill){display:none}}
 @media(max-width:560px){.cats{grid-template-columns:1fr}.steps,.feats{grid-template-columns:1fr}.phone{width:290px}header{padding:56px 0 50px}}
+/* Friendspin theme: yellow #FFC93C as the only accent, ink #15151A, light greys */
+:root{--bg:#f5f5f7;--bg2:#fff;--card:#fff;--card2:#fff;--line:#e3e3e8;--text:#15151a;--muted:#5f5f6b;--coral:#15151a;--violet:#15151a;--teal:#15151a;--sun:#ffc93c}
+.grad{background:linear-gradient(transparent 62%,#ffc93c 62%,#ffc93c 94%,transparent 94%);-webkit-background-clip:border-box;background-clip:border-box;color:inherit;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.kicker{color:#15151a;border:0;background:#fff4d1;letter-spacing:0;text-transform:none;font-size:14px;border-radius:8px;padding:5px 11px}
+nav{background:rgba(255,255,255,.94)}
+header{background:#ffc93c}
+header .grad{background:none}
+header .kicker{background:#15151a;color:#fff}
+header .lead,header .note{color:#3a3218}
+.btn,header .btn{background:#15151a;color:#fff;box-shadow:none;border-radius:12px}
+.btn.ghost{background:transparent;color:#15151a;border:1.5px solid #15151a}
+.cta{background:#ffc93c}.cta .grad{background:none}.cta .sub{color:#3a3218}.cta img{box-shadow:none;border:3px solid #15151a}
+.phone{background:#15151a;border:0;box-shadow:0 24px 50px rgba(21,21,26,.22);transform:none}
+.screen{background:#f5f5f7;color:#15151a}
+.screen .top span{color:#15151a;background:#ffc93c}
+.av:nth-child(n){background:#ffc93c;color:#15151a}.av:nth-child(even){background:#15151a;color:#fff}
+.box{border-color:#e3e3e8}.box b{color:#5f5f6b}
+.tags i{background:#fff4d1;color:#15151a}
+.chatbtn{background:#15151a}
+.feat{background:#f5f5f7}#ominaisuudet .feat,#features .feat{background:#f5f5f7}
+.step:before{background:#ffc93c;color:#15151a}
+.safety li{color:#15151a}.safety li:before{background:#ffc93c;color:#15151a}
+.catc b em,.interests summary em{background:#fff4d1;color:#15151a}
+.interests p,.list p{color:#5f5f6b}.interests summary span{display:none}
+.catc,.interests details{background:#f5f5f7}
+.faq summary:after{color:#15151a}
 </style>

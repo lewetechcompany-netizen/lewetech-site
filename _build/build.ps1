@@ -120,7 +120,7 @@ $enInterestLines = @()
 foreach ($m in [regex]::Matches($fsInterests, '<summary><span>([^<]*)</span> ([^<]+) <em>(\d+)</em></summary>')) {
   $fiName = [System.Net.WebUtility]::HtmlDecode($m.Groups[2].Value)
   $en = $enCats[$fiName]; if (-not $en) { $en = @($fiName, '') }
-  [void]$cb.AppendLine("    <div class=""catc""><b>$($m.Groups[1].Value) $(Enc $en[0]) <em>$($m.Groups[3].Value)</em></b><p>$(Enc $en[1])</p></div>")
+  [void]$cb.AppendLine("    <div class=""catc""><b>$(Enc $en[0]) <em>$($m.Groups[3].Value)</em></b><p>$(Enc $en[1])</p></div>")
   $enInterestLines += "$($en[0]) ($($m.Groups[3].Value)): $($en[1])"
 }
 
@@ -156,7 +156,7 @@ function FaqHtml($list) { $sb = New-Object Text.StringBuilder; foreach ($f in $l
 function FaqLd($list, $lang) { [ordered]@{ '@type'='FAQPage'; inLanguage=$lang; mainEntity=@($list | ForEach-Object { [ordered]@{ '@type'='Question'; name=$_[0]; acceptedAnswer=[ordered]@{ '@type'='Answer'; text=$_[1] } } }) } }
 $fsApp = [ordered]@{ '@type'='MobileApplication'; '@id'='https://lewetech.info/friendspin.html#app'; name='Friendspin'; url='https://lewetech.info/friendspin.html';
   sameAs=@('https://lewetech.info/friendspin-fi.html');
-  image='https://lewetech.info/friendspin/icon.png'; operatingSystem='Android, iOS'; applicationCategory='SocialNetworkingApplication'; inLanguage=@('fi','en');
+  image='https://lewetech.info/friendspin/icon.png?v=2'; operatingSystem='Android, iOS'; applicationCategory='SocialNetworkingApplication'; inLanguage=@('fi','en');
   description='Friendship app for adults: every Monday a new crew of up to 4 people near you, based on shared interests, with a group chat, events and meet-ups. Not a dating app. Coming soon.';
   areaServed=[ordered]@{ '@type'='Country'; name='Finland' };
   audience=[ordered]@{ '@type'='PeopleAudience'; suggestedMinAge=18 };
