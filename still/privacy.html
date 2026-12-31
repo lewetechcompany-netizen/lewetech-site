@@ -27,69 +27,79 @@ footer{color:#777;font-size:13.5px;margin-top:48px}
 </head>
 <body>
 <div class="wrap">
-<p class="meta"><a href="index.html">Detox: Minimal Launcher</a> · Lewe Tech Oy</p>
+<p class="meta"><a href="/detox/">Detox: Minimal Launcher</a> · Lewe Tech Oy</p>
 <h1>Privacy Policy</h1>
-<p class="meta">Updated 30 December 2026 · <a href="#fi">Suomeksi alempana</a></p>
+<p class="meta">Updated 31 December 2026 · <a href="#fi">Suomeksi alempana</a></p>
 
 <h2>In short</h2>
-<p>Detox is a home screen. It works on your phone and keeps your settings on your phone. It has no account, no ads and no analytics. Lewe Tech Oy never sees which apps you have, what you do in them or what your notifications say.</p>
+<p>Detox is a home screen for Android, Windows and Linux. Your settings stay on your device. There are no ads and no analytics. Lewe Tech Oy never sees which apps you have, what you do in them or what your notifications say. A Detox account (email and password) is used only to keep Detox Lifetime with you, so the same email opens Detox on a computer or a new phone.</p>
 
-<h3>What is stored outside your phone</h3>
+<h3>What is stored outside your device</h3>
 <ul>
-<li><b>The start of your free week.</b> To give every phone one free week, Detox stores a one-way hash (SHA-256) of the device's Android ID together with the time the week started, in Google Cloud Firestore (EU multi-region). The hash cannot be turned back into the ID and does not identify you. Nothing else is stored with it.</li>
-<li><b>Your purchase.</b> Detox Lifetime is bought through Google Play. Google handles the payment under its own privacy policy; Lewe Tech Oy receives no card or bank details.</li>
+<li><b>The start of your free week.</b> To give every phone and computer one free week, Detox stores a one-way hash (SHA-256) of the device's id (Android ID, or the computer's machine id) together with the time the week started, in Google Cloud Firestore (EU multi-region). The hash cannot be turned back into the id and does not identify you. Nothing else is stored with it.</li>
+<li><b>Your Detox account.</b> After buying Detox Lifetime you create an account with your email address and a password. The account is kept by Google Firebase Authentication; Lewe Tech Oy never sees your password. The email is used to sign you in and, if you ask for it, to send a link for a new password. It is not used for marketing.</li>
+<li><b>Your purchase, kept with the account.</b> Detox Lifetime is bought through Google Play. Google handles the payment under its own privacy policy; Lewe Tech Oy receives no card or bank details. So that the computer version can check the purchase, Detox stores with your account the purchase record Google Play gives the app (order number, product, purchase time, purchase token) and Google's signature of it, in Google Cloud Firestore. Only your account can read it.</li>
 </ul>
 
-<h3>What stays on your phone</h3>
+<h3>What stays on your device</h3>
 <ul>
 <li>Your home screen, folders, names, hidden apps, blocks, routines, limits and other settings.</li>
 <li>The minutes you spend in each app (for limits, reminders, the progress bar and screen time), kept for 8 days.</li>
 <li>Notifications taken away by the notification filter (title and text), kept until you clear them, at most 300.</li>
+<li>On a computer: the list of programs from the Start menu or the application menu, read only on the computer to show them.</li>
 </ul>
 
-<h3>Accessibility service</h3>
+<h3>Accessibility service (Android)</h3>
 <p>Detox uses Android's Accessibility service to see which app is in front, so it can block the apps you choose, show the pause screen, count your time, close short-video players and the websites you block, switch grayscale and lock the screen on a double tap. The screen content it reads is used immediately on the phone and is never stored, logged or sent anywhere. You turn the service on yourself and can turn it off at any time in the phone's settings.</p>
 
-<h3>Notification access</h3>
+<h3>Notification access (Android)</h3>
 <p>Only if you turn on the notification filter. Notifications from apps you have not allowed are removed and kept in Detox's own list on the phone. They are never sent anywhere.</p>
 
-<h3>Deleting your data</h3>
-<p>Uninstalling Detox deletes everything stored on the phone. The trial record (hash and start time) is kept so that a reinstall does not give a new free week; it contains no personal data. You may still ask for its deletion at <a href="mailto:lenni@lewetech.info">lenni@lewetech.info</a>.</p>
+<h3>Deleting your account and data</h3>
+<p>You can delete your Detox account at any time: in the app (Settings → More → Account → Delete account) or on the web at <a href="https://lewetech.info/detox/delete.html">lewetech.info/detox/delete.html</a>. Deleting the account deletes the email, the password and the purchase record kept with it at once. Your purchase itself stays in your Google Play account. Uninstalling Detox deletes everything stored on the device. The trial record (hash and start time) is kept so that a reinstall does not give a new free week; it contains no personal data. You may still ask for its deletion at <a href="mailto:lenni@lewetech.info">lenni@lewetech.info</a>.</p>
+
+<h3>Processors and transfers</h3>
+<p>Google (Firebase Authentication and Cloud Firestore) keeps the account and the records above for Lewe Tech Oy. Data is encrypted in transit. The legal basis is the contract (giving you the purchase on all your devices).</p>
 
 <h3>Children</h3>
-<p>Detox is a general-audience tool and does not collect personal data from anyone.</p>
+<p>Detox is a general-audience tool and is not directed at children.</p>
 
 <h3>Contact</h3>
 <p>Lewe Tech Oy, Papinkatu 8, 33200 Tampere, Finland · <a href="mailto:lenni@lewetech.info">lenni@lewetech.info</a></p>
 
 <hr>
 <h1 id="fi">Tietosuojaseloste</h1>
-<p class="meta">Päivitetty 30.12.2026</p>
+<p class="meta">Päivitetty 31.12.2026</p>
 
 <h2>Lyhyesti</h2>
-<p>Detox on kotinäyttö. Se toimii puhelimessasi ja pitää asetuksesi puhelimessasi. Siinä ei ole tiliä, mainoksia eikä analytiikkaa. Lewe Tech Oy ei koskaan näe, mitä sovelluksia sinulla on, mitä teet niissä tai mitä ilmoituksesi sanovat.</p>
+<p>Detox on kotinäyttö Androidille, Windowsille ja Linuxille. Asetuksesi pysyvät laitteellasi. Siinä ei ole mainoksia eikä analytiikkaa. Lewe Tech Oy ei koskaan näe, mitä sovelluksia sinulla on, mitä teet niissä tai mitä ilmoituksesi sanovat. Detox-tiliä (sähköposti ja salasana) käytetään vain siihen, että Detox Lifetime pysyy mukanasi ja sama sähköposti avaa Detoxin tietokoneella tai uudessa puhelimessa.</p>
 
-<h3>Mitä tallennetaan puhelimen ulkopuolelle</h3>
+<h3>Mitä tallennetaan laitteen ulkopuolelle</h3>
 <ul>
-<li><b>Ilmaisen viikkosi alkuaika.</b> Jotta jokainen puhelin saa yhden ilmaisen viikon, Detox tallentaa laitteen Android-tunnisteen yksisuuntaisen tiivisteen (SHA-256) ja viikon alkamisajan Google Cloud Firestoreen (EU:n alue). Tiivisteestä ei saa takaisin tunnistetta, eikä se yksilöi sinua. Muuta sen kanssa ei tallenneta.</li>
-<li><b>Ostosi.</b> Detox Lifetime ostetaan Google Playn kautta. Google käsittelee maksun omien ehtojensa mukaan; Lewe Tech Oy ei saa kortti- tai pankkitietoja.</li>
+<li><b>Ilmaisen viikkosi alkuaika.</b> Jotta jokainen puhelin ja tietokone saa yhden ilmaisen viikon, Detox tallentaa laitteen tunnisteen (Android-tunniste tai tietokoneen koneen tunniste) yksisuuntaisen tiivisteen (SHA-256) ja viikon alkamisajan Google Cloud Firestoreen (EU:n alue). Tiivisteestä ei saa takaisin tunnistetta, eikä se yksilöi sinua.</li>
+<li><b>Detox-tilisi.</b> Detox Lifetimen ostamisen jälkeen luot tilin sähköpostiosoitteella ja salasanalla. Tilin säilyttää Google Firebase Authentication; Lewe Tech Oy ei koskaan näe salasanaasi. Sähköpostia käytetään kirjautumiseen ja pyynnöstäsi uuden salasanan linkin lähettämiseen. Sitä ei käytetä markkinointiin.</li>
+<li><b>Ostosi tilin mukana.</b> Detox Lifetime ostetaan Google Playn kautta. Google käsittelee maksun omien ehtojensa mukaan; Lewe Tech Oy ei saa kortti- tai pankkitietoja. Jotta tietokoneversio voi tarkistaa oston, Detox tallentaa tilisi yhteyteen Google Playn sovellukselle antaman ostotiedon (tilausnumero, tuote, ostoaika, ostotunniste) ja Googlen allekirjoituksen Google Cloud Firestoreen. Vain sinun tilisi voi lukea sen.</li>
 </ul>
 
-<h3>Mikä pysyy puhelimessa</h3>
+<h3>Mikä pysyy laitteella</h3>
 <ul>
 <li>Kotinäyttösi, kansiot, nimet, piilotetut sovellukset, estot, aikataulut, rajat ja muut asetukset.</li>
 <li>Kussakin sovelluksessa vietetyt minuutit (rajoja, muistutuksia, edistymispalkkia ja ruutuaikaa varten), 8 päivän ajalta.</li>
 <li>Ilmoitussuodattimen poistamat ilmoitukset (otsikko ja teksti), kunnes tyhjennät ne, enintään 300.</li>
+<li>Tietokoneella: ohjelmalista Käynnistä-valikosta tai sovellusvalikosta, luetaan vain tietokoneella niiden näyttämiseksi.</li>
 </ul>
 
-<h3>Esteettömyyspalvelu</h3>
+<h3>Esteettömyyspalvelu (Android)</h3>
 <p>Detox käyttää Androidin esteettömyyspalvelua nähdäkseen, mikä sovellus on edessä, jotta se voi estää valitsemasi sovellukset, näyttää taukoruudun, laskea aikasi, sulkea lyhytvideosoittimet ja estämäsi sivustot, vaihtaa harmaasävyn ja lukita näytön kaksoisnapautuksella. Luettua näytön sisältöä käytetään heti puhelimessa, eikä sitä koskaan tallenneta, kirjata tai lähetetä minnekään. Otat palvelun käyttöön itse ja voit poistaa sen milloin tahansa puhelimen asetuksista.</p>
 
-<h3>Ilmoitusten käyttöoikeus</h3>
+<h3>Ilmoitusten käyttöoikeus (Android)</h3>
 <p>Vain jos otat ilmoitussuodattimen käyttöön. Sovellusten, joita et ole sallinut, ilmoitukset poistetaan ja säilytetään Detoxin omassa listassa puhelimessa. Niitä ei lähetetä minnekään.</p>
 
-<h3>Tietojen poisto</h3>
-<p>Detoxin poistaminen poistaa kaiken puhelimeen tallennetun. Kokeilutieto (tiiviste ja alkuaika) säilytetään, jotta uudelleenasennus ei anna uutta ilmaista viikkoa; se ei sisällä henkilötietoja. Voit silti pyytää sen poistoa osoitteesta <a href="mailto:lenni@lewetech.info">lenni@lewetech.info</a>.</p>
+<h3>Tilin ja tietojen poisto</h3>
+<p>Voit poistaa Detox-tilisi milloin tahansa: sovelluksessa (Asetukset → Lisää → Tili → Poista tili) tai verkossa osoitteessa <a href="https://lewetech.info/detox/delete.html">lewetech.info/detox/delete.html</a>. Tilin poisto poistaa heti sähköpostin, salasanan ja tilin mukana säilytetyn ostotiedon. Itse osto säilyy Google Play -tililläsi. Detoxin poistaminen laitteelta poistaa kaiken laitteelle tallennetun. Kokeilutieto (tiiviste ja alkuaika) säilytetään, jotta uudelleenasennus ei anna uutta ilmaista viikkoa; se ei sisällä henkilötietoja. Voit silti pyytää sen poistoa osoitteesta <a href="mailto:lenni@lewetech.info">lenni@lewetech.info</a>.</p>
+
+<h3>Käsittelijät</h3>
+<p>Google (Firebase Authentication ja Cloud Firestore) säilyttää tilin ja yllä mainitut tiedot Lewe Tech Oy:n puolesta. Tiedot salataan siirron aikana. Käsittelyperuste on sopimus (osto käytössäsi kaikilla laitteillasi).</p>
 
 <h3>Yhteystiedot</h3>
 <p>Lewe Tech Oy, Papinkatu 8, 33200 Tampere · <a href="mailto:lenni@lewetech.info">lenni@lewetech.info</a></p>
