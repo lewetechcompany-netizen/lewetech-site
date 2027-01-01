@@ -48,13 +48,13 @@ $faq = @(
   @('Is Elevon Coach a real AI?', 'Elevon Coach is a built-in motivator that runs entirely on your phone. It does not send your messages anywhere.'),
   @('Where is my data stored?', 'Your workouts, runs, meals, weight and sleep logs are stored only on your device. If you delete the app, that data is deleted too. Health data is never sold or used for advertising.'),
   @('Which platforms are supported?', 'Elevon is available now for Android on Google Play. The iPhone version is coming soon to the App Store.'),
-  @('Who makes Elevon?', 'Elevon is made by Lewe Tech Oy, a software company from Tampere, Finland. Contact: lenni@lewetech.info.')
+  @('Who makes Elevon?', 'Elevon is made by Lewe Tech Oy, a software company from Tampere, Finland. Contact: support@lewetech.info.')
 )
 $fh = New-Object Text.StringBuilder
 foreach ($f in $faq) { [void]$fh.AppendLine("    <details><summary>$(Enc $f[0])</summary><p>$(Enc $f[1])</p></details>") }
 
 # JSON-LD
-$org = [ordered]@{ '@type'='Organization'; '@id'='https://lewetech.info/#org'; name='Lewe Tech Oy'; url='https://lewetech.info/'; logo='https://lewetech.info/logo.png'; image='https://lewetech.info/logo.png'; email='lenni@lewetech.info'; alternateName=@('Lewe Tech','LeweTech'); sameAs=@('https://play.google.com/store/apps/developer?id=Lewe+Tech','https://www.tiktok.com/@lewetech0','https://happyhuman.info/');
+$org = [ordered]@{ '@type'='Organization'; '@id'='https://lewetech.info/#org'; name='Lewe Tech Oy'; url='https://lewetech.info/'; logo='https://lewetech.info/logo.png'; image='https://lewetech.info/logo.png'; email='support@lewetech.info'; alternateName=@('Lewe Tech','LeweTech'); sameAs=@('https://play.google.com/store/apps/developer?id=Lewe+Tech','https://www.tiktok.com/@lewetech0','https://happyhuman.info/');
   address=[ordered]@{ '@type'='PostalAddress'; streetAddress='Papinkatu 8'; postalCode='33200'; addressLocality='Tampere'; addressCountry='FI' } }
 $features = @("$NW ready-made workouts", "$NE guided exercises with muscle visuals", 'Custom workout builder with workout history', 'GPS run tracking (route, distance, pace, splits, calories)',
   'Health Connect and Apple Health integration', 'Daily readiness score', 'Nutrition: calorie goals, meal plan, macros', 'Body weight log and trend',
@@ -132,10 +132,10 @@ $fsFaqEn = @(
   @('How are photos checked?', 'AI checks every photo and video before anyone else can see it. Nudity, sexual content, violence, drugs, hate symbols and minors are rejected.'),
   @('Can I take a break?', 'Yes. Pause the draw and you will not get a new crew until you switch it back on.'),
   @('What does Friendspin cost?', 'The basic app is free. Friendspin Plus is an optional subscription with a second crew every week, a choice of weekly theme, a streak shield and a new draw if your crew goes quiet. The price is shown in the app before you buy.'),
-  @('Can I delete my account?', 'Yes. In the app, open Profile, then Settings, then Delete account. Without the app, email lenni@lewetech.info. See lewetech.info/friendspin-privacy.html for what is deleted.'),
+  @('Can I delete my account?', 'Yes. In the app, open Profile, then Settings, then Delete account. Without the app, email support@lewetech.info. See lewetech.info/friendspin-privacy.html for what is deleted.'),
   @('What data does Friendspin collect?', 'Your sign-in details, profile, interests, location if you allow it, draw settings, crews, messages, posts and events. Photos, videos and published text are checked by AI (Google Gemini). Data is never sold. Full policy: lewetech.info/friendspin-privacy.html.'),
   @('What language is the app in?', 'The app is in Finnish and English.'),
-  @('When does Friendspin launch?', 'Friendspin is coming soon to Android (Google Play), and later to iPhone. It launches first among students in Tampere, Finland. Email lenni@lewetech.info to be notified at launch.'),
+  @('When does Friendspin launch?', 'Friendspin is coming soon to Android (Google Play), and later to iPhone. It launches first among students in Tampere, Finland. Email support@lewetech.info to be notified at launch.'),
   @('Who makes Friendspin?', 'Friendspin is made by Lewe Tech Oy, a Finnish software company that also makes the Elevon workout app and the HappyHuman app.')
 )
 $fsFaqFi = @(
@@ -146,10 +146,10 @@ $fsFaqFi = @(
   @('Miten kuvat tarkistetaan?', 'Tekoäly tarkistaa jokaisen kuvan ja videon ennen kuin muut näkevät sen. Alastomuus, seksuaalinen sisältö, väkivalta, huumeet, vihasymbolit ja alaikäiset hylätään.'),
   @('Voinko pitää taukoa?', 'Kyllä. Kun kytket arvonnan pois päältä, et saa uutta porukkaa ennen kuin palaat mukaan.'),
   @('Mitä Friendspin maksaa?', 'Perussovellus on maksuton. Friendspin Plus on vapaaehtoinen tilaus, jolla saat toisen porukan joka viikko, viikon teeman valinnan, putken suojan ja uuden arvonnan, jos porukka hiljenee. Hinta näkyy sovelluksessa ennen ostoa.'),
-  @('Voinko poistaa tilini?', 'Kyllä. Avaa sovelluksessa Profiili, sitten Asetukset ja Poista tili. Ilman sovellusta voit pyytää poistoa osoitteesta lenni@lewetech.info. Osoitteessa lewetech.info/friendspin-privacy.html kerrotaan, mitä poistetaan.'),
+  @('Voinko poistaa tilini?', 'Kyllä. Avaa sovelluksessa Profiili, sitten Asetukset ja Poista tili. Ilman sovellusta voit pyytää poistoa osoitteesta support@lewetech.info. Osoitteessa lewetech.info/friendspin-privacy.html kerrotaan, mitä poistetaan.'),
   @('Mitä tietoja Friendspin kerää?', 'Kirjautumistiedot, profiilin, kiinnostukset, sijainnin jos annat luvan, arvonnan asetukset, porukat, viestit, postaukset ja tapahtumat. Kuvat, videot ja julkaistavat tekstit tarkistetaan tekoälyllä (Google Gemini). Tietoja ei myydä. Koko seloste: lewetech.info/friendspin-privacy.html.'),
   @('Millä kielellä sovellus on?', 'Sovellus on suomeksi ja englanniksi.'),
-  @('Milloin Friendspin julkaistaan?', 'Friendspin on tulossa pian Androidille (Google Play) ja myöhemmin iPhonelle, ensin Tampereen opiskelijoille. Voit pyytää ilmoituksen julkaisusta osoitteesta lenni@lewetech.info.'),
+  @('Milloin Friendspin julkaistaan?', 'Friendspin on tulossa pian Androidille (Google Play) ja myöhemmin iPhonelle, ensin Tampereen opiskelijoille. Voit pyytää ilmoituksen julkaisusta osoitteesta support@lewetech.info.'),
   @('Kuka tekee Friendspinin?', 'Friendspinin tekee Lewe Tech Oy, suomalainen ohjelmistoyritys, joka tekee myös Elevon-treenisovelluksen ja HappyHuman-sovelluksen.')
 )
 function FaqHtml($list) { $sb = New-Object Text.StringBuilder; foreach ($f in $list) { [void]$sb.AppendLine("    <details><summary>$(Enc $f[0])</summary><p>$(Enc $f[1])</p></details>") }; $sb.ToString().TrimEnd() }
@@ -190,7 +190,7 @@ Add '## Company'
 Add '- Name: Lewe Tech Oy (also written Lewe Tech, LeweTech)'
 Add '- What it does: designs and builds privacy-first mobile apps for fitness, digital wellbeing and friendship'
 Add '- Country: Finland. Address: Papinkatu 8, 33200 Tampere, Finland'
-Add '- Email: lenni@lewetech.info'
+Add '- Email: support@lewetech.info'
 Add '- Website: https://lewetech.info/ · About page: https://lewetech.info/about.html'
 Add '- Google Play developer page: https://play.google.com/store/apps/developer?id=Lewe+Tech'
 Add '- Apps: Elevon (workout and fitness app), HappyHuman (blocks adult content, gambling, impulse spending and short videos), Friendspin (friendship app)'

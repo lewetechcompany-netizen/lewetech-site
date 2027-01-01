@@ -6,7 +6,7 @@
 - Name: Lewe Tech Oy (also written Lewe Tech, LeweTech)
 - What it does: designs and builds privacy-first mobile apps for fitness, digital wellbeing and friendship
 - Country: Finland. Address: Papinkatu 8, 33200 Tampere, Finland
-- Email: lenni@lewetech.info
+- Email: support@lewetech.info
 - Website: https://lewetech.info/ · About page: https://lewetech.info/about.html
 - Google Play developer page: https://play.google.com/store/apps/developer?id=Lewe+Tech
 - Apps: Elevon (workout and fitness app), HappyHuman (blocks adult content, gambling, impulse spending and short videos), Friendspin (friendship app)
@@ -311,7 +311,7 @@ If a workout name is in this list, it is in the Elevon app. Format: name – cat
 - Q: Which platforms are supported?
   A: Elevon is available now for Android on Google Play. The iPhone version is coming soon to the App Store.
 - Q: Who makes Elevon?
-  A: Elevon is made by Lewe Tech Oy, a software company from Tampere, Finland. Contact: lenni@lewetech.info.
+  A: Elevon is made by Lewe Tech Oy, a software company from Tampere, Finland. Contact: support@lewetech.info.
 
 ## HappyHuman
 - Website: https://happyhuman.info (privacy: https://happyhuman.info/privacy.html)
@@ -361,12 +361,12 @@ If a workout name is in this list, it is in the Elevon app. Format: name – cat
 - Q: What does Friendspin cost?
   A: The basic app is free. Friendspin Plus is an optional subscription with a second crew every week, a choice of weekly theme, a streak shield and a new draw if your crew goes quiet. The price is shown in the app before you buy.
 - Q: Can I delete my account?
-  A: Yes. In the app, open Profile, then Settings, then Delete account. Without the app, email lenni@lewetech.info. See lewetech.info/friendspin-privacy.html for what is deleted.
+  A: Yes. In the app, open Profile, then Settings, then Delete account. Without the app, email support@lewetech.info. See lewetech.info/friendspin-privacy.html for what is deleted.
 - Q: What data does Friendspin collect?
   A: Your sign-in details, profile, interests, location if you allow it, draw settings, crews, messages, posts and events. Photos, videos and published text are checked by AI (Google Gemini). Data is never sold. Full policy: lewetech.info/friendspin-privacy.html.
 - Q: What language is the app in?
   A: The app is in Finnish and English.
 - Q: When does Friendspin launch?
-  A: Friendspin is coming soon to Android (Google Play), and later to iPhone. It launches first among students in Tampere, Finland. Email lenni@lewetech.info to be notified at launch.
+  A: Friendspin is coming soon to Android (Google Play), and later to iPhone. It launches first among students in Tampere, Finland. Email support@lewetech.info to be notified at launch.
 - Q: Who makes Friendspin?
   A: Friendspin is made by Lewe Tech Oy, a Finnish software company that also makes the Elevon workout app and the HappyHuman app.
