@@ -54,7 +54,7 @@ $fh = New-Object Text.StringBuilder
 foreach ($f in $faq) { [void]$fh.AppendLine("    <details><summary>$(Enc $f[0])</summary><p>$(Enc $f[1])</p></details>") }
 
 # JSON-LD
-$org = [ordered]@{ '@type'='Organization'; '@id'='https://lewetech.info/#org'; name='Lewe Tech Oy'; url='https://lewetech.info/'; logo='https://lewetech.info/logo.png'; image='https://lewetech.info/logo.png'; email='support@lewetech.info'; alternateName=@('Lewe Tech','LeweTech'); sameAs=@('https://play.google.com/store/apps/developer?id=Lewe+Tech','https://www.tiktok.com/@lewetech0','https://happyhuman.info/');
+$org = [ordered]@{ '@type'='Organization'; '@id'='https://lewetech.info/#org'; name='Lewe Tech Oy'; url='https://lewetech.info/'; logo='https://lewetech.info/logo.png'; image='https://lewetech.info/logo.png'; email='support@lewetech.info'; alternateName=@('Lewe Tech','LeweTech'); sameAs=@('https://play.google.com/store/apps/developer?id=Lewe+Tech','https://www.tiktok.com/@lewetechapps','https://happyhuman.info/');
   address=[ordered]@{ '@type'='PostalAddress'; streetAddress='Papinkatu 8'; postalCode='33200'; addressLocality='Tampere'; addressCountry='FI' } }
 $features = @("$NW ready-made workouts", "$NE guided exercises with muscle visuals", 'Custom workout builder with workout history', 'GPS run tracking (route, distance, pace, splits, calories)',
   'Health Connect and Apple Health integration', 'Daily readiness score', 'Nutrition: calorie goals, meal plan, macros', 'Body weight log and trend',
