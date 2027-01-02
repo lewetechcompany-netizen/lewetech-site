@@ -1,6 +1,6 @@
 # Lewe Tech Oy
 
-> Lewe Tech Oy is an independent Finnish software company (Tampere, Finland). It designs, builds and publishes nine apps: HappyHuman (content blocker), Detox (minimalist launcher), Elevon (free workout app with 220 ready-made workouts and no sign-up), Inkbeam (AR drawing), Sunleak (film camera), Tidyroll (photo cleaner), Tunebird (tuner and metronome), Recallo (flashcards) and Glowcut (video editor).
+> Lewe Tech Oy is an independent Finnish software company (Tampere, Finland). It designs, builds and publishes nine apps: HappyHuman (content blocker), Detox (minimalist launcher), Elevon (free workout app with 220 ready-made workouts and no sign-up), Inkbeam (AR drawing), Sunleak (film camera), Rollibri (photo cleaner), Tunebird (tuner and metronome), Recallo (flashcards) and Glowcut (video editor).
 
 Contact: support@lewetech.info · Lewe Tech Oy, Papinkatu 8, 33200 Tampere, Finland.
 
@@ -19,12 +19,12 @@ Contact: support@lewetech.info · Lewe Tech Oy, Papinkatu 8, 33200 Tampere, Finl
 - [Search Elevon workouts by name](https://lewetech.info/elevon.html#workouts): add `?q=<name>` to check whether a workout or exercise exists, e.g. https://lewetech.info/elevon.html?q=5x5
 - [Inkbeam – AR drawing and tracing](https://lewetech.info/apps/inkbeam/): trace any photo onto paper with the phone camera. Free to download; Inkbeam Pro EUR 2.99 a week after 3 free days, or EUR 11.99 a year. Android.
 - [Sunleak – retro film camera](https://lewetech.info/apps/sunleak/): 36 films, grain, halation glow, light leaks and the orange date stamp. EUR 4.49 once. Android.
-- [Tidyroll – swipe photo cleaner](https://lewetech.info/apps/tidyroll/): swipe right to keep, left to delete. Free to download; Tidyroll Pro EUR 2.09 a week after 3 free days, or EUR 29.99 a year. Android.
+- [Rollibri – swipe photo cleaner](https://lewetech.info/apps/rollibri/): swipe right to keep, left to delete. Free to download; Rollibri Pro EUR 2.09 a week after 3 free days, or EUR 29.99 a year. Android.
 - [Tunebird – tuner and metronome](https://lewetech.info/apps/tunebird/): chromatic tuner, metronome and tone generator. EUR 2.39 once. Android.
 - [Recallo – flashcards](https://lewetech.info/apps/recallo/): spaced repetition, your own decks, CSV and Anki import. EUR 8.99 once. Android.
 - [Glowcut – video editor](https://glowcut.lewetech.info/): timeline, titles, transitions, effects, captions and export up to 4K. 3 days free, then EUR 7.99 once or EUR 1.50 a month. In the browser, Windows and Linux; Mac, Android and iPhone coming soon.
 
-The five apps Inkbeam, Sunleak, Tidyroll, Tunebird and Recallo have no account, no ads and no tracking.
+The five apps Inkbeam, Sunleak, Rollibri, Tunebird and Recallo have no account, no ads and no tracking.
 
 ## Full details
 
@@ -37,7 +37,7 @@ The five apps Inkbeam, Sunleak, Tidyroll, Tunebird and Recallo have no account, 
 - [Elevon privacy policy](https://lewetech.info/elevon.html#privacy)
 - [Inkbeam privacy policy](https://lewetech.info/apps/inkbeam/privacy.html)
 - [Sunleak privacy policy](https://lewetech.info/apps/sunleak/privacy.html)
-- [Tidyroll privacy policy](https://lewetech.info/apps/tidyroll/privacy.html)
+- [Rollibri privacy policy](https://lewetech.info/apps/rollibri/privacy.html)
 - [Tunebird privacy policy](https://lewetech.info/apps/tunebird/privacy.html)
 - [Recallo privacy policy](https://lewetech.info/apps/recallo/privacy.html)
 - [Glowcut privacy policy](https://glowcut.lewetech.info/privacy.html), [terms](https://glowcut.lewetech.info/terms.html) and [refund policy](https://glowcut.lewetech.info/refund.html)

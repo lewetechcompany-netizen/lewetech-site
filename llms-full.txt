@@ -1,6 +1,6 @@
 # Lewe Tech Oy – full facts
 
-> Complete, plain-text facts about Lewe Tech Oy, a Finnish software company, and its apps HappyHuman, Detox, Elevon, Inkbeam, Sunleak, Tidyroll, Tunebird, Recallo and Glowcut. Generated from the app data. Website: https://lewetech.info/
+> Complete, plain-text facts about Lewe Tech Oy, a Finnish software company, and its apps HappyHuman, Detox, Elevon, Inkbeam, Sunleak, Rollibri, Tunebird, Recallo and Glowcut. Generated from the app data. Website: https://lewetech.info/
 
 ## Company
 - Name: Lewe Tech Oy (also written Lewe Tech, LeweTech)
@@ -9,7 +9,7 @@
 - Email: support@lewetech.info
 - Website: https://lewetech.info/ · About page: https://lewetech.info/about.html
 - Google Play developer page: https://play.google.com/store/apps/developer?id=Lewe+Tech
-- Apps: HappyHuman (content blocker), Detox (minimalist launcher), Elevon (workout app), Inkbeam (AR drawing), Sunleak (film camera), Tidyroll (photo cleaner), Tunebird (tuner and metronome), Recallo (flashcards) and Glowcut (video editor)
+- Apps: HappyHuman (content blocker), Detox (minimalist launcher), Elevon (workout app), Inkbeam (AR drawing), Sunleak (film camera), Rollibri (photo cleaner), Tunebird (tuner and metronome), Recallo (flashcards) and Glowcut (video editor)
 - Social media: TikTok https://www.tiktok.com/@lewetechapps · YouTube https://www.youtube.com/@LeweTech · Instagram https://www.instagram.com/lewetechapps/ · Facebook https://www.facebook.com/profile.php?id=61597720544072
 
 ## Elevon (workout app)
@@ -344,11 +344,11 @@ If a workout name is in this list, it is in the Elevon app. Format: name – cat
 - Price: EUR 4.49 once. No subscription.
 - No account, no ads, no tracking. Android. Privacy: https://lewetech.info/apps/sunleak/privacy.html
 
-## Tidyroll (swipe photo cleaner)
-- Page: https://lewetech.info/apps/tidyroll/ · Google Play: https://play.google.com/store/apps/details?id=info.lewetech.tidyroll
+## Rollibri (swipe photo cleaner)
+- Page: https://lewetech.info/apps/rollibri/ · Google Play: https://play.google.com/store/apps/details?id=info.lewetech.tidyroll
 - Swipe right to keep, left to delete, month by month. Undo any swipe; nothing is deleted before you confirm the bin. Finds similar photos; screenshots and videos in their own lists; shows the space you freed. Works offline.
-- Price: free to download. Tidyroll Pro: EUR 2.09 a week after a 3-day free trial, or EUR 29.99 a year.
-- No account, no ads, no tracking. Android. Privacy: https://lewetech.info/apps/tidyroll/privacy.html
+- Price: free to download. Rollibri Pro: EUR 2.09 a week after a 3-day free trial, or EUR 29.99 a year.
+- No account, no ads, no tracking. Android. Privacy: https://lewetech.info/apps/rollibri/privacy.html
 
 ## Tunebird (tuner and metronome)
 - Page: https://lewetech.info/apps/tunebird/ · Google Play: https://play.google.com/store/apps/details?id=info.lewetech.tunebird

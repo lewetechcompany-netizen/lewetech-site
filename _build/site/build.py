@@ -51,10 +51,11 @@ APPS = [
     dict(k="glowcut", name="Glowcut", href="https://glowcut.lewetech.info/", icon="assets/glowcut-icon.png",
          play=None, privacy="https://glowcut.lewetech.info/privacy.html", a1="#FFD83D", a2="#FF9F1C", group="g_make",
          lake=(60, 37, 13, 11, 6.3, -1.9)),
-    dict(k="tidyroll", name="Tidyroll", href="/apps/tidyroll/", icon="apps/tidyroll/icon.png",
+    # In Google Play this app was first called Tidyroll; the package name keeps the old word.
+    dict(k="tidyroll", slug="rollibri", name="Rollibri", href="/apps/rollibri/", icon="apps/rollibri/icon.png",
          play="https://play.google.com/store/apps/details?id=info.lewetech.tidyroll",
-         privacy="/apps/tidyroll/privacy.html", trailer="tidyroll", a1="#12C98A", a2="#0A84FF", group="g_make",
-         full="Tidyroll: Swipe Photo Cleaner", cat="UtilitiesApplication", price="0",
+         privacy="/apps/rollibri/privacy.html", a1="#12C98A", a2="#0A84FF", group="g_make",
+         full="Rollibri: Swipe Photo Cleaner", cat="UtilitiesApplication", price="0",
          lake=(47, 79, 14, 12, 6.1, -0.6)),
     dict(k="tunebird", name="Tunebird", href="/apps/tunebird/", icon="apps/tunebird/icon.png",
          play="https://play.google.com/store/apps/details?id=info.lewetech.tunebird",
@@ -384,7 +385,7 @@ PLAY_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor
 CHECK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M5 12.5l4.5 4.5L19 7.5"/></svg>'
 
 def app_ld(a):
-    url = f"{SITE}/apps/{a['k']}/"
+    url = f"{SITE}/apps/{a.get('slug', a['k'])}/"
     g = [{"@type": "MobileApplication", "@id": url + "#app", "name": a["full"], "alternateName": a["name"],
           "url": url, "operatingSystem": "Android", "applicationCategory": a["cat"],
           "description": T(f"apps.{a['k']}.tag"), "installUrl": a["play"], "downloadUrl": a["play"],
@@ -396,6 +397,7 @@ def app_ld(a):
 
 def build_app(k):
     a = BY[k]
+    sl = a.get("slug", k)
     feats = "".join(f'<li data-i="pages.{k}.f.{i}">{esc(f)}</li>' for i, f in enumerate(T(f"pages.{k}.f")))
     trailer = ""
     if a.get("trailer"):
@@ -414,7 +416,7 @@ def build_app(k):
 <!-- Built by _build/site/build.py: edit _build/site/en.json and _build/site/i18n/*.json, then run python3 _build/site/build.py -->
 <html lang="en" data-built-by="lewetech-site">
 <head>
-{head(None, title, None, desc, f"{SITE}/apps/{k}/", f"{SITE}/apps/{k}/feature.jpg", extra, og_size=(1024, 500))}
+{head(None, title, None, desc, f"{SITE}/apps/{sl}/", f"{SITE}/apps/{sl}/feature.jpg", extra, og_size=(1024, 500))}
 </head>
 <body style="{style}">
 {topbar([("/#apps", "ui.all_apps"), ("/#contact", "ui.nav_contact")])}
@@ -451,7 +453,7 @@ def build_app(k):
 </body>
 </html>
 """
-    write(f"apps/{k}/index.html", page)
+    write(f"apps/{sl}/index.html", page)
 
 
 # ---------------------------------------------------------------- about page
