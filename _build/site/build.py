@@ -745,6 +745,8 @@ def sitemap():
         alt = "".join(f'<xhtml:link rel="alternate" hreflang="{c}" href="{SITE}{base(c)}{p}"/>' for c, _ in LANG_NAMES)
         out += [f"<url><loc>{SITE}{base(c)}{p}</loc><lastmod>{TODAY}</lastmod>{alt}</url>" for c, _ in LANG_NAMES]
     out += [f"<url><loc>{SITE}/guides/{x}</loc><lastmod>{GUIDE_DATE}</lastmod></url>" for x in [""] + [g["slug"] + ".html" for g in GUIDE.values()]]
+    # Google never managed to read sitemap.xml, so the main pages are here too
+    out += [f"<url><loc>{SITE}/{x}</loc><lastmod>{TODAY}</lastmod></url>" for x in ("about.html", "elevon.html", "detox/", "apps/", "llms.txt", "llms-full.txt")]
     write("sitemap-languages.xml", "\n".join(out + ["</urlset>", ""]))
 
 def i18n():
