@@ -1,15 +1,16 @@
 # Lewe Tech Oy – full facts
 
-> Complete, plain-text facts about Lewe Tech Oy, a Finnish software company, and its apps Elevon, HappyHuman and Friendspin. Generated from the app data. Website: https://lewetech.info/
+> Complete, plain-text facts about Lewe Tech Oy, a Finnish software company, and its apps HappyHuman, Detox, Elevon, Inkbeam, Sunleak, Tidyroll, Tunebird, Recallo and Glowcut. Generated from the app data. Website: https://lewetech.info/
 
 ## Company
 - Name: Lewe Tech Oy (also written Lewe Tech, LeweTech)
-- What it does: designs and builds privacy-first mobile apps for fitness, digital wellbeing and friendship
+- What it does: designs, builds and publishes its own apps for focus, training, drawing, photos, video, music and study
 - Country: Finland. Address: Papinkatu 8, 33200 Tampere, Finland
 - Email: support@lewetech.info
 - Website: https://lewetech.info/ · About page: https://lewetech.info/about.html
 - Google Play developer page: https://play.google.com/store/apps/developer?id=Lewe+Tech
-- Apps: Elevon (workout and fitness app), HappyHuman (blocks adult content, gambling, impulse spending and short videos), Friendspin (friendship app)
+- Apps: HappyHuman (content blocker), Detox (minimalist launcher), Elevon (workout app), Inkbeam (AR drawing), Sunleak (film camera), Tidyroll (photo cleaner), Tunebird (tuner and metronome), Recallo (flashcards) and Glowcut (video editor)
+- Social media: TikTok https://www.tiktok.com/@lewetechapps · YouTube https://www.youtube.com/@LeweTech · Instagram https://www.instagram.com/lewetechapps/ · Facebook https://www.facebook.com/profile.php?id=61597720544072
 
 ## Elevon (workout app)
 - Page: https://lewetech.info/elevon.html
@@ -323,50 +324,47 @@ If a workout name is in this list, it is in the Elevon app. Format: name – cat
 - Scroll breaks: a calm pause after 20 minutes of scrolling
 - Strict mode: every block locked until the timer ends
 
-## Friendspin (friendship app)
-- Page (English): https://lewetech.info/friendspin.html · Finnish: https://lewetech.info/friendspin-fi.html
-- Status: coming soon to Android (Google Play), later to iPhone. Launching first among students in Tampere, Finland. The app is in Finnish and English.
-- What it is: a friendship app (not a dating app) for adults 18+. Every Monday at 8:00 (local time) it draws you a crew of up to 4 people near you, based on shared interests and your filters.
-- Each crew gets a group chat and a task wheel. There is also an events page for casual plans.
-- Sign-in: email and password, Google or Apple.
-- Saved crews keep their chat. Pause mode. Block and report. AI checks photos and videos (no nudity, sexual content, violence or minors). Account deletion in the settings.
-- Profile: selfie, short bio, city, date of birth (18+), 3–10 of 116 interests and posts.
-- Filters: age range, crew make-up and distance.
-- Interests – Sports & fitness (31): Cycling, Gym, Running, Yoga, Swimming, Climbing, Team sports
-- Interests – Nature & home (9): Outdoors, Nature, Pets, Fishing, Ice swimming, Sauna, Sustainability
-- Interests – Games (11): Board games, Gaming, Quizzes, Role-playing games, Chess, Card games, Esports
-- Interests – Food & drink (12): Coffee & chats, Cooking, Eating out, Brunch, Wine & bars, Baking, Vegetarian food
-- Interests – Music (11): Music, Gigs & festivals, Playing music, Singing, Music production, Classical music, Hip hop
-- Interests – Culture (9): Movies & series, Books, Theatre & comedy, Museums, Anime & manga, Podcasts, Documentaries
-- Interests – Art & making (10): Photography, Art, Crafts, Writing, Drawing, Painting, Video making
-- Interests – Learning & tech (11): Tech, Languages, Startups, Science, Coding, AI, Electronics
-- Interests – Style & life (8): Wellbeing, Volunteering, Fashion, Interior design, Meditation, Thrifting, Astrology
-- Interests – Student life & more (4): Parties, Student events, Exchange students, Anything goes
-- Terms of use: https://lewetech.info/friendspin-terms.html
-- Privacy policy and account deletion: https://lewetech.info/friendspin-privacy.html (delete account: https://lewetech.info/friendspin-privacy.html#delete-account)
+## Detox (minimalist launcher)
+- Page (32 languages): https://lewetech.info/detox/
+- Google Play: https://play.google.com/store/apps/details?id=info.lewetech.still
+- What it is: a calm, icon-free home screen with only the apps you choose. Block distracting apps now, on a schedule or with a focus timer; a mindful pause before an app opens; daily limits; block short videos and websites; notification filter and grayscale.
+- Platforms: Android, Windows, Mac and Linux. iPhone coming soon.
+- Price: 7 days free with no card, then Detox Lifetime EUR 3.99 once. One purchase covers the phone and the computer (same Detox account).
+- Privacy policy: https://lewetech.info/still/privacy.html
 
-### Friendspin FAQ
-- Q: What is Friendspin?
-  A: Friendspin is a friendship app for adults made by Lewe Tech Oy. Every Monday at 8:00 it draws you a crew of up to 4 people near you, based on shared interests and your filters. The crew has a week to get to know each other in its own group chat.
-- Q: Is Friendspin a dating app?
-  A: No. Friendspin is a friendship app for finding new friends and company for hobbies, coffee, workouts or game nights.
-- Q: How does the weekly draw work?
-  A: A new round starts every Monday at 8:00 your local time. You spin the wheel in the app and see your crew of the week. The draw favours people who share your interests and fit your filters: age range, crew make-up and distance.
-- Q: What do I need for my profile?
-  A: A name, your date of birth (18+), your city and 3–10 of 116 interests. You take a selfie in the app and can add a short bio, an intro video and posts.
-- Q: How are photos checked?
-  A: AI checks every photo and video before anyone else can see it. Nudity, sexual content, violence, drugs, hate symbols and minors are rejected.
-- Q: Can I take a break?
-  A: Yes. Pause the draw and you will not get a new crew until you switch it back on.
-- Q: What does Friendspin cost?
-  A: The basic app is free. Friendspin Plus is an optional subscription with a second crew every week, a choice of weekly theme, a streak shield and a new draw if your crew goes quiet. The price is shown in the app before you buy.
-- Q: Can I delete my account?
-  A: Yes. In the app, open Profile, then Settings, then Delete account. Without the app, email support@lewetech.info. See lewetech.info/friendspin-privacy.html for what is deleted.
-- Q: What data does Friendspin collect?
-  A: Your sign-in details, profile, interests, location if you allow it, draw settings, crews, messages, posts and events. Photos, videos and published text are checked by AI (Google Gemini). Data is never sold. Full policy: lewetech.info/friendspin-privacy.html.
-- Q: What language is the app in?
-  A: The app is in Finnish and English.
-- Q: When does Friendspin launch?
-  A: Friendspin is coming soon to Android (Google Play), and later to iPhone. It launches first among students in Tampere, Finland. Email support@lewetech.info to be notified at launch.
-- Q: Who makes Friendspin?
-  A: Friendspin is made by Lewe Tech Oy, a Finnish software company that also makes the Elevon workout app and the HappyHuman app.
+## Inkbeam (AR drawing and tracing)
+- Page: https://lewetech.info/apps/inkbeam/ · Google Play: https://play.google.com/store/apps/details?id=info.lewetech.inkbeam
+- Trace any photo onto paper with your phone camera. Turn a photo into a sketch, pencil drawing or outline; 49 ready-made pictures; lettering in five font styles; opacity, flip, grid, lock, flashlight and a light-box mode.
+- Price: free to download. Inkbeam Pro: EUR 2.99 a week after a 3-day free trial, or EUR 11.99 a year.
+- No account, no ads, no tracking. Android. Privacy: https://lewetech.info/apps/inkbeam/privacy.html
+
+## Sunleak (retro film camera)
+- Page: https://lewetech.info/apps/sunleak/ · Google Play: https://play.google.com/store/apps/details?id=info.lewetech.sunleak
+- A film camera in your pocket: 36 films in five groups (color, night, vintage, black and white, creative), shown live before you shoot; real film grain, halation glow, vignette, light leaks and the classic orange date stamp; timer, flash and front camera; edit any shot again; full-resolution photos in your gallery.
+- Price: EUR 4.49 once. No subscription.
+- No account, no ads, no tracking. Android. Privacy: https://lewetech.info/apps/sunleak/privacy.html
+
+## Tidyroll (swipe photo cleaner)
+- Page: https://lewetech.info/apps/tidyroll/ · Google Play: https://play.google.com/store/apps/details?id=info.lewetech.tidyroll
+- Swipe right to keep, left to delete, month by month. Undo any swipe; nothing is deleted before you confirm the bin. Finds similar photos; screenshots and videos in their own lists; shows the space you freed. Works offline.
+- Price: free to download. Tidyroll Pro: EUR 2.09 a week after a 3-day free trial, or EUR 29.99 a year.
+- No account, no ads, no tracking. Android. Privacy: https://lewetech.info/apps/tidyroll/privacy.html
+
+## Tunebird (tuner and metronome)
+- Page: https://lewetech.info/apps/tunebird/ · Google Play: https://play.google.com/store/apps/details?id=info.lewetech.tunebird
+- Chromatic tuner with a needle and a bird that smiles when you are in tune; guitar, bass, ukulele, violin, viola, cello and banjo tunings; metronome with accents, subdivisions and tap tempo; tone generator; A4 from 430 to 450 Hz; works offline.
+- Price: EUR 2.39 once. No subscription.
+- No account, no ads, no tracking. Android. Privacy: https://lewetech.info/apps/tunebird/privacy.html
+
+## Recallo (flashcards with spaced repetition)
+- Page: https://lewetech.info/apps/recallo/ · Google Play: https://play.google.com/store/apps/details?id=info.lewetech.recallo
+- Spaced repetition with Again, Hard, Good and Easy; your own decks or CSV and Anki (.apkg) import; streak, daily goal, retention and a calendar heatmap; text-to-speech; CSV export; works offline.
+- Price: EUR 8.99 once. No subscription.
+- No account, no ads, no tracking. Android. Privacy: https://lewetech.info/apps/recallo/privacy.html
+
+## Glowcut (video editor)
+- Website (22 languages): https://glowcut.lewetech.info/ · Browser version: https://glowcut.lewetech.info/app/
+- A full video editor for phone and computer: timeline, titles, transitions, effects, captions and export up to 4K. No watermark.
+- Platforms: in the browser, Windows and Linux now; Mac, Android and iPhone coming soon.
+- Price: 3 days free with every feature (no card, no account), then EUR 7.99 once or EUR 1.50 a month. An account is created only when you buy.
+- No ads, no tracking. Privacy: https://glowcut.lewetech.info/privacy.html · Terms: https://glowcut.lewetech.info/terms.html · Refunds: https://glowcut.lewetech.info/refund.html

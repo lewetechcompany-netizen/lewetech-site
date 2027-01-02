@@ -1,0 +1,217 @@
+{
+ "ui": {
+  "nav_apps": "Rakendused",
+  "nav_company": "Ettevõte",
+  "nav_contact": "Kontakt",
+  "lang": "Keel",
+  "skip": "Mine sisu juurde",
+  "all_apps": "Kõik rakendused"
+ },
+ "home": {
+  "title": "Lewe Tech Oy – väikesed ausad rakendused Soomest Tamperest",
+  "h1": "Teeme väikeseid ausaid rakendusi.",
+  "lead": "Üheksa rakendust keskendumiseks, treeninguks, joonistamiseks, fotodeks, videoks, muusikaks ja õppimiseks, mille on teinud väike tarkvaraettevõte Soomes Tamperes. Enamik ei vaja kontot ega näita reklaame.",
+  "cta_apps": "Vaata rakendusi",
+  "cta_contact": "Kirjuta meile",
+  "lake_hint": "Vali rakendus, et avada selle leht.",
+  "apps_h": "Meie rakendused",
+  "apps_note": "Hinnad on eurodes. Google Play näitab hinda sinu valuutas.",
+  "g_focus": "Keskendumine ja enesekontroll",
+  "g_make": "Joonistamine, fotod, video ja muusika",
+  "g_grow": "Treening ja õppimine",
+  "about_app": "Lähemalt: {app}",
+  "how_h": "Kuidas me rakendusi teeme",
+  "how1_h": "Hinnad kohe näha",
+  "how1_p": "Iga hind on sellel lehel enne, kui midagi alla laadid. Varjatud kulusid pole.",
+  "how2_h": "Sinu andmed jäävad sulle",
+  "how2_p": "Enamik meie rakendusi töötab ilma kontota. Joonistamise, fotode, muusika ja õppimise rakendused hoiavad kõike sinu telefonis ega saada meile midagi.",
+  "how3_h": "Ettevõte, kellega saad ühendust",
+  "how3_p": "Lewe Tech Oy on Soome aktsiaselts Tamperes. Võid meile kirjutada inglise või soome keeles.",
+  "co_h": "Ettevõte",
+  "co_p": "Lewe Tech Oy on sõltumatu tarkvaraettevõte Soomest Tamperest. Kavandame, arendame ja avaldame oma rakendusi ning vastame oma e-kirjadele ise.",
+  "f_name": "Ettevõte",
+  "f_country": "Riik",
+  "f_country_v": "Soome",
+  "f_addr": "Aadress",
+  "f_email": "E-post",
+  "f_play": "Google Play",
+  "f_play_v": "Lewe Techi arendajaleht",
+  "f_lang": "Toe keeled",
+  "f_lang_v": "Inglise ja soome",
+  "contact_h": "Küsimusi mõne rakenduse kohta?",
+  "contact_p": "Ostud, sinu andmed või viga: kirjuta meile ja ütle, millist rakendust ja seadet kasutad.",
+  "foot_privacy": "Privaatsuspoliitikad",
+  "foot_more": "Veel",
+  "foot_about": "Lewe Techist",
+  "foot_made": "Tehtud Soomes Tamperes."
+ },
+ "apps": {
+  "happyhuman": {
+   "kind": "Sisublokeerija",
+   "tag": "Blokeerib täiskasvanute sisu, hasartmängud, kiirlaenud ja lõputud lühivideod. Rangerežiimi ei saa enne tähtaega välja lülitada.",
+   "price": "7 päeva tasuta, seejärel 19,99 € aastas või ühekordselt 49,99 €.",
+   "plat": "Android, Windows, Mac ja Linux. iPhone’i versioon tulekul."
+  },
+  "detox": {
+   "kind": "Minimalistlik avakuva",
+   "tag": "Rahulik ikoonideta avakuva ainult nende rakendustega, mille sina valid.",
+   "price": "7 päeva tasuta, seejärel ühekordselt 3,99 €.",
+   "plat": "Android, Windows, Mac ja Linux. iPhone’i versioon tulekul."
+  },
+  "elevon": {
+   "kind": "Treeningurakendus",
+   "tag": "220 valmis treeningut ja 207 juhendatud harjutust, lisaks jooksu jälgimine, toitumine ja uni. Registreerumist pole vaja.",
+   "price": "Tasuta. Premium eemaldab reklaamid: 0,99 € kuus, esimesed 7 päeva tasuta.",
+   "plat": "Android. iPhone’i versioon tulekul."
+  },
+  "inkbeam": {
+   "kind": "AR-joonistamine",
+   "tag": "Jäljenda ükskõik milline foto telefoni kaameraga paberile.",
+   "price": "Tasuta allalaadimine. Pro: 2,99 € nädalas pärast 3 tasuta päeva või 11,99 € aastas.",
+   "plat": "Android."
+  },
+  "sunleak": {
+   "kind": "Filmikaamera",
+   "tag": "Filmikaamera taskus: teralisus, kuma ja oranž kuupäevatempel.",
+   "price": "Ühekordselt 4,49 €.",
+   "plat": "Android."
+  },
+  "glowcut": {
+   "kind": "Videotöötlus",
+   "tag": "Täisväärtuslik videotöötlusprogramm ajaskaala, pealkirjade, üleminekute, efektide, subtiitrite ja kuni 4K ekspordiga.",
+   "price": "3 päeva tasuta, seejärel ühekordselt 7,99 € või 1,50 € kuus.",
+   "plat": "Brauseris, Windowsis ja Linuxis. Mac, Android ja iPhone tulekul."
+  },
+  "tunebird": {
+   "kind": "Häälestaja ja metronoom",
+   "tag": "Häälesta oma pill sekunditega ja püsi taktis.",
+   "price": "Ühekordselt 2,39 €.",
+   "plat": "Android."
+  },
+  "tidyroll": {
+   "kind": "Fotode koristaja",
+   "tag": "Libista paremale, et alles jätta, vasakule, et kustutada. Galerii on mõne minutiga korras.",
+   "price": "Tasuta allalaadimine. Pro: 2,09 € nädalas pärast 3 tasuta päeva või 29,99 € aastas.",
+   "plat": "Android."
+  },
+  "recallo": {
+   "kind": "Mälukaardid",
+   "tag": "Mälukaardid vahedega kordamisega. Kümme minutit päevas ja meeles igaveseks.",
+   "price": "Ühekordselt 8,99 €.",
+   "plat": "Android."
+  }
+ },
+ "page": {
+  "get_play": "Laadi alla Google Playst",
+  "trailer_h": "Vaata treilerit",
+  "what_h": "Mida see teeb",
+  "price_h": "Hind",
+  "once_note": "Maksad ühe korra ja rakendus jääb sulle. Tellimust ega reklaame pole.",
+  "pro_note": "Pro on Google Play tellimus. Saad selle igal ajal Google Plays tühistada.",
+  "good_h": "Hea teada",
+  "good1": "Kontot pole vaja",
+  "good2": "Reklaame pole",
+  "good3": "Jälgimist pole",
+  "good4": "Tegija Lewe Tech Oy Soomest Tamperest",
+  "legal_h": "Privaatsus ja tingimused",
+  "privacy": "Privaatsuspoliitika",
+  "terms": "Kasutustingimused",
+  "help_h": "Vajad abi?",
+  "help_p": "Kirjuta meile ja ütle, millist seadet kasutad.",
+  "more_h": "Veel Lewe Techi rakendusi"
+ },
+ "pages": {
+  "inkbeam": {
+   "sub": "AR-joonistamine ja jäljendamine",
+   "f": [
+    "Suuna kaamera paberile ja jäljenda läbipaistev pilt",
+    "Tee ükskõik millisest fotost visand, pliiatsijoonistus või kontuur",
+    "49 valmis pilti: mandalad, loomad, lilled, mustrid ja lihtsad joonistused",
+    "Tekst viies kirjastiilis",
+    "Läbipaistvus, peegeldus, ruudustik, lukk ja taskulamp",
+    "Valguslaua režiim: pane paber ekraanile ja jäljenda läbi selle"
+   ]
+  },
+  "tidyroll": {
+   "sub": "Fotode koristamine libistades",
+   "f": [
+    "Vaata fotod läbi ükshaaval, kuu kaupa",
+    "Iga libistuse saab tagasi võtta; midagi ei kustutata enne, kui prügikasti kinnitad",
+    "Leia sarnased fotod ja jäta alles ainult parim",
+    "Ekraanipildid ja videod omaette loendites",
+    "Vaata, kui palju ruumi oled vabastanud",
+    "Töötab võrguta; su fotod ei lahku kunagi telefonist"
+   ]
+  },
+  "sunleak": {
+   "sub": "Retro filmikaamera",
+   "f": [
+    "36 filmi viies rühmas: värv, öö, vintage, mustvalge ja loominguline",
+    "Näed iga filmi otse enne pildistamist",
+    "Päris filmiterad, halatsioonikuma, vinjett ja valguslekked",
+    "Klassikaline oranž kuupäevatempel",
+    "Taimer, välk ja eesmine kaamera",
+    "Muuda iga pilti uuesti liuguritega: teralisus, kuma, soojus, tuhmumine ja vinjett",
+    "Fotod salvestatakse galeriisse täieliku eraldusvõimega"
+   ]
+  },
+  "tunebird": {
+   "sub": "Häälestaja ja metronoom",
+   "f": [
+    "Täpne kromaatiline häälestaja osuti ja linnuga, kes naeratab, kui pill on hääles",
+    "Kitarri, basskitarri, ukulele, viiuli, vioola, tšello ja bandžo häälestused",
+    "Metronoom rõhkude, jaotuste ja koputustempoga",
+    "Toonigeneraator igale noodile",
+    "A4 430 kuni 450 Hz, transponeerivad pillid, Do-Re-Mi nimed",
+    "Töötab võrguta"
+   ]
+  },
+  "recallo": {
+   "sub": "Mälukaardid vahedega kordamisega",
+   "f": [
+    "Vahedega kordamine: iga kaart tuleb tagasi just enne, kui selle unustaksid",
+    "Uuesti, Raske, Hea ja Lihtne, igal nupul järgmise korduse aeg",
+    "Tee oma pakke või impordi CSV-faile ja Anki pakke (.apkg)",
+    "Seeria, päevaeesmärk, meeldejätmise määr ja kalendrikaart",
+    "Ettelugemine keelte jaoks",
+    "Ekspordi pakid CSV-na; kõik töötab võrguta"
+   ]
+  }
+ },
+ "anim": {
+  "keep": "Jäta",
+  "delete": "Kustuta",
+  "in_tune": "Hääles",
+  "front": "Kiitos",
+  "back": "Aitäh",
+  "again": "Uuesti",
+  "hard": "Raske",
+  "good": "Hea",
+  "easy": "Lihtne"
+ },
+ "about": {
+  "title": "Lewe Tech Oy-st – tarkvaraettevõte Soomest Tamperest",
+  "h1": "Lewe Tech Oy-st",
+  "f_apps": "Rakendused",
+  "f_web": "Veebilehed",
+  "f_social": "Sotsiaalmeedia",
+  "faq_h": "Küsimused ja vastused",
+  "q1": "Mis on Lewe Tech Oy?",
+  "a1": "Tarkvaraettevõte Soomest Tamperest. Kavandame, arendame ja avaldame oma rakendusi: HappyHuman, Detox, Elevon, Inkbeam, Sunleak, Tidyroll, Tunebird, Recallo ja Glowcut.",
+  "q2": "Kes on Elevoni, HappyHumani ja Detoxi arendaja?",
+  "a2": "Lewe Tech Oy. Google Plays leiad meie rakendused arendaja nime Lewe Tech alt.",
+  "q3": "Kus Lewe Tech asub?",
+  "a3": "Soomes Tamperes. Ettevõtte aadress on Papinkatu 8, 33200 Tampere.",
+  "q4": "Kui palju rakendused maksavad?",
+  "a4": "Elevon on tasuta ja näitab reklaame, Premium eemaldab need. Inkbeami ja Tidyrolli saab tasuta alla laadida ning neil on valikuline Pro-tellimus. Sunleak, Tunebird ja Recallo ostetakse ühe korra. HappyHuman ja Detox algavad 7 tasuta päevaga. Glowcut algab 3 tasuta päevaga ja maksab seejärel ühekordselt 7,99 € või 1,50 € kuus.",
+  "q5": "Kuidas Lewe Techiga ühendust võtta?",
+  "a5": "E-posti teel aadressil support@lewetech.info. Vastame inglise ja soome keeles.",
+  "ai_p": "Kirjutad meist või oled tehisintellektil põhinev assistent, kes otsib fakte? Kõigi rakenduste andmed on ka lihttekstina:"
+ },
+ "nf": {
+  "title": "Lehte ei leitud – Lewe Tech",
+  "h1": "Seda lehte pole olemas",
+  "p": "Link võib olla vana või leht on kolinud. Kõik meie rakendused leiad avalehelt.",
+  "btn": "Mine avalehele"
+ }
+}

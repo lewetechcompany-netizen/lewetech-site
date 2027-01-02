@@ -1,0 +1,217 @@
+{
+ "ui": {
+  "nav_apps": "Aplikace",
+  "nav_company": "Firma",
+  "nav_contact": "Kontakt",
+  "lang": "Jazyk",
+  "skip": "Přejít na obsah",
+  "all_apps": "Všechny aplikace"
+ },
+ "home": {
+  "title": "Lewe Tech Oy – malé, poctivé aplikace z finského Tampere",
+  "h1": "Děláme malé, poctivé aplikace.",
+  "lead": "Devět aplikací pro soustředění, trénink, kreslení, fotky, video, hudbu a studium od malé softwarové firmy z Tampere ve Finsku. Většina nepotřebuje účet a nezobrazuje reklamy.",
+  "cta_apps": "Prohlédnout aplikace",
+  "cta_contact": "Napište nám",
+  "lake_hint": "Vyberte aplikaci a otevřete její stránku.",
+  "apps_h": "Naše aplikace",
+  "apps_note": "Ceny jsou v eurech. Google Play zobrazí cenu ve vaší měně.",
+  "g_focus": "Soustředění a sebeovládání",
+  "g_make": "Kreslení, fotky, video a hudba",
+  "g_grow": "Trénink a učení",
+  "about_app": "Více o aplikaci {app}",
+  "how_h": "Jak děláme aplikace",
+  "how1_h": "Ceny hned na očích",
+  "how1_p": "Každá cena je na této stránce dřív, než si cokoli stáhnete. Žádné skryté poplatky.",
+  "how2_h": "Vaše data zůstávají vaše",
+  "how2_p": "Většina našich aplikací funguje bez účtu. Aplikace na kreslení, fotky, hudbu a studium nechávají vše ve vašem telefonu a nic nám neposílají.",
+  "how3_h": "Firma, kterou zastihnete",
+  "how3_p": "Lewe Tech Oy je finská akciová společnost se sídlem v Tampere. Můžete nám psát anglicky nebo finsky.",
+  "co_h": "O firmě",
+  "co_p": "Lewe Tech Oy je nezávislá softwarová firma z Tampere ve Finsku. Navrhujeme, vyvíjíme a vydáváme vlastní aplikace a na e-maily odpovídáme sami.",
+  "f_name": "Firma",
+  "f_country": "Země",
+  "f_country_v": "Finsko",
+  "f_addr": "Adresa",
+  "f_email": "E-mail",
+  "f_play": "Google Play",
+  "f_play_v": "Stránka vývojáře Lewe Tech",
+  "f_lang": "Jazyky podpory",
+  "f_lang_v": "Angličtina a finština",
+  "contact_h": "Dotazy k aplikaci?",
+  "contact_p": "Nákupy, vaše data nebo chyba: napište nám, o jakou aplikaci a jaké zařízení jde.",
+  "foot_privacy": "Zásady ochrany soukromí",
+  "foot_more": "Další",
+  "foot_about": "O Lewe Tech",
+  "foot_made": "Vyrobeno v Tampere ve Finsku."
+ },
+ "apps": {
+  "happyhuman": {
+   "kind": "Blokátor obsahu",
+   "tag": "Blokuje obsah pro dospělé, hazard, rychlé půjčky a nekonečná krátká videa, s přísným režimem, který nejde vypnout předčasně.",
+   "price": "7 dní zdarma, pak 19,99 € ročně nebo jednorázově 49,99 €.",
+   "plat": "Android, Windows, Mac a Linux. iPhone brzy."
+  },
+  "detox": {
+   "kind": "Minimalistická domovská obrazovka",
+   "tag": "Klidná domovská obrazovka bez ikon, jen s aplikacemi, které si vyberete.",
+   "price": "7 dní zdarma, pak jednorázově 3,99 €.",
+   "plat": "Android, Windows, Mac a Linux. iPhone brzy."
+  },
+  "elevon": {
+   "kind": "Tréninková aplikace",
+   "tag": "220 hotových tréninků a 207 cviků s návodem, k tomu sledování běhu, výživa a spánek. Bez registrace.",
+   "price": "Zdarma. Premium odstraní reklamy: 0,99 € měsíčně, prvních 7 dní zdarma.",
+   "plat": "Android. iPhone brzy."
+  },
+  "inkbeam": {
+   "kind": "Kreslení v AR",
+   "tag": "Obkreslete jakoukoli fotku na papír pomocí fotoaparátu v telefonu.",
+   "price": "Stažení zdarma. Pro: 2,99 € týdně po 3 dnech zdarma, nebo 11,99 € ročně.",
+   "plat": "Android."
+  },
+  "sunleak": {
+   "kind": "Analogový fotoaparát",
+   "tag": "Fotoaparát na film v kapse: zrno, záře a oranžové datum.",
+   "price": "Jednorázově 4,49 €.",
+   "plat": "Android."
+  },
+  "glowcut": {
+   "kind": "Videoeditor",
+   "tag": "Plnohodnotný videoeditor: časová osa, titulky, přechody, efekty, popisky a export až ve 4K.",
+   "price": "3 dny zdarma, pak jednorázově 7,99 € nebo 1,50 € měsíčně.",
+   "plat": "V prohlížeči, ve Windows a v Linuxu. Mac, Android a iPhone brzy."
+  },
+  "tunebird": {
+   "kind": "Ladička a metronom",
+   "tag": "Nalaďte nástroj během pár sekund a držte rytmus.",
+   "price": "Jednorázově 2,39 €.",
+   "plat": "Android."
+  },
+  "tidyroll": {
+   "kind": "Úklid fotek",
+   "tag": "Přejeďte doprava a fotku si nechte, doleva a smažte ji. Galerii uklidíte za pár minut.",
+   "price": "Stažení zdarma. Pro: 2,09 € týdně po 3 dnech zdarma, nebo 29,99 € ročně.",
+   "plat": "Android."
+  },
+  "recallo": {
+   "kind": "Kartičky",
+   "tag": "Kartičky s opakováním v intervalech. Deset minut denně a zapamatováno natrvalo.",
+   "price": "Jednorázově 8,99 €.",
+   "plat": "Android."
+  }
+ },
+ "page": {
+  "get_play": "Stáhnout z Google Play",
+  "trailer_h": "Podívejte se na trailer",
+  "what_h": "Co umí",
+  "price_h": "Cena",
+  "once_note": "Zaplatíte jednou a aplikace je vaše. Bez předplatného a bez reklam.",
+  "pro_note": "Pro je předplatné přes Google Play. Kdykoli ho můžete zrušit v Google Play.",
+  "good_h": "Dobré vědět",
+  "good1": "Bez účtu",
+  "good2": "Bez reklam",
+  "good3": "Bez sledování",
+  "good4": "Od Lewe Tech Oy z Tampere ve Finsku",
+  "legal_h": "Soukromí a podmínky",
+  "privacy": "Zásady ochrany soukromí",
+  "terms": "Podmínky použití",
+  "help_h": "Potřebujete pomoc?",
+  "help_p": "Napište nám a uveďte, jaké zařízení používáte.",
+  "more_h": "Další aplikace od Lewe Tech"
+ },
+ "pages": {
+  "inkbeam": {
+   "sub": "Kreslení a obkreslování v AR",
+   "f": [
+    "Namiřte fotoaparát na papír a obkreslete průhledný obrázek",
+    "Udělejte z libovolné fotky skicu, kresbu tužkou nebo obrys",
+    "49 hotových obrázků: mandaly, zvířata, květiny, vzory a snadné kresby",
+    "Nápisy v pěti stylech písma",
+    "Průhlednost, zrcadlení, mřížka, zámek a svítilna",
+    "Režim prosvětlovacího stolu: položte papír na displej a obkreslete skrz něj"
+   ]
+  },
+  "tidyroll": {
+   "sub": "Úklid fotek přejetím prstu",
+   "f": [
+    "Projděte fotky jednu po druhé, měsíc po měsíci",
+    "Každé přejetí lze vrátit; nic se nesmaže, dokud nepotvrdíte koš",
+    "Najděte podobné fotky a nechte si jen tu nejlepší",
+    "Snímky obrazovky a videa ve vlastních seznamech",
+    "Podívejte se, kolik místa jste uvolnili",
+    "Funguje offline; vaše fotky nikdy neopustí telefon"
+   ]
+  },
+  "sunleak": {
+   "sub": "Retro analogový fotoaparát",
+   "f": [
+    "36 filmů v pěti skupinách: barva, noc, vintage, černobílé a kreativní",
+    "Každý film uvidíte živě ještě před snímkem",
+    "Skutečné filmové zrno, halační záře, vinětace a prosvětlení",
+    "Klasické oranžové datum",
+    "Samospoušť, blesk a přední fotoaparát",
+    "Kterýkoli snímek znovu upravíte posuvníky zrna, záře, teploty, vyblednutí a vinětace",
+    "Fotky se ukládají do galerie v plném rozlišení"
+   ]
+  },
+  "tunebird": {
+   "sub": "Ladička a metronom",
+   "f": [
+    "Přesná chromatická ladička s ručičkou a ptáčkem, který se usměje, když jste naladění",
+    "Ladění pro kytaru, baskytaru, ukulele, housle, violu, violoncello a banjo",
+    "Metronom s akcenty, děleními a ťukáním tempa",
+    "Generátor tónů pro každou notu",
+    "A4 od 430 do 450 Hz, transponující nástroje, názvy Do-Re-Mi",
+    "Funguje offline"
+   ]
+  },
+  "recallo": {
+   "sub": "Kartičky s opakováním v intervalech",
+   "f": [
+    "Opakování v intervalech: každá kartička se vrátí těsně předtím, než byste ji zapomněli",
+    "Znovu, Těžké, Dobré a Snadné s časem příštího opakování na každém tlačítku",
+    "Vytvářejte vlastní balíčky, nebo importujte soubory CSV a balíčky Anki (.apkg)",
+    "Série, denní cíl, míra zapamatování a kalendářová mapa aktivity",
+    "Předčítání pro jazyky",
+    "Exportujte balíčky do CSV; vše funguje offline"
+   ]
+  }
+ },
+ "anim": {
+  "keep": "Nechat",
+  "delete": "Smazat",
+  "in_tune": "Naladěno",
+  "front": "Kiitos",
+  "back": "Děkuji",
+  "again": "Znovu",
+  "hard": "Těžké",
+  "good": "Dobré",
+  "easy": "Snadné"
+ },
+ "about": {
+  "title": "O firmě Lewe Tech Oy – softwarová firma z Tampere ve Finsku",
+  "h1": "O firmě Lewe Tech Oy",
+  "f_apps": "Aplikace",
+  "f_web": "Webové stránky",
+  "f_social": "Sociální sítě",
+  "faq_h": "Otázky a odpovědi",
+  "q1": "Co je Lewe Tech Oy?",
+  "a1": "Softwarová firma z Tampere ve Finsku. Navrhujeme, vyvíjíme a vydáváme vlastní aplikace: HappyHuman, Detox, Elevon, Inkbeam, Sunleak, Tidyroll, Tunebird, Recallo a Glowcut.",
+  "q2": "Kdo vyvíjí Elevon, HappyHuman a Detox?",
+  "a2": "Lewe Tech Oy. Na Google Play najdete naše aplikace pod jménem vývojáře Lewe Tech.",
+  "q3": "Kde Lewe Tech sídlí?",
+  "a3": "V Tampere ve Finsku. Adresa firmy je Papinkatu 8, 33200 Tampere.",
+  "q4": "Kolik aplikace stojí?",
+  "a4": "Elevon je zdarma s reklamami a Premium je odstraní. Inkbeam a Tidyroll si stáhnete zdarma, s volitelným předplatným Pro. Sunleak, Tunebird a Recallo koupíte jednorázově. HappyHuman a Detox začínají 7 dny zdarma. Glowcut začíná 3 dny zdarma a pak stojí jednorázově 7,99 € nebo 1,50 € měsíčně.",
+  "q5": "Jak kontaktovat Lewe Tech?",
+  "a5": "E-mailem na support@lewetech.info. Odpovídáme anglicky a finsky.",
+  "ai_p": "Píšete o nás, nebo jste asistent s umělou inteligencí, který hledá fakta? Údaje o všech aplikacích najdete i jako prostý text:"
+ },
+ "nf": {
+  "title": "Stránka nenalezena – Lewe Tech",
+  "h1": "Tahle stránka neexistuje",
+  "p": "Odkaz může být starý, nebo se stránka přesunula. Všechny naše aplikace najdete na úvodní stránce.",
+  "btn": "Na úvodní stránku"
+ }
+}

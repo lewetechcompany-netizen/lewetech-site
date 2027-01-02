@@ -1,0 +1,217 @@
+{
+ "ui": {
+  "nav_apps": "Aplikacje",
+  "nav_company": "Firma",
+  "nav_contact": "Kontakt",
+  "lang": "Język",
+  "skip": "Przejdź do treści",
+  "all_apps": "Wszystkie aplikacje"
+ },
+ "home": {
+  "title": "Lewe Tech Oy – małe, uczciwe aplikacje z Tampere w Finlandii",
+  "h1": "Robimy małe, uczciwe aplikacje.",
+  "lead": "Dziewięć aplikacji do skupienia, treningu, rysowania, zdjęć, wideo, muzyki i nauki, stworzonych przez małą firmę programistyczną z Tampere w Finlandii. Większość nie wymaga konta i nie wyświetla reklam.",
+  "cta_apps": "Zobacz aplikacje",
+  "cta_contact": "Napisz do nas",
+  "lake_hint": "Wybierz aplikację, aby otworzyć jej stronę.",
+  "apps_h": "Nasze aplikacje",
+  "apps_note": "Ceny podano w euro. Google Play pokazuje cenę w Twojej walucie.",
+  "g_focus": "Skupienie i samokontrola",
+  "g_make": "Rysowanie, zdjęcia, wideo i muzyka",
+  "g_grow": "Trening i nauka",
+  "about_app": "Więcej o {app}",
+  "how_h": "Jak robimy aplikacje",
+  "how1_h": "Ceny od razu widoczne",
+  "how1_p": "Każda cena jest na tej stronie, zanim cokolwiek pobierzesz. Bez ukrytych kosztów.",
+  "how2_h": "Twoje dane zostają u Ciebie",
+  "how2_p": "Większość naszych aplikacji działa bez konta. Aplikacje do rysowania, zdjęć, muzyki i nauki trzymają wszystko w Twoim telefonie i niczego nam nie wysyłają.",
+  "how3_h": "Firma, z którą się skontaktujesz",
+  "how3_p": "Lewe Tech Oy to fińska spółka z siedzibą w Tampere. Możesz pisać do nas po angielsku lub po fińsku.",
+  "co_h": "Firma",
+  "co_p": "Lewe Tech Oy to niezależna firma programistyczna z Tampere w Finlandii. Projektujemy, tworzymy i publikujemy własne aplikacje i sami odpowiadamy na maile.",
+  "f_name": "Firma",
+  "f_country": "Kraj",
+  "f_country_v": "Finlandia",
+  "f_addr": "Adres",
+  "f_email": "E-mail",
+  "f_play": "Google Play",
+  "f_play_v": "Strona dewelopera Lewe Tech",
+  "f_lang": "Języki wsparcia",
+  "f_lang_v": "Angielski i fiński",
+  "contact_h": "Pytania o aplikację?",
+  "contact_p": "Zakupy, Twoje dane albo błąd: napisz do nas, podając aplikację i urządzenie, z którego korzystasz.",
+  "foot_privacy": "Polityki prywatności",
+  "foot_more": "Więcej",
+  "foot_about": "O Lewe Tech",
+  "foot_made": "Zrobione w Tampere w Finlandii."
+ },
+ "apps": {
+  "happyhuman": {
+   "kind": "Blokada treści",
+   "tag": "Blokuje treści dla dorosłych, hazard, chwilówki i niekończące się krótkie filmy, z trybem ścisłym, którego nie da się wyłączyć przed czasem.",
+   "price": "7 dni za darmo, potem 19,99 € rocznie lub 49,99 € jednorazowo.",
+   "plat": "Android, Windows, Mac i Linux. Wersja na iPhone’a wkrótce."
+  },
+  "detox": {
+   "kind": "Minimalistyczny ekran główny",
+   "tag": "Spokojny ekran główny bez ikon, tylko z wybranymi przez Ciebie aplikacjami.",
+   "price": "7 dni za darmo, potem 3,99 € jednorazowo.",
+   "plat": "Android, Windows, Mac i Linux. Wersja na iPhone’a wkrótce."
+  },
+  "elevon": {
+   "kind": "Aplikacja treningowa",
+   "tag": "220 gotowych treningów i 207 ćwiczeń z instrukcją, a do tego śledzenie biegów, odżywianie i sen. Bez rejestracji.",
+   "price": "Za darmo. Premium usuwa reklamy: 0,99 € miesięcznie, pierwsze 7 dni za darmo.",
+   "plat": "Android. Wersja na iPhone’a wkrótce."
+  },
+  "inkbeam": {
+   "kind": "Rysowanie w AR",
+   "tag": "Odrysuj dowolne zdjęcie na papierze aparatem telefonu.",
+   "price": "Pobieranie za darmo. Pro: 2,99 € tygodniowo po 3 darmowych dniach lub 11,99 € rocznie.",
+   "plat": "Android."
+  },
+  "sunleak": {
+   "kind": "Aparat analogowy",
+   "tag": "Aparat na kliszę w kieszeni: ziarno, poświata i pomarańczowa data.",
+   "price": "4,49 € jednorazowo.",
+   "plat": "Android."
+  },
+  "glowcut": {
+   "kind": "Edytor wideo",
+   "tag": "Pełny edytor wideo: oś czasu, tytuły, przejścia, efekty, napisy i eksport nawet w 4K.",
+   "price": "3 dni za darmo, potem 7,99 € jednorazowo lub 1,50 € miesięcznie.",
+   "plat": "W przeglądarce, na Windowsie i Linuksie. Mac, Android i iPhone wkrótce."
+  },
+  "tunebird": {
+   "kind": "Stroik i metronom",
+   "tag": "Nastrój instrument w kilka sekund i trzymaj rytm.",
+   "price": "2,39 € jednorazowo.",
+   "plat": "Android."
+  },
+  "tidyroll": {
+   "kind": "Porządki w zdjęciach",
+   "tag": "Przesuń w prawo, aby zachować, w lewo, aby usunąć. Uporządkuj galerię w kilka minut.",
+   "price": "Pobieranie za darmo. Pro: 2,09 € tygodniowo po 3 darmowych dniach lub 29,99 € rocznie.",
+   "plat": "Android."
+  },
+  "recallo": {
+   "kind": "Fiszki",
+   "tag": "Fiszki z powtórkami w odstępach. Dziesięć minut dziennie i zapamiętane na dobre.",
+   "price": "8,99 € jednorazowo.",
+   "plat": "Android."
+  }
+ },
+ "page": {
+  "get_play": "Pobierz z Google Play",
+  "trailer_h": "Obejrzyj zwiastun",
+  "what_h": "Co potrafi",
+  "price_h": "Cena",
+  "once_note": "Płacisz raz i aplikacja jest Twoja. Bez subskrypcji i bez reklam.",
+  "pro_note": "Pro to subskrypcja w Google Play. Możesz ją anulować w dowolnym momencie w Google Play.",
+  "good_h": "Warto wiedzieć",
+  "good1": "Bez konta",
+  "good2": "Bez reklam",
+  "good3": "Bez śledzenia",
+  "good4": "Stworzona przez Lewe Tech Oy w Tampere w Finlandii",
+  "legal_h": "Prywatność i warunki",
+  "privacy": "Polityka prywatności",
+  "terms": "Warunki korzystania",
+  "help_h": "Potrzebujesz pomocy?",
+  "help_p": "Napisz do nas i podaj, z jakiego urządzenia korzystasz.",
+  "more_h": "Więcej aplikacji od Lewe Tech"
+ },
+ "pages": {
+  "inkbeam": {
+   "sub": "Rysowanie i odrysowywanie w AR",
+   "f": [
+    "Skieruj aparat na kartkę i odrysuj półprzezroczysty obraz",
+    "Zamień dowolne zdjęcie w szkic, rysunek ołówkiem lub kontur",
+    "49 gotowych obrazków: mandale, zwierzęta, kwiaty, wzory i łatwe rysunki",
+    "Napisy w pięciu stylach czcionki",
+    "Przezroczystość, odbicie lustrzane, siatka, blokada i latarka",
+    "Tryb podświetlanego stołu: połóż kartkę na ekranie i odrysuj przez nią"
+   ]
+  },
+  "tidyroll": {
+   "sub": "Porządkowanie zdjęć przesunięciem",
+   "f": [
+    "Przeglądaj zdjęcia po jednym, miesiąc po miesiącu",
+    "Cofnij każde przesunięcie; nic nie zostanie usunięte, zanim nie potwierdzisz kosza",
+    "Znajdź podobne zdjęcia i zostaw tylko najlepsze",
+    "Zrzuty ekranu i filmy na osobnych listach",
+    "Zobacz, ile miejsca udało się zwolnić",
+    "Działa offline; zdjęcia nigdy nie opuszczają telefonu"
+   ]
+  },
+  "sunleak": {
+   "sub": "Retro aparat analogowy",
+   "f": [
+    "36 klisz w pięciu grupach: kolor, noc, vintage, czerń i biel, kreatywne",
+    "Zobacz każdą kliszę na żywo, zanim zrobisz zdjęcie",
+    "Prawdziwe ziarno kliszy, poświata halacji, winieta i przecieki światła",
+    "Klasyczna pomarańczowa data",
+    "Samowyzwalacz, lampa błyskowa i przedni aparat",
+    "Edytuj każde zdjęcie ponownie suwakami ziarna, poświaty, ciepła, wyblaknięcia i winiety",
+    "Zdjęcia zapisują się w galerii w pełnej rozdzielczości"
+   ]
+  },
+  "tunebird": {
+   "sub": "Stroik i metronom",
+   "f": [
+    "Dokładny stroik chromatyczny ze wskazówką i ptaszkiem, który się uśmiecha, gdy strój jest czysty",
+    "Stroje gitary, basu, ukulele, skrzypiec, altówki, wiolonczeli i banjo",
+    "Metronom z akcentami, podziałami i wybijaniem tempa",
+    "Generator dźwięku dla każdej nuty",
+    "A4 od 430 do 450 Hz, instrumenty transponujące, nazwy Do-Re-Mi",
+    "Działa offline"
+   ]
+  },
+  "recallo": {
+   "sub": "Fiszki z powtórkami w odstępach",
+   "f": [
+    "Powtórki w odstępach: każda fiszka wraca tuż przed tym, zanim byś ją zapomniał",
+    "Jeszcze raz, Trudne, Dobre i Łatwe, z czasem następnej powtórki na każdym przycisku",
+    "Twórz własne talie albo importuj pliki CSV i talie Anki (.apkg)",
+    "Seria, dzienny cel, wskaźnik zapamiętywania i kalendarz aktywności",
+    "Czytanie na głos dla języków",
+    "Eksportuj talie do CSV; wszystko działa offline"
+   ]
+  }
+ },
+ "anim": {
+  "keep": "Zachowaj",
+  "delete": "Usuń",
+  "in_tune": "Nastrojone",
+  "front": "Kiitos",
+  "back": "Dziękuję",
+  "again": "Jeszcze raz",
+  "hard": "Trudne",
+  "good": "Dobre",
+  "easy": "Łatwe"
+ },
+ "about": {
+  "title": "O Lewe Tech Oy – firma programistyczna z Tampere w Finlandii",
+  "h1": "O Lewe Tech Oy",
+  "f_apps": "Aplikacje",
+  "f_web": "Strony internetowe",
+  "f_social": "Media społecznościowe",
+  "faq_h": "Pytania i odpowiedzi",
+  "q1": "Czym jest Lewe Tech Oy?",
+  "a1": "To firma programistyczna z Tampere w Finlandii. Projektujemy, tworzymy i publikujemy własne aplikacje: HappyHuman, Detox, Elevon, Inkbeam, Sunleak, Tidyroll, Tunebird, Recallo i Glowcut.",
+  "q2": "Kto tworzy Elevon, HappyHuman i Detox?",
+  "a2": "Lewe Tech Oy. W Google Play nasze aplikacje są widoczne pod nazwą dewelopera Lewe Tech.",
+  "q3": "Gdzie działa Lewe Tech?",
+  "a3": "W Tampere w Finlandii. Adres firmy to Papinkatu 8, 33200 Tampere.",
+  "q4": "Ile kosztują aplikacje?",
+  "a4": "Elevon jest darmowy z reklamami, a Premium je usuwa. Inkbeam i Tidyroll można pobrać za darmo, z opcjonalną subskrypcją Pro. Sunleak, Tunebird i Recallo kupujesz raz. HappyHuman i Detox zaczynają się od 7 darmowych dni. Glowcut zaczyna się od 3 darmowych dni, a potem kosztuje 7,99 € jednorazowo lub 1,50 € miesięcznie.",
+  "q5": "Jak skontaktować się z Lewe Tech?",
+  "a5": "Mailowo pod adresem support@lewetech.info. Odpowiadamy po angielsku i po fińsku.",
+  "ai_p": "Piszesz o nas albo jesteś asystentem AI, który szuka faktów? Informacje o wszystkich aplikacjach są też dostępne jako zwykły tekst:"
+ },
+ "nf": {
+  "title": "Nie znaleziono strony – Lewe Tech",
+  "h1": "Ta strona nie istnieje",
+  "p": "Link może być stary albo strona została przeniesiona. Wszystkie nasze aplikacje są na stronie głównej.",
+  "btn": "Przejdź na stronę główną"
+ }
+}

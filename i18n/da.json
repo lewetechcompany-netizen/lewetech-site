@@ -1,0 +1,217 @@
+{
+ "ui": {
+  "nav_apps": "Apps",
+  "nav_company": "Virksomheden",
+  "nav_contact": "Kontakt",
+  "lang": "Sprog",
+  "skip": "Gå til indholdet",
+  "all_apps": "Alle apps"
+ },
+ "home": {
+  "title": "Lewe Tech Oy – små, ærlige apps fra Tampere i Finland",
+  "h1": "Vi laver små, ærlige apps.",
+  "lead": "Ni apps til fokus, træning, tegning, fotos, video, musik og studier, lavet af en lille softwarevirksomhed i Tampere i Finland. De fleste kræver ingen konto og viser ingen reklamer.",
+  "cta_apps": "Se apps",
+  "cta_contact": "Kontakt os",
+  "lake_hint": "Vælg en app for at åbne dens side.",
+  "apps_h": "Vores apps",
+  "apps_note": "Priserne er i euro. Google Play viser prisen i din egen valuta.",
+  "g_focus": "Fokus og selvkontrol",
+  "g_make": "Tegning, fotos, video og musik",
+  "g_grow": "Træning og læring",
+  "about_app": "Om {app}",
+  "how_h": "Sådan laver vi apps",
+  "how1_h": "Priserne på forhånd",
+  "how1_p": "Alle priser står på denne side, før du henter noget. Ingen skjulte omkostninger.",
+  "how2_h": "Dine data forbliver dine",
+  "how2_p": "De fleste af vores apps virker uden konto. Apps til tegning, fotos, musik og studier holder alt på din telefon og sender intet til os.",
+  "how3_h": "En virksomhed, du kan få fat i",
+  "how3_p": "Lewe Tech Oy er et finsk aktieselskab i Tampere. Du kan skrive til os på engelsk eller finsk.",
+  "co_h": "Virksomheden",
+  "co_p": "Lewe Tech Oy er en uafhængig softwarevirksomhed fra Tampere i Finland. Vi designer, bygger og udgiver vores egne apps, og vi svarer selv på vores e-mails.",
+  "f_name": "Virksomhed",
+  "f_country": "Land",
+  "f_country_v": "Finland",
+  "f_addr": "Adresse",
+  "f_email": "E-mail",
+  "f_play": "Google Play",
+  "f_play_v": "Lewe Techs udviklerside",
+  "f_lang": "Supportsprog",
+  "f_lang_v": "Engelsk og finsk",
+  "contact_h": "Spørgsmål om en app?",
+  "contact_p": "Køb, dine data eller en fejl: skriv til os og fortæl, hvilken app og hvilken enhed du bruger.",
+  "foot_privacy": "Privatlivspolitikker",
+  "foot_more": "Mere",
+  "foot_about": "Om Lewe Tech",
+  "foot_made": "Lavet i Tampere i Finland."
+ },
+ "apps": {
+  "happyhuman": {
+   "kind": "Indholdsblokering",
+   "tag": "Blokerer voksenindhold, spil om penge, kviklån og endeløse korte videoer, med en streng tilstand, der ikke kan slås fra før tid.",
+   "price": "7 dage gratis, derefter 19,99 € om året eller 49,99 € én gang.",
+   "plat": "Android, Windows, Mac og Linux. iPhone kommer snart."
+  },
+  "detox": {
+   "kind": "Minimalistisk startskærm",
+   "tag": "En rolig startskærm uden ikoner, med kun de apps, du vælger.",
+   "price": "7 dage gratis, derefter 3,99 € én gang.",
+   "plat": "Android, Windows, Mac og Linux. iPhone kommer snart."
+  },
+  "elevon": {
+   "kind": "Træningsapp",
+   "tag": "220 færdige træningspas og 207 guidede øvelser, plus løbesporing, kost og søvn. Ingen tilmelding.",
+   "price": "Gratis. Premium fjerner reklamerne: 0,99 € om måneden, de første 7 dage gratis.",
+   "plat": "Android. iPhone kommer snart."
+  },
+  "inkbeam": {
+   "kind": "AR-tegning",
+   "tag": "Tegn et hvilket som helst foto af på papir med mobilkameraet.",
+   "price": "Gratis at hente. Pro: 2,99 € om ugen efter 3 gratis dage, eller 11,99 € om året.",
+   "plat": "Android."
+  },
+  "sunleak": {
+   "kind": "Filmkamera",
+   "tag": "Et filmkamera i lommen: korn, glød og det orange datostempel.",
+   "price": "4,49 € én gang.",
+   "plat": "Android."
+  },
+  "glowcut": {
+   "kind": "Videoredigering",
+   "tag": "Et komplet videoredigeringsprogram med tidslinje, titler, overgange, effekter, undertekster og eksport i op til 4K.",
+   "price": "3 dage gratis, derefter 7,99 € én gang eller 1,50 € om måneden.",
+   "plat": "I browseren, Windows og Linux. Mac, Android og iPhone kommer snart."
+  },
+  "tunebird": {
+   "kind": "Stemmeapparat og metronom",
+   "tag": "Stem dit instrument på få sekunder og hold takten.",
+   "price": "2,39 € én gang.",
+   "plat": "Android."
+  },
+  "tidyroll": {
+   "kind": "Fotooprydning",
+   "tag": "Swipe til højre for at beholde, til venstre for at slette. Ryd dit galleri op på få minutter.",
+   "price": "Gratis at hente. Pro: 2,09 € om ugen efter 3 gratis dage, eller 29,99 € om året.",
+   "plat": "Android."
+  },
+  "recallo": {
+   "kind": "Flashcards",
+   "tag": "Flashcards med spaced repetition. Ti minutter om dagen, husket for altid.",
+   "price": "8,99 € én gang.",
+   "plat": "Android."
+  }
+ },
+ "page": {
+  "get_play": "Hent på Google Play",
+  "trailer_h": "Se traileren",
+  "what_h": "Hvad den gør",
+  "price_h": "Pris",
+  "once_note": "Du betaler én gang og beholder den. Intet abonnement, ingen reklamer.",
+  "pro_note": "Pro er et abonnement via Google Play. Du kan opsige det når som helst i Google Play.",
+  "good_h": "Godt at vide",
+  "good1": "Ingen konto nødvendig",
+  "good2": "Ingen reklamer",
+  "good3": "Ingen sporing",
+  "good4": "Lavet af Lewe Tech Oy i Tampere i Finland",
+  "legal_h": "Privatliv og vilkår",
+  "privacy": "Privatlivspolitik",
+  "terms": "Vilkår for brug",
+  "help_h": "Brug for hjælp?",
+  "help_p": "Skriv til os og fortæl, hvilken enhed du bruger.",
+  "more_h": "Flere apps fra Lewe Tech"
+ },
+ "pages": {
+  "inkbeam": {
+   "sub": "AR-tegning og aftegning",
+   "f": [
+    "Ret kameraet mod papiret og tegn et gennemsigtigt billede af",
+    "Gør et hvilket som helst foto til en skitse, blyantstegning eller omrids",
+    "49 færdige billeder: mandalaer, dyr, blomster, mønstre og nemme tegninger",
+    "Tekst i fem skrifttyper",
+    "Gennemsigtighed, spejlvending, gitter, lås og lommelygte",
+    "Lysbordstilstand: læg papiret på skærmen og tegn igennem det"
+   ]
+  },
+  "tidyroll": {
+   "sub": "Fotooprydning med swipe",
+   "f": [
+    "Gå dine fotos igennem ét ad gangen, måned for måned",
+    "Fortryd ethvert swipe; intet slettes, før du bekræfter papirkurven",
+    "Find ens fotos og behold kun det bedste",
+    "Skærmbilleder og videoer i egne lister",
+    "Se, hvor meget plads du har frigjort",
+    "Virker offline; dine fotos forlader aldrig telefonen"
+   ]
+  },
+  "sunleak": {
+   "sub": "Retro filmkamera",
+   "f": [
+    "36 film i fem grupper: farve, nat, vintage, sort-hvid og kreativ",
+    "Se hver film live, før du tager billedet",
+    "Ægte filmkorn, halationsglød, vignet og lyslæk",
+    "Det klassiske orange datostempel",
+    "Selvudløser, blitz og frontkamera",
+    "Rediger ethvert billede igen med skydere for korn, glød, varme, falmning og vignet",
+    "Billederne gemmes i galleriet i fuld opløsning"
+   ]
+  },
+  "tunebird": {
+   "sub": "Stemmeapparat og metronom",
+   "f": [
+    "Præcist kromatisk stemmeapparat med en viser og en fugl, der smiler, når du er stemt",
+    "Stemninger til guitar, bas, ukulele, violin, bratsch, cello og banjo",
+    "Metronom med accenter, underinddelinger og tap tempo",
+    "Tonegenerator til hver tone",
+    "A4 fra 430 til 450 Hz, transponerende instrumenter, Do-Re-Mi-navne",
+    "Virker offline"
+   ]
+  },
+  "recallo": {
+   "sub": "Flashcards med spaced repetition",
+   "f": [
+    "Spaced repetition: hvert kort kommer tilbage lige før, du ville glemme det",
+    "Igen, Svær, God og Let med næste gennemgangstid på hver knap",
+    "Lav dine egne bunker, eller importér CSV-filer og Anki-bunker (.apkg)",
+    "Stime, dagligt mål, hukommelsesgrad og et kalenderkort",
+    "Oplæsning til sprog",
+    "Eksportér dine bunker som CSV; alt virker offline"
+   ]
+  }
+ },
+ "anim": {
+  "keep": "Behold",
+  "delete": "Slet",
+  "in_tune": "Stemt",
+  "front": "Kiitos",
+  "back": "Tak",
+  "again": "Igen",
+  "hard": "Svær",
+  "good": "God",
+  "easy": "Let"
+ },
+ "about": {
+  "title": "Om Lewe Tech Oy – en softwarevirksomhed fra Tampere i Finland",
+  "h1": "Om Lewe Tech Oy",
+  "f_apps": "Apps",
+  "f_web": "Websteder",
+  "f_social": "Sociale medier",
+  "faq_h": "Spørgsmål og svar",
+  "q1": "Hvad er Lewe Tech Oy?",
+  "a1": "En softwarevirksomhed fra Tampere i Finland. Vi designer, bygger og udgiver vores egne apps: HappyHuman, Detox, Elevon, Inkbeam, Sunleak, Tidyroll, Tunebird, Recallo og Glowcut.",
+  "q2": "Hvem udvikler Elevon, HappyHuman og Detox?",
+  "a2": "Lewe Tech Oy. På Google Play findes vores apps under udviklernavnet Lewe Tech.",
+  "q3": "Hvor ligger Lewe Tech?",
+  "a3": "I Tampere i Finland. Virksomhedens adresse er Papinkatu 8, 33200 Tampere.",
+  "q4": "Hvad koster apps?",
+  "a4": "Elevon er gratis med reklamer, og Premium fjerner dem. Inkbeam og Tidyroll er gratis at hente med et valgfrit Pro-abonnement. Sunleak, Tunebird og Recallo købes én gang. HappyHuman og Detox starter med 7 gratis dage. Glowcut starter med 3 gratis dage og koster derefter 7,99 € én gang eller 1,50 € om måneden.",
+  "q5": "Hvordan kontakter jeg Lewe Tech?",
+  "a5": "Via e-mail til support@lewetech.info. Vi svarer på engelsk og finsk.",
+  "ai_p": "Skriver du om os, eller er du en AI-assistent, der leder efter fakta? Oplysningerne om alle apps findes også som ren tekst:"
+ },
+ "nf": {
+  "title": "Siden blev ikke fundet – Lewe Tech",
+  "h1": "Denne side findes ikke",
+  "p": "Linket kan være gammelt, eller siden er flyttet. Alle vores apps er på forsiden.",
+  "btn": "Gå til forsiden"
+ }
+}

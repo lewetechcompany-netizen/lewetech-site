@@ -1,0 +1,217 @@
+{
+ "ui": {
+  "nav_apps": "Ứng dụng",
+  "nav_company": "Công ty",
+  "nav_contact": "Liên hệ",
+  "lang": "Ngôn ngữ",
+  "skip": "Chuyển đến nội dung",
+  "all_apps": "Tất cả ứng dụng"
+ },
+ "home": {
+  "title": "Lewe Tech Oy – ứng dụng nhỏ và trung thực từ Tampere, Phần Lan",
+  "h1": "Chúng tôi làm ứng dụng nhỏ và trung thực.",
+  "lead": "Chín ứng dụng cho tập trung, tập luyện, vẽ, chụp ảnh, video, âm nhạc và học tập, do một công ty phần mềm nhỏ ở Tampere, Phần Lan làm ra. Phần lớn không cần tài khoản và không hiện quảng cáo.",
+  "cta_apps": "Xem ứng dụng",
+  "cta_contact": "Liên hệ chúng tôi",
+  "lake_hint": "Chọn một ứng dụng để mở trang của nó.",
+  "apps_h": "Ứng dụng của chúng tôi",
+  "apps_note": "Giá tính bằng euro. Google Play hiển thị giá theo đơn vị tiền tệ của bạn.",
+  "g_focus": "Tập trung và tự chủ",
+  "g_make": "Vẽ, ảnh, video và âm nhạc",
+  "g_grow": "Tập luyện và học tập",
+  "about_app": "Về {app}",
+  "how_h": "Cách chúng tôi làm ứng dụng",
+  "how1_h": "Giá rõ ràng từ đầu",
+  "how1_p": "Mọi mức giá đều có trên trang này trước khi bạn tải bất cứ thứ gì. Không có chi phí ẩn.",
+  "how2_h": "Dữ liệu của bạn là của bạn",
+  "how2_p": "Phần lớn ứng dụng của chúng tôi hoạt động không cần tài khoản. Các ứng dụng vẽ, ảnh, âm nhạc và học tập giữ mọi thứ trên điện thoại của bạn và không gửi gì cho chúng tôi.",
+  "how3_h": "Một công ty bạn liên hệ được",
+  "how3_p": "Lewe Tech Oy là công ty cổ phần Phần Lan đặt tại Tampere. Bạn có thể viết cho chúng tôi bằng tiếng Anh hoặc tiếng Phần Lan.",
+  "co_h": "Công ty",
+  "co_p": "Lewe Tech Oy là công ty phần mềm độc lập ở Tampere, Phần Lan. Chúng tôi tự thiết kế, xây dựng và phát hành ứng dụng của mình, và tự trả lời email.",
+  "f_name": "Công ty",
+  "f_country": "Quốc gia",
+  "f_country_v": "Phần Lan",
+  "f_addr": "Địa chỉ",
+  "f_email": "Email",
+  "f_play": "Google Play",
+  "f_play_v": "Trang nhà phát triển Lewe Tech",
+  "f_lang": "Ngôn ngữ hỗ trợ",
+  "f_lang_v": "Tiếng Anh và tiếng Phần Lan",
+  "contact_h": "Có câu hỏi về ứng dụng?",
+  "contact_p": "Mua hàng, dữ liệu của bạn hay một lỗi: hãy viết cho chúng tôi và cho biết bạn dùng ứng dụng nào, thiết bị nào.",
+  "foot_privacy": "Chính sách quyền riêng tư",
+  "foot_more": "Thêm",
+  "foot_about": "Về Lewe Tech",
+  "foot_made": "Làm tại Tampere, Phần Lan."
+ },
+ "apps": {
+  "happyhuman": {
+   "kind": "Chặn nội dung",
+   "tag": "Chặn nội dung người lớn, cờ bạc, vay nhanh và video ngắn vô tận, với chế độ nghiêm ngặt không thể tắt trước thời hạn.",
+   "price": "7 ngày miễn phí, sau đó 19,99 € mỗi năm hoặc 49,99 € trả một lần.",
+   "plat": "Android, Windows, Mac và Linux. Sắp có trên iPhone."
+  },
+  "detox": {
+   "kind": "Màn hình chính tối giản",
+   "tag": "Màn hình chính yên tĩnh, không biểu tượng, chỉ có những ứng dụng bạn chọn.",
+   "price": "7 ngày miễn phí, sau đó 3,99 € trả một lần.",
+   "plat": "Android, Windows, Mac và Linux. Sắp có trên iPhone."
+  },
+  "elevon": {
+   "kind": "Ứng dụng tập luyện",
+   "tag": "220 bài tập có sẵn và 207 động tác có hướng dẫn, cùng theo dõi chạy bộ, dinh dưỡng và giấc ngủ. Không cần đăng ký.",
+   "price": "Miễn phí. Premium bỏ quảng cáo: 0,99 € mỗi tháng, 7 ngày đầu miễn phí.",
+   "plat": "Android. Sắp có trên iPhone."
+  },
+  "inkbeam": {
+   "kind": "Vẽ AR",
+   "tag": "Đồ lại bất kỳ bức ảnh nào lên giấy bằng camera điện thoại.",
+   "price": "Tải miễn phí. Pro: 2,99 € mỗi tuần sau 3 ngày miễn phí, hoặc 11,99 € mỗi năm.",
+   "plat": "Android."
+  },
+  "sunleak": {
+   "kind": "Máy ảnh phim",
+   "tag": "Máy ảnh phim trong túi: hạt phim, quầng sáng và dấu ngày màu cam.",
+   "price": "4,49 € trả một lần.",
+   "plat": "Android."
+  },
+  "glowcut": {
+   "kind": "Trình dựng video",
+   "tag": "Trình dựng video đầy đủ với dòng thời gian, tiêu đề, chuyển cảnh, hiệu ứng, phụ đề và xuất tới 4K.",
+   "price": "3 ngày miễn phí, sau đó 7,99 € trả một lần hoặc 1,50 € mỗi tháng.",
+   "plat": "Trên trình duyệt, Windows và Linux. Sắp có trên Mac, Android và iPhone."
+  },
+  "tunebird": {
+   "kind": "Máy lên dây và máy đếm nhịp",
+   "tag": "Lên dây nhạc cụ trong vài giây và giữ đúng nhịp.",
+   "price": "2,39 € trả một lần.",
+   "plat": "Android."
+  },
+  "tidyroll": {
+   "kind": "Dọn ảnh",
+   "tag": "Vuốt phải để giữ, vuốt trái để xóa. Dọn thư viện ảnh trong vài phút.",
+   "price": "Tải miễn phí. Pro: 2,09 € mỗi tuần sau 3 ngày miễn phí, hoặc 29,99 € mỗi năm.",
+   "plat": "Android."
+  },
+  "recallo": {
+   "kind": "Thẻ ghi nhớ",
+   "tag": "Thẻ ghi nhớ với lặp lại ngắt quãng. Mười phút mỗi ngày, nhớ mãi.",
+   "price": "8,99 € trả một lần.",
+   "plat": "Android."
+  }
+ },
+ "page": {
+  "get_play": "Tải trên Google Play",
+  "trailer_h": "Xem trailer",
+  "what_h": "Tính năng",
+  "price_h": "Giá",
+  "once_note": "Trả một lần là của bạn. Không gói đăng ký, không quảng cáo.",
+  "pro_note": "Pro là gói đăng ký qua Google Play. Bạn có thể hủy bất cứ lúc nào trong Google Play.",
+  "good_h": "Nên biết",
+  "good1": "Không cần tài khoản",
+  "good2": "Không quảng cáo",
+  "good3": "Không theo dõi",
+  "good4": "Do Lewe Tech Oy làm tại Tampere, Phần Lan",
+  "legal_h": "Quyền riêng tư và điều khoản",
+  "privacy": "Chính sách quyền riêng tư",
+  "terms": "Điều khoản sử dụng",
+  "help_h": "Cần trợ giúp?",
+  "help_p": "Hãy viết cho chúng tôi và cho biết bạn dùng thiết bị nào.",
+  "more_h": "Ứng dụng khác của Lewe Tech"
+ },
+ "pages": {
+  "inkbeam": {
+   "sub": "Vẽ và đồ hình bằng AR",
+   "f": [
+    "Hướng camera vào tờ giấy và đồ theo một hình trong suốt",
+    "Biến bất kỳ ảnh nào thành phác thảo, tranh bút chì hoặc đường viền",
+    "49 hình có sẵn: mandala, động vật, hoa, họa tiết và hình vẽ dễ",
+    "Chữ với năm kiểu phông",
+    "Độ trong suốt, lật hình, lưới, khóa và đèn pin",
+    "Chế độ bàn đèn: đặt giấy lên màn hình và đồ xuyên qua"
+   ]
+  },
+  "tidyroll": {
+   "sub": "Dọn ảnh bằng cách vuốt",
+   "f": [
+    "Xem ảnh từng tấm, theo từng tháng",
+    "Hoàn tác bất kỳ lần vuốt nào; không gì bị xóa trước khi bạn xác nhận thùng rác",
+    "Tìm ảnh giống nhau và chỉ giữ tấm đẹp nhất",
+    "Ảnh chụp màn hình và video có danh sách riêng",
+    "Xem bạn đã giải phóng bao nhiêu dung lượng",
+    "Hoạt động ngoại tuyến; ảnh không bao giờ rời khỏi điện thoại"
+   ]
+  },
+  "sunleak": {
+   "sub": "Máy ảnh phim cổ điển",
+   "f": [
+    "36 loại phim trong năm nhóm: màu, đêm, cổ điển, đen trắng và sáng tạo",
+    "Xem trực tiếp từng loại phim trước khi chụp",
+    "Hạt phim thật, quầng sáng halation, viền tối và vệt lọt sáng",
+    "Dấu ngày màu cam kinh điển",
+    "Hẹn giờ, đèn flash và camera trước",
+    "Chỉnh lại bất kỳ tấm nào với thanh trượt hạt, quầng sáng, độ ấm, độ phai và viền tối",
+    "Ảnh được lưu vào thư viện ở độ phân giải đầy đủ"
+   ]
+  },
+  "tunebird": {
+   "sub": "Máy lên dây và máy đếm nhịp",
+   "f": [
+    "Máy lên dây chromatic chính xác với kim và chú chim mỉm cười khi bạn đúng tông",
+    "Cách lên dây cho guitar, bass, ukulele, violin, viola, cello và banjo",
+    "Máy đếm nhịp có nhấn, chia phách và gõ nhịp",
+    "Bộ tạo âm cho mọi nốt",
+    "A4 từ 430 đến 450 Hz, nhạc cụ dịch giọng, tên Đô-Rê-Mi",
+    "Hoạt động ngoại tuyến"
+   ]
+  },
+  "recallo": {
+   "sub": "Thẻ ghi nhớ với lặp lại ngắt quãng",
+   "f": [
+    "Lặp lại ngắt quãng: mỗi thẻ quay lại ngay trước khi bạn kịp quên",
+    "Lại, Khó, Tốt và Dễ, mỗi nút hiện thời gian ôn tiếp theo",
+    "Tự tạo bộ thẻ, hoặc nhập tệp CSV và bộ thẻ Anki (.apkg)",
+    "Chuỗi ngày, mục tiêu mỗi ngày, tỷ lệ ghi nhớ và lịch hoạt động",
+    "Đọc to để học ngôn ngữ",
+    "Xuất bộ thẻ ra CSV; mọi thứ hoạt động ngoại tuyến"
+   ]
+  }
+ },
+ "anim": {
+  "keep": "Giữ",
+  "delete": "Xóa",
+  "in_tune": "Đúng tông",
+  "front": "Kiitos",
+  "back": "Cảm ơn",
+  "again": "Lại",
+  "hard": "Khó",
+  "good": "Tốt",
+  "easy": "Dễ"
+ },
+ "about": {
+  "title": "Về Lewe Tech Oy – công ty phần mềm ở Tampere, Phần Lan",
+  "h1": "Về Lewe Tech Oy",
+  "f_apps": "Ứng dụng",
+  "f_web": "Trang web",
+  "f_social": "Mạng xã hội",
+  "faq_h": "Hỏi và đáp",
+  "q1": "Lewe Tech Oy là gì?",
+  "a1": "Một công ty phần mềm ở Tampere, Phần Lan. Chúng tôi tự thiết kế, xây dựng và phát hành ứng dụng của mình: HappyHuman, Detox, Elevon, Inkbeam, Sunleak, Tidyroll, Tunebird, Recallo và Glowcut.",
+  "q2": "Ai phát triển Elevon, HappyHuman và Detox?",
+  "a2": "Lewe Tech Oy. Trên Google Play, ứng dụng của chúng tôi có tên nhà phát triển là Lewe Tech.",
+  "q3": "Lewe Tech ở đâu?",
+  "a3": "Ở Tampere, Phần Lan. Địa chỉ công ty: Papinkatu 8, 33200 Tampere.",
+  "q4": "Các ứng dụng giá bao nhiêu?",
+  "a4": "Elevon miễn phí có quảng cáo, và Premium bỏ quảng cáo. Inkbeam và Tidyroll tải miễn phí, có gói Pro tùy chọn. Sunleak, Tunebird và Recallo mua một lần. HappyHuman và Detox bắt đầu với 7 ngày miễn phí. Glowcut bắt đầu với 3 ngày miễn phí, sau đó 7,99 € trả một lần hoặc 1,50 € mỗi tháng.",
+  "q5": "Làm sao liên hệ Lewe Tech?",
+  "a5": "Gửi email tới support@lewetech.info. Chúng tôi trả lời bằng tiếng Anh và tiếng Phần Lan.",
+  "ai_p": "Bạn đang viết về chúng tôi, hay là trợ lý AI đang tìm thông tin? Chi tiết về mọi ứng dụng cũng có ở dạng văn bản thuần:"
+ },
+ "nf": {
+  "title": "Không tìm thấy trang – Lewe Tech",
+  "h1": "Trang này không tồn tại",
+  "p": "Có thể liên kết đã cũ hoặc trang đã chuyển đi. Tất cả ứng dụng của chúng tôi đều ở trang chủ.",
+  "btn": "Về trang chủ"
+ }
+}

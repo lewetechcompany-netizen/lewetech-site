@@ -1,0 +1,217 @@
+{
+ "ui": {
+  "nav_apps": "Applis",
+  "nav_company": "Entreprise",
+  "nav_contact": "Contact",
+  "lang": "Langue",
+  "skip": "Aller au contenu",
+  "all_apps": "Toutes les applis"
+ },
+ "home": {
+  "title": "Lewe Tech Oy – de petites applis honnêtes, faites à Tampere, en Finlande",
+  "h1": "Nous faisons de petites applis honnêtes.",
+  "lead": "Neuf applis pour la concentration, le sport, le dessin, la photo, la vidéo, la musique et les études, faites par une petite société de logiciels à Tampere, en Finlande. La plupart n’exigent aucun compte et n’affichent aucune publicité.",
+  "cta_apps": "Voir les applis",
+  "cta_contact": "Nous écrire",
+  "lake_hint": "Choisissez une appli pour ouvrir sa page.",
+  "apps_h": "Nos applis",
+  "apps_note": "Prix en euros. Google Play affiche le prix dans votre devise.",
+  "g_focus": "Concentration et maîtrise de soi",
+  "g_make": "Dessin, photo, vidéo et musique",
+  "g_grow": "Sport et apprentissage",
+  "about_app": "En savoir plus sur {app}",
+  "how_h": "Notre façon de faire",
+  "how1_h": "Des prix affichés d’avance",
+  "how1_p": "Chaque prix figure sur cette page avant tout téléchargement. Aucun coût caché.",
+  "how2_h": "Vos données restent à vous",
+  "how2_p": "La plupart de nos applis fonctionnent sans compte. Les applis de dessin, de photo, de musique et d’études gardent tout sur votre téléphone et ne nous envoient rien.",
+  "how3_h": "Une entreprise joignable",
+  "how3_p": "Lewe Tech Oy est une société anonyme finlandaise basée à Tampere. Vous pouvez nous écrire en anglais ou en finnois.",
+  "co_h": "L’entreprise",
+  "co_p": "Lewe Tech Oy est une société de logiciels indépendante de Tampere, en Finlande. Nous concevons, développons et publions nos propres applis, et nous répondons nous-mêmes à nos e-mails.",
+  "f_name": "Société",
+  "f_country": "Pays",
+  "f_country_v": "Finlande",
+  "f_addr": "Adresse",
+  "f_email": "E-mail",
+  "f_play": "Google Play",
+  "f_play_v": "Page développeur de Lewe Tech",
+  "f_lang": "Langues du support",
+  "f_lang_v": "Anglais et finnois",
+  "contact_h": "Une question sur une appli ?",
+  "contact_p": "Achats, données personnelles ou bug : écrivez-nous en précisant l’appli et l’appareil que vous utilisez.",
+  "foot_privacy": "Politiques de confidentialité",
+  "foot_more": "Plus",
+  "foot_about": "À propos de Lewe Tech",
+  "foot_made": "Fait à Tampere, en Finlande."
+ },
+ "apps": {
+  "happyhuman": {
+   "kind": "Bloqueur de contenu",
+   "tag": "Bloque les contenus pour adultes, les jeux d’argent, les crédits rapides et les vidéos courtes sans fin, avec un mode strict impossible à désactiver avant l’heure.",
+   "price": "7 jours gratuits, puis 19,99 € par an ou 49,99 € une seule fois.",
+   "plat": "Android, Windows, Mac et Linux. iPhone bientôt."
+  },
+  "detox": {
+   "kind": "Écran d’accueil minimaliste",
+   "tag": "Un écran d’accueil calme, sans icônes, avec seulement les applis que vous choisissez.",
+   "price": "7 jours gratuits, puis 3,99 € une seule fois.",
+   "plat": "Android, Windows, Mac et Linux. iPhone bientôt."
+  },
+  "elevon": {
+   "kind": "Appli d’entraînement",
+   "tag": "220 séances prêtes à l’emploi et 207 exercices guidés, plus le suivi de course, la nutrition et le sommeil. Sans inscription.",
+   "price": "Gratuite. Premium supprime les publicités : 0,99 € par mois, 7 premiers jours offerts.",
+   "plat": "Android. iPhone bientôt."
+  },
+  "inkbeam": {
+   "kind": "Dessin en réalité augmentée",
+   "tag": "Décalquez n’importe quelle photo sur papier avec l’appareil photo de votre téléphone.",
+   "price": "Téléchargement gratuit. Pro : 2,99 € par semaine après 3 jours gratuits, ou 11,99 € par an.",
+   "plat": "Android."
+  },
+  "sunleak": {
+   "kind": "Appareil photo argentique",
+   "tag": "Un appareil argentique dans la poche : grain, halo et la date orange incrustée.",
+   "price": "4,49 € une seule fois.",
+   "plat": "Android."
+  },
+  "glowcut": {
+   "kind": "Éditeur vidéo",
+   "tag": "Un éditeur vidéo complet : timeline, titres, transitions, effets, sous-titres et export jusqu’en 4K.",
+   "price": "3 jours gratuits, puis 7,99 € une seule fois ou 1,50 € par mois.",
+   "plat": "Dans le navigateur, sous Windows et Linux. Mac, Android et iPhone bientôt."
+  },
+  "tunebird": {
+   "kind": "Accordeur et métronome",
+   "tag": "Accordez votre instrument en quelques secondes et gardez le tempo.",
+   "price": "2,39 € une seule fois.",
+   "plat": "Android."
+  },
+  "tidyroll": {
+   "kind": "Nettoyeur de photos",
+   "tag": "Glissez à droite pour garder, à gauche pour supprimer. Rangez votre galerie en quelques minutes.",
+   "price": "Téléchargement gratuit. Pro : 2,09 € par semaine après 3 jours gratuits, ou 29,99 € par an.",
+   "plat": "Android."
+  },
+  "recallo": {
+   "kind": "Cartes mémoire",
+   "tag": "Des cartes mémoire avec répétition espacée. Dix minutes par jour, retenu pour de bon.",
+   "price": "8,99 € une seule fois.",
+   "plat": "Android."
+  }
+ },
+ "page": {
+  "get_play": "Disponible sur Google Play",
+  "trailer_h": "Voir la bande-annonce",
+  "what_h": "Ce qu’elle fait",
+  "price_h": "Prix",
+  "once_note": "Vous payez une fois et elle est à vous. Sans abonnement ni publicité.",
+  "pro_note": "Pro est un abonnement Google Play. Vous pouvez le résilier à tout moment dans Google Play.",
+  "good_h": "Bon à savoir",
+  "good1": "Aucun compte requis",
+  "good2": "Aucune publicité",
+  "good3": "Aucun pistage",
+  "good4": "Faite par Lewe Tech Oy à Tampere, en Finlande",
+  "legal_h": "Confidentialité et conditions",
+  "privacy": "Politique de confidentialité",
+  "terms": "Conditions d’utilisation",
+  "help_h": "Besoin d’aide ?",
+  "help_p": "Écrivez-nous en précisant l’appareil que vous utilisez.",
+  "more_h": "Autres applis de Lewe Tech"
+ },
+ "pages": {
+  "inkbeam": {
+   "sub": "Dessin et décalque en réalité augmentée",
+   "f": [
+    "Pointez la caméra sur votre feuille et décalquez une image transparente",
+    "Transformez n’importe quelle photo en croquis, dessin au crayon ou contour",
+    "49 images prêtes : mandalas, animaux, fleurs, motifs et dessins faciles",
+    "Lettrage en cinq styles de police",
+    "Opacité, miroir, grille, verrouillage et lampe torche",
+    "Mode table lumineuse : posez la feuille sur l’écran et décalquez à travers"
+   ]
+  },
+  "tidyroll": {
+   "sub": "Tri des photos par glissement",
+   "f": [
+    "Passez vos photos une par une, mois par mois",
+    "Annulez n’importe quel glissement ; rien n’est supprimé avant que vous confirmiez la corbeille",
+    "Trouvez les photos similaires et gardez seulement la meilleure",
+    "Captures d’écran et vidéos dans leurs propres listes",
+    "Voyez combien d’espace vous avez libéré",
+    "Fonctionne hors ligne ; vos photos ne quittent jamais votre téléphone"
+   ]
+  },
+  "sunleak": {
+   "sub": "Appareil photo argentique rétro",
+   "f": [
+    "36 pellicules en cinq familles : couleur, nuit, vintage, noir et blanc, créatif",
+    "Voyez chaque pellicule en direct avant de déclencher",
+    "Vrai grain argentique, halo de halation, vignettage et fuites de lumière",
+    "La date orange incrustée, comme autrefois",
+    "Retardateur, flash et caméra avant",
+    "Retouchez chaque photo avec des curseurs de grain, halo, chaleur, délavage et vignettage",
+    "Les photos sont enregistrées dans votre galerie en pleine résolution"
+   ]
+  },
+  "tunebird": {
+   "sub": "Accordeur et métronome",
+   "f": [
+    "Accordeur chromatique précis avec une aiguille et un oiseau qui sourit quand vous êtes juste",
+    "Accordages pour guitare, basse, ukulélé, violon, alto, violoncelle et banjo",
+    "Métronome avec accents, subdivisions et tempo au tapotement",
+    "Générateur de son pour chaque note",
+    "La4 de 430 à 450 Hz, instruments transpositeurs, noms Do-Ré-Mi",
+    "Fonctionne hors ligne"
+   ]
+  },
+  "recallo": {
+   "sub": "Cartes mémoire avec répétition espacée",
+   "f": [
+    "Répétition espacée : chaque carte revient juste avant que vous ne l’oubliiez",
+    "À revoir, Difficile, Bien et Facile, avec la prochaine révision indiquée sur chaque bouton",
+    "Créez vos paquets, ou importez des fichiers CSV et des paquets Anki (.apkg)",
+    "Série, objectif du jour, taux de rétention et calendrier d’activité",
+    "Synthèse vocale pour les langues",
+    "Exportez vos paquets en CSV ; tout fonctionne hors ligne"
+   ]
+  }
+ },
+ "anim": {
+  "keep": "Garder",
+  "delete": "Supprimer",
+  "in_tune": "Juste",
+  "front": "Kiitos",
+  "back": "Merci",
+  "again": "À revoir",
+  "hard": "Difficile",
+  "good": "Bien",
+  "easy": "Facile"
+ },
+ "about": {
+  "title": "À propos de Lewe Tech Oy – une société de logiciels de Tampere, en Finlande",
+  "h1": "À propos de Lewe Tech Oy",
+  "f_apps": "Applis",
+  "f_web": "Sites web",
+  "f_social": "Réseaux sociaux",
+  "faq_h": "Questions et réponses",
+  "q1": "Qu’est-ce que Lewe Tech Oy ?",
+  "a1": "Une société de logiciels de Tampere, en Finlande. Nous concevons, développons et publions nos propres applis : HappyHuman, Detox, Elevon, Inkbeam, Sunleak, Tidyroll, Tunebird, Recallo et Glowcut.",
+  "q2": "Qui développe Elevon, HappyHuman et Detox ?",
+  "a2": "Lewe Tech Oy. Sur Google Play, nos applis figurent sous le nom de développeur Lewe Tech.",
+  "q3": "Où se trouve Lewe Tech ?",
+  "a3": "À Tampere, en Finlande. L’adresse de la société est Papinkatu 8, 33200 Tampere.",
+  "q4": "Combien coûtent les applis ?",
+  "a4": "Elevon est gratuite avec publicités, et Premium les supprime. Inkbeam et Tidyroll se téléchargent gratuitement, avec un abonnement Pro facultatif. Sunleak, Tunebird et Recallo s’achètent une seule fois. HappyHuman et Detox commencent par 7 jours gratuits. Glowcut commence par 3 jours gratuits, puis coûte 7,99 € une seule fois ou 1,50 € par mois.",
+  "q5": "Comment contacter Lewe Tech ?",
+  "a5": "Par e-mail à support@lewetech.info. Nous répondons en anglais et en finnois.",
+  "ai_p": "Vous écrivez sur nous, ou vous êtes un assistant IA à la recherche de faits ? Les informations sur chaque appli existent aussi en texte brut :"
+ },
+ "nf": {
+  "title": "Page introuvable – Lewe Tech",
+  "h1": "Cette page n’existe pas",
+  "p": "Le lien est peut-être ancien, ou la page a déménagé. Toutes nos applis sont sur la page d’accueil.",
+  "btn": "Aller à l’accueil"
+ }
+}

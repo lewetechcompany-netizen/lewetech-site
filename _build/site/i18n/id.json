@@ -1,0 +1,217 @@
+{
+ "ui": {
+  "nav_apps": "Aplikasi",
+  "nav_company": "Perusahaan",
+  "nav_contact": "Kontak",
+  "lang": "Bahasa",
+  "skip": "Langsung ke konten",
+  "all_apps": "Semua aplikasi"
+ },
+ "home": {
+  "title": "Lewe Tech Oy – aplikasi kecil dan jujur dari Tampere, Finlandia",
+  "h1": "Kami membuat aplikasi kecil yang jujur.",
+  "lead": "Sembilan aplikasi untuk fokus, latihan, menggambar, foto, video, musik, dan belajar, dibuat oleh perusahaan perangkat lunak kecil di Tampere, Finlandia. Sebagian besar tidak perlu akun dan tidak menampilkan iklan.",
+  "cta_apps": "Lihat aplikasinya",
+  "cta_contact": "Hubungi kami",
+  "lake_hint": "Pilih aplikasi untuk membuka halamannya.",
+  "apps_h": "Aplikasi kami",
+  "apps_note": "Harga dalam euro. Google Play menampilkan harga dalam mata uangmu.",
+  "g_focus": "Fokus dan kendali diri",
+  "g_make": "Menggambar, foto, video, dan musik",
+  "g_grow": "Latihan dan belajar",
+  "about_app": "Tentang {app}",
+  "how_h": "Cara kami membuat aplikasi",
+  "how1_h": "Harga jelas sejak awal",
+  "how1_p": "Setiap harga tertulis di halaman ini sebelum kamu mengunduh apa pun. Tanpa biaya tersembunyi.",
+  "how2_h": "Datamu tetap milikmu",
+  "how2_p": "Sebagian besar aplikasi kami berjalan tanpa akun. Aplikasi menggambar, foto, musik, dan belajar menyimpan semuanya di ponselmu dan tidak mengirim apa pun kepada kami.",
+  "how3_h": "Perusahaan yang bisa dihubungi",
+  "how3_p": "Lewe Tech Oy adalah perseroan terbatas Finlandia di Tampere. Kamu bisa menulis kepada kami dalam bahasa Inggris atau Finlandia.",
+  "co_h": "Perusahaan",
+  "co_p": "Lewe Tech Oy adalah perusahaan perangkat lunak independen dari Tampere, Finlandia. Kami merancang, membangun, dan menerbitkan aplikasi kami sendiri, dan kami sendiri yang membalas email.",
+  "f_name": "Perusahaan",
+  "f_country": "Negara",
+  "f_country_v": "Finlandia",
+  "f_addr": "Alamat",
+  "f_email": "Email",
+  "f_play": "Google Play",
+  "f_play_v": "Halaman pengembang Lewe Tech",
+  "f_lang": "Bahasa dukungan",
+  "f_lang_v": "Inggris dan Finlandia",
+  "contact_h": "Ada pertanyaan soal aplikasi?",
+  "contact_p": "Pembelian, datamu, atau ada masalah: tulis kepada kami dan sebutkan aplikasi serta perangkat yang kamu pakai.",
+  "foot_privacy": "Kebijakan privasi",
+  "foot_more": "Lainnya",
+  "foot_about": "Tentang Lewe Tech",
+  "foot_made": "Dibuat di Tampere, Finlandia."
+ },
+ "apps": {
+  "happyhuman": {
+   "kind": "Pemblokir konten",
+   "tag": "Memblokir konten dewasa, judi, pinjaman kilat, dan video pendek tanpa akhir, dengan mode ketat yang tidak bisa dimatikan sebelum waktunya.",
+   "price": "7 hari gratis, lalu €19,99 per tahun atau €49,99 sekali bayar.",
+   "plat": "Android, Windows, Mac, dan Linux. iPhone segera hadir."
+  },
+  "detox": {
+   "kind": "Layar utama minimalis",
+   "tag": "Layar utama yang tenang tanpa ikon, hanya berisi aplikasi pilihanmu.",
+   "price": "7 hari gratis, lalu €3,99 sekali bayar.",
+   "plat": "Android, Windows, Mac, dan Linux. iPhone segera hadir."
+  },
+  "elevon": {
+   "kind": "Aplikasi latihan",
+   "tag": "220 latihan siap pakai dan 207 gerakan berpanduan, ditambah pelacakan lari, nutrisi, dan tidur. Tanpa daftar.",
+   "price": "Gratis. Premium menghapus iklan: €0,99 per bulan, 7 hari pertama gratis.",
+   "plat": "Android. iPhone segera hadir."
+  },
+  "inkbeam": {
+   "kind": "Menggambar AR",
+   "tag": "Jiplak foto apa pun ke kertas dengan kamera ponsel.",
+   "price": "Gratis diunduh. Pro: €2,99 per minggu setelah 3 hari gratis, atau €11,99 per tahun.",
+   "plat": "Android."
+  },
+  "sunleak": {
+   "kind": "Kamera film",
+   "tag": "Kamera film di saku: butiran, pendar, dan cap tanggal oranye.",
+   "price": "€4,49 sekali bayar.",
+   "plat": "Android."
+  },
+  "glowcut": {
+   "kind": "Editor video",
+   "tag": "Editor video lengkap dengan linimasa, judul, transisi, efek, teks, dan ekspor hingga 4K.",
+   "price": "3 hari gratis, lalu €7,99 sekali bayar atau €1,50 per bulan.",
+   "plat": "Di browser, Windows, dan Linux. Mac, Android, dan iPhone segera hadir."
+  },
+  "tunebird": {
+   "kind": "Tuner dan metronom",
+   "tag": "Setem alat musikmu dalam hitungan detik dan jaga tempo.",
+   "price": "€2,39 sekali bayar.",
+   "plat": "Android."
+  },
+  "tidyroll": {
+   "kind": "Pembersih foto",
+   "tag": "Geser ke kanan untuk simpan, ke kiri untuk hapus. Rapikan galeri dalam hitungan menit.",
+   "price": "Gratis diunduh. Pro: €2,09 per minggu setelah 3 hari gratis, atau €29,99 per tahun.",
+   "plat": "Android."
+  },
+  "recallo": {
+   "kind": "Kartu hafalan",
+   "tag": "Kartu hafalan dengan pengulangan berjeda. Sepuluh menit sehari, ingat selamanya.",
+   "price": "€8,99 sekali bayar.",
+   "plat": "Android."
+  }
+ },
+ "page": {
+  "get_play": "Dapatkan di Google Play",
+  "trailer_h": "Tonton trailernya",
+  "what_h": "Fiturnya",
+  "price_h": "Harga",
+  "once_note": "Bayar sekali dan jadi milikmu. Tanpa langganan, tanpa iklan.",
+  "pro_note": "Pro adalah langganan Google Play. Kamu bisa membatalkannya kapan saja di Google Play.",
+  "good_h": "Perlu diketahui",
+  "good1": "Tanpa akun",
+  "good2": "Tanpa iklan",
+  "good3": "Tanpa pelacakan",
+  "good4": "Dibuat oleh Lewe Tech Oy di Tampere, Finlandia",
+  "legal_h": "Privasi dan ketentuan",
+  "privacy": "Kebijakan privasi",
+  "terms": "Ketentuan penggunaan",
+  "help_h": "Butuh bantuan?",
+  "help_p": "Tulis kepada kami dan sebutkan perangkat yang kamu pakai.",
+  "more_h": "Aplikasi lain dari Lewe Tech"
+ },
+ "pages": {
+  "inkbeam": {
+   "sub": "Menggambar dan menjiplak dengan AR",
+   "f": [
+    "Arahkan kamera ke kertas dan jiplak gambar tembus pandang",
+    "Ubah foto apa pun menjadi sketsa, gambar pensil, atau garis luar",
+    "49 gambar siap pakai: mandala, hewan, bunga, pola, dan gambar mudah",
+    "Tulisan dengan lima gaya huruf",
+    "Transparansi, cermin, kisi, kunci, dan senter",
+    "Mode meja cahaya: taruh kertas di layar dan jiplak dari atasnya"
+   ]
+  },
+  "tidyroll": {
+   "sub": "Bersihkan foto dengan geser",
+   "f": [
+    "Lihat foto satu per satu, bulan demi bulan",
+    "Batalkan geseran mana pun; tidak ada yang terhapus sebelum kamu mengonfirmasi tempat sampah",
+    "Temukan foto yang mirip dan simpan yang terbaik saja",
+    "Tangkapan layar dan video di daftar tersendiri",
+    "Lihat berapa banyak ruang yang sudah kamu kosongkan",
+    "Berjalan offline; fotomu tidak pernah keluar dari ponsel"
+   ]
+  },
+  "sunleak": {
+   "sub": "Kamera film retro",
+   "f": [
+    "36 film dalam lima kelompok: warna, malam, vintage, hitam putih, dan kreatif",
+    "Lihat setiap film secara langsung sebelum memotret",
+    "Butiran film asli, pendar halasi, vinyet, dan kebocoran cahaya",
+    "Cap tanggal oranye klasik",
+    "Pengatur waktu, lampu kilat, dan kamera depan",
+    "Edit ulang foto mana pun dengan penggeser butiran, pendar, kehangatan, pudar, dan vinyet",
+    "Foto disimpan di galeri dengan resolusi penuh"
+   ]
+  },
+  "tunebird": {
+   "sub": "Tuner dan metronom",
+   "f": [
+    "Tuner kromatik akurat dengan jarum dan burung yang tersenyum saat nadamu pas",
+    "Setelan gitar, bas, ukulele, biola, viola, selo, dan banjo",
+    "Metronom dengan aksen, subdivisi, dan tap tempo",
+    "Generator nada untuk setiap not",
+    "A4 dari 430 sampai 450 Hz, alat musik transposisi, nama Do-Re-Mi",
+    "Berjalan offline"
+   ]
+  },
+  "recallo": {
+   "sub": "Kartu hafalan dengan pengulangan berjeda",
+   "f": [
+    "Pengulangan berjeda: tiap kartu muncul lagi tepat sebelum kamu lupa",
+    "Ulang, Sulit, Baik, dan Mudah, dengan jadwal ulasan berikutnya di setiap tombol",
+    "Buat dek sendiri, atau impor file CSV dan dek Anki (.apkg)",
+    "Runtutan, target harian, tingkat ingatan, dan kalender aktivitas",
+    "Bacakan teks untuk belajar bahasa",
+    "Ekspor dek ke CSV; semua berjalan offline"
+   ]
+  }
+ },
+ "anim": {
+  "keep": "Simpan",
+  "delete": "Hapus",
+  "in_tune": "Pas",
+  "front": "Kiitos",
+  "back": "Terima kasih",
+  "again": "Ulang",
+  "hard": "Sulit",
+  "good": "Baik",
+  "easy": "Mudah"
+ },
+ "about": {
+  "title": "Tentang Lewe Tech Oy – perusahaan perangkat lunak dari Tampere, Finlandia",
+  "h1": "Tentang Lewe Tech Oy",
+  "f_apps": "Aplikasi",
+  "f_web": "Situs web",
+  "f_social": "Media sosial",
+  "faq_h": "Tanya jawab",
+  "q1": "Apa itu Lewe Tech Oy?",
+  "a1": "Perusahaan perangkat lunak dari Tampere, Finlandia. Kami merancang, membangun, dan menerbitkan aplikasi kami sendiri: HappyHuman, Detox, Elevon, Inkbeam, Sunleak, Tidyroll, Tunebird, Recallo, dan Glowcut.",
+  "q2": "Siapa pengembang Elevon, HappyHuman, dan Detox?",
+  "a2": "Lewe Tech Oy. Di Google Play, aplikasi kami tercantum dengan nama pengembang Lewe Tech.",
+  "q3": "Di mana Lewe Tech berada?",
+  "a3": "Di Tampere, Finlandia. Alamat perusahaan: Papinkatu 8, 33200 Tampere.",
+  "q4": "Berapa harga aplikasinya?",
+  "a4": "Elevon gratis dengan iklan, dan Premium menghapusnya. Inkbeam dan Tidyroll gratis diunduh dengan langganan Pro opsional. Sunleak, Tunebird, dan Recallo dibeli sekali. HappyHuman dan Detox dimulai dengan 7 hari gratis. Glowcut dimulai dengan 3 hari gratis, lalu €7,99 sekali bayar atau €1,50 per bulan.",
+  "q5": "Bagaimana cara menghubungi Lewe Tech?",
+  "a5": "Lewat email ke support@lewetech.info. Kami menjawab dalam bahasa Inggris dan Finlandia.",
+  "ai_p": "Menulis tentang kami, atau asisten AI yang mencari fakta? Detail semua aplikasi juga tersedia dalam teks biasa:"
+ },
+ "nf": {
+  "title": "Halaman tidak ditemukan – Lewe Tech",
+  "h1": "Halaman ini tidak ada",
+  "p": "Tautannya mungkin sudah lama, atau halamannya sudah pindah. Semua aplikasi kami ada di halaman depan.",
+  "btn": "Ke halaman depan"
+ }
+}

@@ -1,0 +1,217 @@
+{
+ "ui": {
+  "nav_apps": "Uygulamalar",
+  "nav_company": "Şirket",
+  "nav_contact": "İletişim",
+  "lang": "Dil",
+  "skip": "İçeriğe geç",
+  "all_apps": "Tüm uygulamalar"
+ },
+ "home": {
+  "title": "Lewe Tech Oy – Finlandiya, Tampere’den küçük ve dürüst uygulamalar",
+  "h1": "Küçük ve dürüst uygulamalar yapıyoruz.",
+  "lead": "Odaklanma, antrenman, çizim, fotoğraf, video, müzik ve ders çalışma için dokuz uygulama. Hepsini Finlandiya’nın Tampere şehrindeki küçük bir yazılım şirketi yaptı. Çoğu hesap istemez ve reklam göstermez.",
+  "cta_apps": "Uygulamaları gör",
+  "cta_contact": "Bize yazın",
+  "lake_hint": "Sayfasını açmak için bir uygulama seçin.",
+  "apps_h": "Uygulamalarımız",
+  "apps_note": "Fiyatlar euro cinsindendir. Google Play fiyatı kendi para biriminizde gösterir.",
+  "g_focus": "Odaklanma ve öz denetim",
+  "g_make": "Çizim, fotoğraf, video ve müzik",
+  "g_grow": "Antrenman ve öğrenme",
+  "about_app": "{app} hakkında",
+  "how_h": "Uygulamaları nasıl yapıyoruz",
+  "how1_h": "Fiyatlar baştan belli",
+  "how1_p": "Bir şey indirmeden önce her fiyat bu sayfada yazar. Gizli ücret yok.",
+  "how2_h": "Verileriniz sizde kalır",
+  "how2_p": "Uygulamalarımızın çoğu hesap olmadan çalışır. Çizim, fotoğraf, müzik ve ders çalışma uygulamaları her şeyi telefonunuzda tutar ve bize hiçbir şey göndermez.",
+  "how3_h": "Ulaşabileceğiniz bir şirket",
+  "how3_p": "Lewe Tech Oy, Tampere’de kayıtlı bir Fin anonim şirketidir. Bize İngilizce veya Fince yazabilirsiniz.",
+  "co_h": "Şirket",
+  "co_p": "Lewe Tech Oy, Finlandiya’nın Tampere şehrinden bağımsız bir yazılım şirketidir. Kendi uygulamalarımızı tasarlar, geliştirir ve yayımlarız; e-postalarımızı da kendimiz yanıtlarız.",
+  "f_name": "Şirket",
+  "f_country": "Ülke",
+  "f_country_v": "Finlandiya",
+  "f_addr": "Adres",
+  "f_email": "E-posta",
+  "f_play": "Google Play",
+  "f_play_v": "Lewe Tech geliştirici sayfası",
+  "f_lang": "Destek dilleri",
+  "f_lang_v": "İngilizce ve Fince",
+  "contact_h": "Bir uygulama hakkında sorunuz mu var?",
+  "contact_p": "Satın alma, verileriniz veya bir hata: bize yazın, hangi uygulamayı ve hangi cihazı kullandığınızı belirtin.",
+  "foot_privacy": "Gizlilik politikaları",
+  "foot_more": "Daha fazla",
+  "foot_about": "Lewe Tech hakkında",
+  "foot_made": "Finlandiya, Tampere’de yapıldı."
+ },
+ "apps": {
+  "happyhuman": {
+   "kind": "İçerik engelleyici",
+   "tag": "Yetişkin içeriği, kumarı, hızlı kredileri ve bitmeyen kısa videoları engeller. Katı mod, süresi dolmadan kapatılamaz.",
+   "price": "7 gün ücretsiz, sonra yılda 19,99 € veya tek seferde 49,99 €.",
+   "plat": "Android, Windows, Mac ve Linux. iPhone sürümü yakında."
+  },
+  "detox": {
+   "kind": "Minimalist ana ekran",
+   "tag": "Simgesiz, sakin bir ana ekran; yalnızca seçtiğiniz uygulamalarla.",
+   "price": "7 gün ücretsiz, sonra tek seferde 3,99 €.",
+   "plat": "Android, Windows, Mac ve Linux. iPhone sürümü yakında."
+  },
+  "elevon": {
+   "kind": "Antrenman uygulaması",
+   "tag": "220 hazır antrenman ve 207 rehberli egzersiz; ayrıca koşu takibi, beslenme ve uyku. Kayıt gerekmez.",
+   "price": "Ücretsiz. Premium reklamları kaldırır: ayda 0,99 €, ilk 7 gün ücretsiz.",
+   "plat": "Android. iPhone sürümü yakında."
+  },
+  "inkbeam": {
+   "kind": "AR çizim",
+   "tag": "Telefon kamerasıyla herhangi bir fotoğrafı kâğıda geçirin.",
+   "price": "Ücretsiz indirin. Pro: 3 ücretsiz günün ardından haftada 2,99 € veya yılda 11,99 €.",
+   "plat": "Android."
+  },
+  "sunleak": {
+   "kind": "Film kamerası",
+   "tag": "Cebinizde bir film kamerası: gren, parıltı ve turuncu tarih damgası.",
+   "price": "Tek seferde 4,49 €.",
+   "plat": "Android."
+  },
+  "glowcut": {
+   "kind": "Video düzenleyici",
+   "tag": "Zaman çizelgesi, başlıklar, geçişler, efektler, altyazılar ve 4K’ya kadar dışa aktarma sunan eksiksiz bir video düzenleyici.",
+   "price": "3 gün ücretsiz, sonra tek seferde 7,99 € veya ayda 1,50 €.",
+   "plat": "Tarayıcıda, Windows ve Linux’ta. Mac, Android ve iPhone yakında."
+  },
+  "tunebird": {
+   "kind": "Akort cihazı ve metronom",
+   "tag": "Enstrümanınızı saniyeler içinde akort edin ve ritmi tutturun.",
+   "price": "Tek seferde 2,39 €.",
+   "plat": "Android."
+  },
+  "tidyroll": {
+   "kind": "Fotoğraf temizleyici",
+   "tag": "Saklamak için sağa, silmek için sola kaydırın. Galerinizi dakikalar içinde toparlayın.",
+   "price": "Ücretsiz indirin. Pro: 3 ücretsiz günün ardından haftada 2,09 € veya yılda 29,99 €.",
+   "plat": "Android."
+  },
+  "recallo": {
+   "kind": "Bilgi kartları",
+   "tag": "Aralıklı tekrarlı bilgi kartları. Günde on dakika, kalıcı olarak akılda.",
+   "price": "Tek seferde 8,99 €.",
+   "plat": "Android."
+  }
+ },
+ "page": {
+  "get_play": "Google Play’den indirin",
+  "trailer_h": "Fragmanı izleyin",
+  "what_h": "Neler yapar",
+  "price_h": "Fiyat",
+  "once_note": "Bir kez ödersiniz, uygulama sizin olur. Abonelik yok, reklam yok.",
+  "pro_note": "Pro, bir Google Play aboneliğidir. İstediğiniz zaman Google Play’den iptal edebilirsiniz.",
+  "good_h": "Bilmekte fayda var",
+  "good1": "Hesap gerekmez",
+  "good2": "Reklam yok",
+  "good3": "İzleme yok",
+  "good4": "Lewe Tech Oy tarafından Tampere, Finlandiya’da yapıldı",
+  "legal_h": "Gizlilik ve koşullar",
+  "privacy": "Gizlilik politikası",
+  "terms": "Kullanım koşulları",
+  "help_h": "Yardım mı lazım?",
+  "help_p": "Bize yazın ve hangi cihazı kullandığınızı belirtin.",
+  "more_h": "Lewe Tech’in diğer uygulamaları"
+ },
+ "pages": {
+  "inkbeam": {
+   "sub": "AR ile çizim ve kopyalama",
+   "f": [
+    "Kamerayı kâğıda tutun ve yarı saydam bir görseli üzerinden çizin",
+    "Herhangi bir fotoğrafı eskiz, kurşun kalem çizimi veya ana hatlara dönüştürün",
+    "49 hazır görsel: mandalalar, hayvanlar, çiçekler, desenler ve kolay çizimler",
+    "Beş yazı tipi stilinde yazılar",
+    "Saydamlık, aynalama, ızgara, kilit ve fener",
+    "Işıklı masa modu: kâğıdı ekranın üzerine koyun ve içinden çizin"
+   ]
+  },
+  "tidyroll": {
+   "sub": "Kaydırarak fotoğraf temizliği",
+   "f": [
+    "Fotoğraflarınızı tek tek, ay ay gözden geçirin",
+    "Her kaydırmayı geri alın; çöp kutusunu onaylamadan hiçbir şey silinmez",
+    "Benzer fotoğrafları bulun ve yalnızca en iyisini saklayın",
+    "Ekran görüntüleri ve videolar kendi listelerinde",
+    "Ne kadar yer açtığınızı görün",
+    "Çevrimdışı çalışır; fotoğraflarınız telefonunuzdan asla çıkmaz"
+   ]
+  },
+  "sunleak": {
+   "sub": "Retro film kamerası",
+   "f": [
+    "Beş grupta 36 film: renkli, gece, vintage, siyah beyaz ve yaratıcı",
+    "Çekmeden önce her filmi canlı görün",
+    "Gerçek film greni, halasyon parıltısı, vinyet ve ışık sızıntıları",
+    "Klasik turuncu tarih damgası",
+    "Zamanlayıcı, flaş ve ön kamera",
+    "Her kareyi gren, parıltı, sıcaklık, solukluk ve vinyet kaydırıcılarıyla yeniden düzenleyin",
+    "Fotoğraflar galeriye tam çözünürlükte kaydedilir"
+   ]
+  },
+  "tunebird": {
+   "sub": "Akort cihazı ve metronom",
+   "f": [
+    "İbreli ve akortlu olduğunuzda gülümseyen bir kuşlu hassas kromatik akort cihazı",
+    "Gitar, bas, ukulele, keman, viyola, çello ve banjo akortları",
+    "Vurgular, alt bölümler ve dokunarak tempo ile metronom",
+    "Her nota için ton üreteci",
+    "430 ile 450 Hz arası A4, transpoze enstrümanlar, Do-Re-Mi adları",
+    "Çevrimdışı çalışır"
+   ]
+  },
+  "recallo": {
+   "sub": "Aralıklı tekrarlı bilgi kartları",
+   "f": [
+    "Aralıklı tekrar: her kart, unutmak üzereyken geri gelir",
+    "Tekrar, Zor, İyi ve Kolay; her düğmede bir sonraki tekrar zamanı",
+    "Kendi destelerinizi yapın veya CSV dosyaları ve Anki desteleri (.apkg) içe aktarın",
+    "Seri, günlük hedef, hatırlama oranı ve takvim ısı haritası",
+    "Diller için sesli okuma",
+    "Destelerinizi CSV olarak dışa aktarın; her şey çevrimdışı çalışır"
+   ]
+  }
+ },
+ "anim": {
+  "keep": "Sakla",
+  "delete": "Sil",
+  "in_tune": "Akortlu",
+  "front": "Kiitos",
+  "back": "Teşekkürler",
+  "again": "Tekrar",
+  "hard": "Zor",
+  "good": "İyi",
+  "easy": "Kolay"
+ },
+ "about": {
+  "title": "Lewe Tech Oy hakkında – Finlandiya, Tampere’den bir yazılım şirketi",
+  "h1": "Lewe Tech Oy hakkında",
+  "f_apps": "Uygulamalar",
+  "f_web": "Web siteleri",
+  "f_social": "Sosyal medya",
+  "faq_h": "Sorular ve yanıtlar",
+  "q1": "Lewe Tech Oy nedir?",
+  "a1": "Finlandiya’nın Tampere şehrinden bir yazılım şirketi. Kendi uygulamalarımızı tasarlar, geliştirir ve yayımlarız: HappyHuman, Detox, Elevon, Inkbeam, Sunleak, Tidyroll, Tunebird, Recallo ve Glowcut.",
+  "q2": "Elevon, HappyHuman ve Detox’u kim geliştiriyor?",
+  "a2": "Lewe Tech Oy. Google Play’de uygulamalarımız Lewe Tech geliştirici adıyla yer alır.",
+  "q3": "Lewe Tech nerede?",
+  "a3": "Finlandiya’nın Tampere şehrinde. Şirketin adresi: Papinkatu 8, 33200 Tampere.",
+  "q4": "Uygulamalar ne kadar?",
+  "a4": "Elevon reklamlı olarak ücretsizdir, Premium reklamları kaldırır. Inkbeam ve Tidyroll ücretsiz indirilir ve isteğe bağlı bir Pro aboneliği vardır. Sunleak, Tunebird ve Recallo bir kez satın alınır. HappyHuman ve Detox 7 ücretsiz günle başlar. Glowcut 3 ücretsiz günle başlar, sonra tek seferde 7,99 € veya ayda 1,50 € tutar.",
+  "q5": "Lewe Tech’e nasıl ulaşırım?",
+  "a5": "support@lewetech.info adresine e-posta ile. İngilizce ve Fince yanıt veriyoruz.",
+  "ai_p": "Hakkımızda mı yazıyorsunuz, yoksa bilgi arayan bir yapay zekâ asistanı mısınız? Tüm uygulamaların bilgileri düz metin olarak da var:"
+ },
+ "nf": {
+  "title": "Sayfa bulunamadı – Lewe Tech",
+  "h1": "Bu sayfa yok",
+  "p": "Bağlantı eski olabilir ya da sayfa taşınmış olabilir. Tüm uygulamalarımız ana sayfada.",
+  "btn": "Ana sayfaya git"
+ }
+}

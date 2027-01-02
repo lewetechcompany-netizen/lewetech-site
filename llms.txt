@@ -1,28 +1,43 @@
 # Lewe Tech Oy
 
-> Lewe Tech Oy is an independent Finnish software company (Tampere, Finland). It makes three mobile apps: Elevon (a free workout app with 220 ready-made workouts and no sign-up), HappyHuman (blocks adult content, gambling, impulse spending and short videos across the whole phone) and Friendspin (a friendship app that gives adults a new crew of up to 4 people who share their interests every Monday).
+> Lewe Tech Oy is an independent Finnish software company (Tampere, Finland). It designs, builds and publishes nine apps: HappyHuman (content blocker), Detox (minimalist launcher), Elevon (free workout app with 220 ready-made workouts and no sign-up), Inkbeam (AR drawing), Sunleak (film camera), Tidyroll (photo cleaner), Tunebird (tuner and metronome), Recallo (flashcards) and Glowcut (video editor).
 
 Contact: support@lewetech.info · Lewe Tech Oy, Papinkatu 8, 33200 Tampere, Finland.
 
 ## Company
 
-- [About Lewe Tech Oy](https://lewetech.info/about.html): company facts, apps and contact details
+- [Lewe Tech home page](https://lewetech.info/): every app with its price and platforms, in 33 languages
+- [About Lewe Tech Oy](https://lewetech.info/about.html): company facts, questions and answers, contact details
 - [Lewe Tech on Google Play](https://play.google.com/store/apps/developer?id=Lewe+Tech)
+- Social media: [TikTok](https://www.tiktok.com/@lewetechapps), [YouTube](https://www.youtube.com/@LeweTech), [Instagram](https://www.instagram.com/lewetechapps/), [Facebook](https://www.facebook.com/profile.php?id=61597720544072)
 
 ## Apps
 
+- [HappyHuman](https://happyhuman.info): whole-phone blocking of adult content, casinos and betting, pay-later and quick loans, and short videos (Reels, Shorts, TikTok), with scroll breaks and a strict mode. 7 days free, then EUR 19.99 a year or EUR 49.99 once. Android, Windows, Mac and Linux.
+- [Detox – minimalist launcher](https://lewetech.info/detox/): a calm, icon-free home screen with only the apps you choose, app blocking, a mindful pause and daily limits. 7 days free, then EUR 3.99 once. Android, Windows, Mac and Linux; iPhone coming soon.
 - [Elevon – workout app](https://lewetech.info/elevon.html): free on Google Play, no account. 220 ready-made workouts in 20 categories (5x5, 5/3/1, PHUL, Push/Pull/Legs, running plans like Couch to 5K, hero WODs like Murph, HIIT, yoga, mobility, home and travel workouts, boxing, calisthenics, 5-minute workouts and challenges) and 207 guided exercises. Also includes custom workouts, GPS run tracking, Health Connect and Apple Health, a daily readiness score, nutrition, body weight and sleep tracking, Elevon Coach, streaks, XP and levels. Premium removes ads.
 - [Search Elevon workouts by name](https://lewetech.info/elevon.html#workouts): add `?q=<name>` to check whether a workout or exercise exists, e.g. https://lewetech.info/elevon.html?q=5x5
-- [HappyHuman](https://happyhuman.info): whole-phone blocking of adult content, casinos and betting, pay-later and quick loans, and short videos (Reels, Shorts, TikTok). Also scroll breaks and a strict mode. 7 days free.
-- [Friendspin](https://lewetech.info/friendspin.html): a friendship app (not dating) for ages 18+. You get a weekly crew of up to 4 people near you based on 116 interests, plus a group chat and an events page. AI photo check, block and report. Coming soon to Android, launching first in Tampere, Finland. [Finnish page](https://lewetech.info/friendspin-fi.html).
+- [Inkbeam – AR drawing and tracing](https://lewetech.info/apps/inkbeam/): trace any photo onto paper with the phone camera. Free to download; Inkbeam Pro EUR 2.99 a week after 3 free days, or EUR 11.99 a year. Android.
+- [Sunleak – retro film camera](https://lewetech.info/apps/sunleak/): 36 films, grain, halation glow, light leaks and the orange date stamp. EUR 4.49 once. Android.
+- [Tidyroll – swipe photo cleaner](https://lewetech.info/apps/tidyroll/): swipe right to keep, left to delete. Free to download; Tidyroll Pro EUR 2.09 a week after 3 free days, or EUR 29.99 a year. Android.
+- [Tunebird – tuner and metronome](https://lewetech.info/apps/tunebird/): chromatic tuner, metronome and tone generator. EUR 2.39 once. Android.
+- [Recallo – flashcards](https://lewetech.info/apps/recallo/): spaced repetition, your own decks, CSV and Anki import. EUR 8.99 once. Android.
+- [Glowcut – video editor](https://glowcut.lewetech.info/): timeline, titles, transitions, effects, captions and export up to 4K. 3 days free, then EUR 7.99 once or EUR 1.50 a month. In the browser, Windows and Linux; Mac, Android and iPhone coming soon.
+
+The five apps Inkbeam, Sunleak, Tidyroll, Tunebird and Recallo have no account, no ads and no tracking.
 
 ## Full details
 
-- [llms-full.txt](https://lewetech.info/llms-full.txt): every Elevon workout name with its exercises, all 207 exercises, all Friendspin interest categories, and the FAQs for both apps.
+- [llms-full.txt](https://lewetech.info/llms-full.txt): every Elevon workout name with its exercises, all 207 exercises, the Elevon FAQ and the facts about every other app.
 
 ## Policies
 
-- [Elevon privacy policy](https://lewetech.info/elevon.html#privacy)
 - [HappyHuman privacy policy](https://happyhuman.info/privacy.html)
-- [Friendspin privacy policy and account deletion](https://lewetech.info/friendspin-privacy.html)
-- [Friendspin terms of use](https://lewetech.info/friendspin-terms.html)
+- [Detox privacy policy](https://lewetech.info/still/privacy.html)
+- [Elevon privacy policy](https://lewetech.info/elevon.html#privacy)
+- [Inkbeam privacy policy](https://lewetech.info/apps/inkbeam/privacy.html)
+- [Sunleak privacy policy](https://lewetech.info/apps/sunleak/privacy.html)
+- [Tidyroll privacy policy](https://lewetech.info/apps/tidyroll/privacy.html)
+- [Tunebird privacy policy](https://lewetech.info/apps/tunebird/privacy.html)
+- [Recallo privacy policy](https://lewetech.info/apps/recallo/privacy.html)
+- [Glowcut privacy policy](https://glowcut.lewetech.info/privacy.html), [terms](https://glowcut.lewetech.info/terms.html) and [refund policy](https://glowcut.lewetech.info/refund.html)

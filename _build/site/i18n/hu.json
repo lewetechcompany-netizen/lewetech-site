@@ -1,0 +1,217 @@
+{
+ "ui": {
+  "nav_apps": "Alkalmazások",
+  "nav_company": "Cég",
+  "nav_contact": "Kapcsolat",
+  "lang": "Nyelv",
+  "skip": "Ugrás a tartalomhoz",
+  "all_apps": "Összes alkalmazás"
+ },
+ "home": {
+  "title": "Lewe Tech Oy – kicsi, őszinte alkalmazások a finnországi Tamperéből",
+  "h1": "Kicsi, őszinte alkalmazásokat készítünk.",
+  "lead": "Kilenc alkalmazás koncentrációhoz, edzéshez, rajzoláshoz, fotózáshoz, videóhoz, zenéhez és tanuláshoz, egy kis tamperei szoftvercégtől. A legtöbbhöz nem kell fiók, és nem mutatnak hirdetéseket.",
+  "cta_apps": "Az alkalmazások",
+  "cta_contact": "Írj nekünk",
+  "lake_hint": "Válassz egy alkalmazást, és megnyílik az oldala.",
+  "apps_h": "Alkalmazásaink",
+  "apps_note": "Az árak euróban vannak. A Google Play a saját pénznemedben mutatja az árat.",
+  "g_focus": "Koncentráció és önuralom",
+  "g_make": "Rajz, fotó, videó és zene",
+  "g_grow": "Edzés és tanulás",
+  "about_app": "Bővebben: {app}",
+  "how_h": "Így készítünk alkalmazásokat",
+  "how1_h": "Árak előre",
+  "how1_p": "Minden ár ezen az oldalon van, mielőtt bármit letöltenél. Nincsenek rejtett költségek.",
+  "how2_h": "Az adataid a tieid maradnak",
+  "how2_p": "A legtöbb alkalmazásunk fiók nélkül működik. A rajz-, fotó-, zene- és tanulóalkalmazások mindent a telefonodon tartanak, és semmit sem küldenek nekünk.",
+  "how3_h": "Egy cég, amelyet elérsz",
+  "how3_p": "A Lewe Tech Oy tamperei székhelyű finn részvénytársaság. Írhatsz nekünk angolul vagy finnül.",
+  "co_h": "A cég",
+  "co_p": "A Lewe Tech Oy független szoftvercég a finnországi Tamperéből. Saját alkalmazásainkat tervezzük, fejlesztjük és adjuk ki, és magunk válaszolunk a leveleinkre.",
+  "f_name": "Cég",
+  "f_country": "Ország",
+  "f_country_v": "Finnország",
+  "f_addr": "Cím",
+  "f_email": "E-mail",
+  "f_play": "Google Play",
+  "f_play_v": "A Lewe Tech fejlesztői oldala",
+  "f_lang": "Ügyfélszolgálati nyelvek",
+  "f_lang_v": "Angol és finn",
+  "contact_h": "Kérdésed van egy alkalmazásról?",
+  "contact_p": "Vásárlás, az adataid vagy egy hiba: írj nekünk, és mondd meg, melyik alkalmazásról és milyen eszközről van szó.",
+  "foot_privacy": "Adatvédelmi tájékoztatók",
+  "foot_more": "Továbbiak",
+  "foot_about": "A Lewe Techről",
+  "foot_made": "Készült Tamperében, Finnországban."
+ },
+ "apps": {
+  "happyhuman": {
+   "kind": "Tartalomszűrő",
+   "tag": "Letiltja a felnőtt tartalmakat, a szerencsejátékot, a gyorskölcsönöket és a végtelen rövid videókat, egy szigorú móddal, amelyet nem lehet idő előtt kikapcsolni.",
+   "price": "7 nap ingyen, utána évi 19,99 € vagy egyszeri 49,99 €.",
+   "plat": "Android, Windows, Mac és Linux. iPhone-ra hamarosan."
+  },
+  "detox": {
+   "kind": "Minimalista kezdőképernyő",
+   "tag": "Nyugodt kezdőképernyő ikonok nélkül, csak az általad választott alkalmazásokkal.",
+   "price": "7 nap ingyen, utána egyszeri 3,99 €.",
+   "plat": "Android, Windows, Mac és Linux. iPhone-ra hamarosan."
+  },
+  "elevon": {
+   "kind": "Edzésalkalmazás",
+   "tag": "220 kész edzés és 207 vezetett gyakorlat, futáskövetés, táplálkozás és alvás. Regisztráció nélkül.",
+   "price": "Ingyenes. A Premium eltünteti a hirdetéseket: havi 0,99 €, az első 7 nap ingyen.",
+   "plat": "Android. iPhone-ra hamarosan."
+  },
+  "inkbeam": {
+   "kind": "AR-rajzolás",
+   "tag": "Másolj át bármilyen fotót papírra a telefonod kamerájával.",
+   "price": "Ingyenesen letölthető. Pro: heti 2,99 € 3 ingyenes nap után, vagy évi 11,99 €.",
+   "plat": "Android."
+  },
+  "sunleak": {
+   "kind": "Filmes fényképezőgép",
+   "tag": "Filmes fényképezőgép a zsebedben: szemcse, ragyogás és a narancssárga dátumbélyeg.",
+   "price": "Egyszeri 4,49 €.",
+   "plat": "Android."
+  },
+  "glowcut": {
+   "kind": "Videószerkesztő",
+   "tag": "Teljes értékű videószerkesztő idővonallal, címekkel, áttűnésekkel, effektekkel, feliratokkal és akár 4K-s exporttal.",
+   "price": "3 nap ingyen, utána egyszeri 7,99 € vagy havi 1,50 €.",
+   "plat": "Böngészőben, Windowson és Linuxon. Macre, Androidra és iPhone-ra hamarosan."
+  },
+  "tunebird": {
+   "kind": "Hangoló és metronóm",
+   "tag": "Hangold be a hangszered másodpercek alatt, és tartsd az ütemet.",
+   "price": "Egyszeri 2,39 €.",
+   "plat": "Android."
+  },
+  "tidyroll": {
+   "kind": "Fotótisztító",
+   "tag": "Húzd jobbra, hogy megtartsd, balra, hogy töröld. Percek alatt rendet raksz a galériában.",
+   "price": "Ingyenesen letölthető. Pro: heti 2,09 € 3 ingyenes nap után, vagy évi 29,99 €.",
+   "plat": "Android."
+  },
+  "recallo": {
+   "kind": "Szókártyák",
+   "tag": "Tanulókártyák időzített ismétléssel. Napi tíz perc, és örökre megmarad.",
+   "price": "Egyszeri 8,99 €.",
+   "plat": "Android."
+  }
+ },
+ "page": {
+  "get_play": "Letöltés a Google Playről",
+  "trailer_h": "Nézd meg az előzetest",
+  "what_h": "Mit tud",
+  "price_h": "Ár",
+  "once_note": "Egyszer fizetsz, és a tiéd marad. Nincs előfizetés, nincs hirdetés.",
+  "pro_note": "A Pro Google Play-előfizetés. Bármikor lemondhatod a Google Playben.",
+  "good_h": "Jó tudni",
+  "good1": "Nem kell fiók",
+  "good2": "Nincs hirdetés",
+  "good3": "Nincs követés",
+  "good4": "Készítette a tamperei Lewe Tech Oy",
+  "legal_h": "Adatvédelem és feltételek",
+  "privacy": "Adatvédelmi tájékoztató",
+  "terms": "Felhasználási feltételek",
+  "help_h": "Segítség kell?",
+  "help_p": "Írj nekünk, és mondd meg, milyen eszközt használsz.",
+  "more_h": "További alkalmazások a Lewe Techtől"
+ },
+ "pages": {
+  "inkbeam": {
+   "sub": "AR-rajzolás és átmásolás",
+   "f": [
+    "Fordítsd a kamerát a papírra, és másold át az áttetsző képet",
+    "Bármilyen fotóból vázlat, ceruzarajz vagy körvonal készülhet",
+    "49 kész kép: mandalák, állatok, virágok, minták és könnyű rajzok",
+    "Feliratok öt betűstílusban",
+    "Átlátszóság, tükrözés, rács, zárolás és zseblámpa",
+    "Világítóasztal mód: tedd a papírt a képernyőre, és rajzolj át rajta"
+   ]
+  },
+  "tidyroll": {
+   "sub": "Fotók rendezése egy húzással",
+   "f": [
+    "Nézd át a fotóidat egyenként, hónapról hónapra",
+    "Bármelyik húzás visszavonható; semmi sem törlődik, amíg meg nem erősíted a kukát",
+    "Keresd meg a hasonló fotókat, és csak a legjobbat tartsd meg",
+    "Képernyőképek és videók külön listákban",
+    "Lásd, mennyi helyet szabadítottál fel",
+    "Offline is működik; a fotóid sosem hagyják el a telefont"
+   ]
+  },
+  "sunleak": {
+   "sub": "Retró filmes fényképezőgép",
+   "f": [
+    "36 film öt csoportban: színes, éjszakai, vintage, fekete-fehér és kreatív",
+    "Minden filmet élőben láthatsz, mielőtt exponálsz",
+    "Valódi filmszemcse, halációs ragyogás, vignetta és fényszivárgás",
+    "A klasszikus narancssárga dátumbélyeg",
+    "Önkioldó, vaku és előlapi kamera",
+    "Bármelyik képet újraszerkesztheted szemcse, ragyogás, melegség, fakítás és vignetta csúszkákkal",
+    "A képek teljes felbontásban kerülnek a galériába"
+   ]
+  },
+  "tunebird": {
+   "sub": "Hangoló és metronóm",
+   "f": [
+    "Pontos kromatikus hangoló mutatóval és egy madárral, amely mosolyog, ha tiszta a hang",
+    "Hangolások gitárra, basszusgitárra, ukulelére, hegedűre, brácsára, csellóra és bendzsóra",
+    "Metronóm hangsúlyokkal, osztásokkal és koppintásos tempóval",
+    "Hanggenerátor minden hangra",
+    "A4 430 és 450 Hz között, transzponáló hangszerek, Dó-Ré-Mi nevek",
+    "Offline is működik"
+   ]
+  },
+  "recallo": {
+   "sub": "Tanulókártyák időzített ismétléssel",
+   "f": [
+    "Időzített ismétlés: minden kártya épp azelőtt tér vissza, hogy elfelejtenéd",
+    "Újra, Nehéz, Jó és Könnyű, minden gombon a következő ismétlés idejével",
+    "Készíts saját paklikat, vagy importálj CSV-fájlokat és Anki-paklikat (.apkg)",
+    "Sorozat, napi cél, megjegyzési arány és naptáras hőtérkép",
+    "Felolvasás nyelvekhez",
+    "Exportáld a paklikat CSV-be; minden offline is működik"
+   ]
+  }
+ },
+ "anim": {
+  "keep": "Megtart",
+  "delete": "Töröl",
+  "in_tune": "Tiszta hang",
+  "front": "Kiitos",
+  "back": "Köszönöm",
+  "again": "Újra",
+  "hard": "Nehéz",
+  "good": "Jó",
+  "easy": "Könnyű"
+ },
+ "about": {
+  "title": "A Lewe Tech Oy-ról – szoftvercég a finnországi Tamperéből",
+  "h1": "A Lewe Tech Oy-ról",
+  "f_apps": "Alkalmazások",
+  "f_web": "Weboldalak",
+  "f_social": "Közösségi média",
+  "faq_h": "Kérdések és válaszok",
+  "q1": "Mi a Lewe Tech Oy?",
+  "a1": "Szoftvercég a finnországi Tamperéből. Saját alkalmazásainkat tervezzük, fejlesztjük és adjuk ki: HappyHuman, Detox, Elevon, Inkbeam, Sunleak, Tidyroll, Tunebird, Recallo és Glowcut.",
+  "q2": "Ki fejleszti az Elevont, a HappyHumant és a Detoxot?",
+  "a2": "A Lewe Tech Oy. A Google Playen az alkalmazásaink a Lewe Tech fejlesztői név alatt találhatók.",
+  "q3": "Hol működik a Lewe Tech?",
+  "a3": "A finnországi Tamperében. A cég címe: Papinkatu 8, 33200 Tampere.",
+  "q4": "Mennyibe kerülnek az alkalmazások?",
+  "a4": "Az Elevon ingyenes, hirdetésekkel, a Premium eltünteti őket. Az Inkbeam és a Tidyroll ingyenesen letölthető, választható Pro-előfizetéssel. A Sunleaket, a Tunebirdöt és a Recallót egyszer kell megvenni. A HappyHuman és a Detox 7 ingyenes nappal indul. A Glowcut 3 ingyenes nappal indul, utána egyszeri 7,99 € vagy havi 1,50 €.",
+  "q5": "Hogyan érem el a Lewe Techet?",
+  "a5": "E-mailben a support@lewetech.info címen. Angolul és finnül válaszolunk.",
+  "ai_p": "Rólunk írsz, vagy MI-asszisztens vagy, aki tényeket keres? Minden alkalmazás adatai egyszerű szövegként is elérhetők:"
+ },
+ "nf": {
+  "title": "Az oldal nem található – Lewe Tech",
+  "h1": "Ez az oldal nem létezik",
+  "p": "Lehet, hogy a link régi, vagy az oldal elköltözött. Minden alkalmazásunk a kezdőlapon van.",
+  "btn": "Ugrás a kezdőlapra"
+ }
+}

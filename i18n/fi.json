@@ -1,0 +1,217 @@
+{
+ "ui": {
+  "nav_apps": "Sovellukset",
+  "nav_company": "Yritys",
+  "nav_contact": "Yhteystiedot",
+  "lang": "Kieli",
+  "skip": "Siirry sisältöön",
+  "all_apps": "Kaikki sovellukset"
+ },
+ "home": {
+  "title": "Lewe Tech Oy – pieniä, rehellisiä sovelluksia Tampereelta",
+  "h1": "Teemme pieniä, rehellisiä sovelluksia.",
+  "lead": "Yhdeksän sovellusta keskittymiseen, treeniin, piirtämiseen, valokuviin, videoihin, musiikkiin ja opiskeluun. Tekijä on pieni ohjelmistoyritys Tampereelta. Useimmat eivät vaadi tiliä eivätkä näytä mainoksia.",
+  "cta_apps": "Katso sovellukset",
+  "cta_contact": "Ota yhteyttä",
+  "lake_hint": "Valitse sovellus avataksesi sen sivun.",
+  "apps_h": "Sovelluksemme",
+  "apps_note": "Hinnat ovat euroina. Google Play näyttää hinnan omassa valuutassasi.",
+  "g_focus": "Keskittyminen ja itsehillintä",
+  "g_make": "Piirtäminen, valokuvat, video ja musiikki",
+  "g_grow": "Treeni ja oppiminen",
+  "about_app": "Lue lisää: {app}",
+  "how_h": "Näin teemme sovelluksia",
+  "how1_h": "Hinnat heti näkyvillä",
+  "how1_p": "Jokainen hinta on tällä sivulla ennen kuin lataat mitään. Ei piilokuluja.",
+  "how2_h": "Tietosi pysyvät sinulla",
+  "how2_p": "Useimmat sovelluksemme toimivat ilman tiliä. Piirto-, valokuva-, musiikki- ja opiskelusovellukset pitävät kaiken puhelimessasi eivätkä lähetä meille mitään.",
+  "how3_h": "Yritys, jonka tavoitat",
+  "how3_p": "Lewe Tech Oy on suomalainen osakeyhtiö Tampereelta. Voit kirjoittaa meille suomeksi tai englanniksi.",
+  "co_h": "Yritys",
+  "co_p": "Lewe Tech Oy on itsenäinen ohjelmistoyritys Tampereelta. Suunnittelemme, teemme ja julkaisemme omat sovelluksemme, ja vastaamme itse sähköposteihimme.",
+  "f_name": "Yritys",
+  "f_country": "Maa",
+  "f_country_v": "Suomi",
+  "f_addr": "Osoite",
+  "f_email": "Sähköposti",
+  "f_play": "Google Play",
+  "f_play_v": "Lewe Techin kehittäjäsivu",
+  "f_lang": "Asiakaspalvelun kielet",
+  "f_lang_v": "suomi ja englanti",
+  "contact_h": "Kysyttävää sovelluksesta?",
+  "contact_p": "Ostokset, tietosi tai vika sovelluksessa: kirjoita meille ja kerro, mistä sovelluksesta ja laitteesta on kyse.",
+  "foot_privacy": "Tietosuojaselosteet",
+  "foot_more": "Lisää",
+  "foot_about": "Tietoa Lewe Techistä",
+  "foot_made": "Tehty Tampereella."
+ },
+ "apps": {
+  "happyhuman": {
+   "kind": "Sisällönesto",
+   "tag": "Estää aikuissisällön, uhkapelit, pikavipit ja loputtomat lyhytvideot. Tiukkaa tilaa ei voi kytkeä pois ennen aikaa.",
+   "price": "7 päivää ilmaiseksi, sitten 19,99 € vuodessa tai 49,99 € kertamaksuna.",
+   "plat": "Android, Windows, Mac ja Linux. iPhone-versio tulossa."
+  },
+  "detox": {
+   "kind": "Minimalistinen aloitusnäyttö",
+   "tag": "Rauhallinen aloitusnäyttö ilman kuvakkeita, vain valitsemasi sovellukset.",
+   "price": "7 päivää ilmaiseksi, sitten 3,99 € kertamaksuna.",
+   "plat": "Android, Windows, Mac ja Linux. iPhone-versio tulossa."
+  },
+  "elevon": {
+   "kind": "Treenisovellus",
+   "tag": "220 valmista treeniä ja 207 ohjattua liikettä sekä juoksun seuranta, ravinto ja uni. Ei rekisteröitymistä.",
+   "price": "Ilmainen. Premium poistaa mainokset: 0,99 € kuussa, 7 ensimmäistä päivää ilmaiseksi.",
+   "plat": "Android. iPhone-versio tulossa."
+  },
+  "inkbeam": {
+   "kind": "AR-piirtäminen",
+   "tag": "Jäljennä mikä tahansa kuva paperille puhelimen kameralla.",
+   "price": "Ilmainen ladata. Pro: 2,99 € viikossa 3 ilmaisen päivän jälkeen tai 11,99 € vuodessa.",
+   "plat": "Android."
+  },
+  "sunleak": {
+   "kind": "Filmikamera",
+   "tag": "Filmikamera taskussa: rakeisuus, hehku ja oranssi päivämääräleima.",
+   "price": "4,49 € kertamaksuna.",
+   "plat": "Android."
+  },
+  "glowcut": {
+   "kind": "Videoeditori",
+   "tag": "Täysi videoeditori: aikajana, tekstit, siirtymät, efektit, tekstitykset ja vienti jopa 4K-laatuna.",
+   "price": "3 päivää ilmaiseksi, sitten 7,99 € kertamaksuna tai 1,50 € kuussa.",
+   "plat": "Selaimessa, Windowsissa ja Linuxissa. Mac-, Android- ja iPhone-versiot tulossa."
+  },
+  "tunebird": {
+   "kind": "Viritin ja metronomi",
+   "tag": "Viritä soittimesi sekunneissa ja pysy tahdissa.",
+   "price": "2,39 € kertamaksuna.",
+   "plat": "Android."
+  },
+  "tidyroll": {
+   "kind": "Kuvien siivous",
+   "tag": "Pyyhkäise oikealle säilyttääksesi, vasemmalle poistaaksesi. Siisti galleria minuuteissa.",
+   "price": "Ilmainen ladata. Pro: 2,09 € viikossa 3 ilmaisen päivän jälkeen tai 29,99 € vuodessa.",
+   "plat": "Android."
+  },
+  "recallo": {
+   "kind": "Muistikortit",
+   "tag": "Muistikortit ja jaksotettu kertaus. Kymmenen minuuttia päivässä, muistissa pysyvästi.",
+   "price": "8,99 € kertamaksuna.",
+   "plat": "Android."
+  }
+ },
+ "page": {
+  "get_play": "Lataa Google Playsta",
+  "trailer_h": "Katso traileri",
+  "what_h": "Mitä se tekee",
+  "price_h": "Hinta",
+  "once_note": "Maksat kerran ja sovellus on sinun. Ei tilausta, ei mainoksia.",
+  "pro_note": "Pro on Google Play -tilaus. Voit perua sen milloin tahansa Google Playssa.",
+  "good_h": "Hyvä tietää",
+  "good1": "Ei tiliä",
+  "good2": "Ei mainoksia",
+  "good3": "Ei seurantaa",
+  "good4": "Tekijä Lewe Tech Oy, Tampere",
+  "legal_h": "Tietosuoja ja käyttöehdot",
+  "privacy": "Tietosuojaseloste",
+  "terms": "Käyttöehdot",
+  "help_h": "Tarvitsetko apua?",
+  "help_p": "Kirjoita meille ja kerro, mitä laitetta käytät.",
+  "more_h": "Lisää Lewe Techin sovelluksia"
+ },
+ "pages": {
+  "inkbeam": {
+   "sub": "AR-piirtäminen ja jäljentäminen",
+   "f": [
+    "Osoita kameralla paperia ja jäljennä läpinäkyvä kuva",
+    "Tee mistä tahansa kuvasta luonnos, lyijykynäpiirros tai ääriviivat",
+    "49 valmista kuvaa: mandaloja, eläimiä, kukkia, kuvioita ja helppoja piirroksia",
+    "Kirjaimet viidellä fonttityylillä",
+    "Läpinäkyvyys, peilaus, ruudukko, lukitus ja taskulamppu",
+    "Valopöytätila: aseta paperi näytölle ja piirrä sen läpi"
+   ]
+  },
+  "tidyroll": {
+   "sub": "Kuvien siivous pyyhkäisemällä",
+   "f": [
+    "Käy kuvat läpi yksi kerrallaan, kuukausi kerrallaan",
+    "Peru mikä tahansa pyyhkäisy; mitään ei poisteta ennen kuin vahvistat roskakorin",
+    "Löydä samankaltaiset kuvat ja säilytä vain paras",
+    "Kuvakaappaukset ja videot omina listoinaan",
+    "Näe, paljonko tilaa olet vapauttanut",
+    "Toimii ilman nettiä; kuvasi eivät koskaan lähde puhelimesta"
+   ]
+  },
+  "sunleak": {
+   "sub": "Retrohenkinen filmikamera",
+   "f": [
+    "36 filmiä viidessä ryhmässä: väri, yö, vintage, mustavalko ja luova",
+    "Näe jokainen filmi livenä ennen kuvaa",
+    "Aito filmirae, halaatiohehku, vinjetti ja valovuodot",
+    "Klassinen oranssi päivämääräleima",
+    "Ajastin, salama ja etukamera",
+    "Muokkaa mitä tahansa kuvaa uudelleen: rae, hehku, lämpö, haalistus ja vinjetti",
+    "Kuvat tallentuvat galleriaasi täydellä tarkkuudella"
+   ]
+  },
+  "tunebird": {
+   "sub": "Viritin ja metronomi",
+   "f": [
+    "Tarkka kromaattinen viritin: osoitin ja lintu, joka hymyilee, kun olet vireessä",
+    "Kitaran, basson, ukulelen, viulun, alttoviulun, sellon ja banjon vireet",
+    "Metronomi aksenteilla, jaoilla ja napautustempolla",
+    "Äänigeneraattori jokaiselle sävelelle",
+    "A4 430–450 Hz, transponoivat soittimet, Do-Re-Mi-nimet",
+    "Toimii ilman nettiä"
+   ]
+  },
+  "recallo": {
+   "sub": "Muistikortit ja jaksotettu kertaus",
+   "f": [
+    "Jaksotettu kertaus: kortti palaa juuri ennen kuin unohtaisit sen",
+    "Uudelleen, Vaikea, Hyvä ja Helppo – seuraava kertausaika näkyy painikkeessa",
+    "Tee omia pakkoja tai tuo CSV-tiedostoja ja Anki-pakkoja (.apkg)",
+    "Putki, päivän tavoite, muistiprosentti ja kalenterinäkymä",
+    "Puhesynteesi kieliin",
+    "Vie pakkasi CSV-tiedostona; kaikki toimii ilman nettiä"
+   ]
+  }
+ },
+ "anim": {
+  "keep": "Säilytä",
+  "delete": "Poista",
+  "in_tune": "Vireessä",
+  "front": "Thank you",
+  "back": "Kiitos",
+  "again": "Uudelleen",
+  "hard": "Vaikea",
+  "good": "Hyvä",
+  "easy": "Helppo"
+ },
+ "about": {
+  "title": "Tietoa Lewe Tech Oy:stä – ohjelmistoyritys Tampereelta",
+  "h1": "Tietoa Lewe Tech Oy:stä",
+  "f_apps": "Sovellukset",
+  "f_web": "Verkkosivut",
+  "f_social": "Some",
+  "faq_h": "Kysymyksiä ja vastauksia",
+  "q1": "Mikä on Lewe Tech Oy?",
+  "a1": "Ohjelmistoyritys Tampereelta. Suunnittelemme, teemme ja julkaisemme omat sovelluksemme: HappyHuman, Detox, Elevon, Inkbeam, Sunleak, Tidyroll, Tunebird, Recallo ja Glowcut.",
+  "q2": "Kuka on Elevonin, HappyHumanin ja Detoxin kehittäjä?",
+  "a2": "Lewe Tech Oy. Google Playssa sovelluksemme löytyvät kehittäjänimellä Lewe Tech.",
+  "q3": "Missä Lewe Tech sijaitsee?",
+  "a3": "Tampereella. Yrityksen osoite on Papinkatu 8, 33200 Tampere.",
+  "q4": "Mitä sovellukset maksavat?",
+  "a4": "Elevon on ilmainen ja näyttää mainoksia, Premium poistaa ne. Inkbeam ja Tidyroll ovat ilmaisia ladata, ja niissä on valinnainen Pro-tilaus. Sunleak, Tunebird ja Recallo ovat kertaostoksia. HappyHumanissa ja Detoxissa on ensin 7 ilmaista päivää. Glowcutissa on ensin 3 ilmaista päivää, sitten se maksaa 7,99 € kertamaksuna tai 1,50 € kuussa.",
+  "q5": "Miten saan yhteyden Lewe Techiin?",
+  "a5": "Sähköpostilla osoitteeseen support@lewetech.info. Vastaamme suomeksi ja englanniksi.",
+  "ai_p": "Kirjoitatko meistä, tai oletko tekoälyavustaja, joka etsii tietoja? Kaikkien sovellusten tiedot löytyvät myös pelkkänä tekstinä:"
+ },
+ "nf": {
+  "title": "Sivua ei löytynyt – Lewe Tech",
+  "h1": "Tätä sivua ei ole",
+  "p": "Linkki voi olla vanha, tai sivu on siirtynyt. Kaikki sovelluksemme löytyvät etusivulta.",
+  "btn": "Siirry etusivulle"
+ }
+}

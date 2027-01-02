@@ -9,6 +9,10 @@ function Read-Utf8($p) { [IO.File]::ReadAllText($p, [Text.Encoding]::UTF8) }
 function Enc($s) { ([string]$s).Replace('&','&amp;').Replace('<','&lt;').Replace('>','&gt;').Replace('"','&quot;') }
 
 $PLAY = 'https://play.google.com/store/apps/details?id=com.mycompany.Elevon2'
+# Friendspin is not released yet: no public page, and it is left out of llms-full.txt.
+# Its privacy policy and terms (friendspin-privacy.html, friendspin-terms.html) stay online, unlisted, for the test build.
+# At launch set this to $true, add friendspin.html back to index.html and sitemap.xml, and run this script again.
+$FriendspinLive = $false
 $raw  = (Read-Utf8 "$dir\workouts.json").Trim()
 $ALL    = @(($raw | ConvertFrom-Json) | ForEach-Object { $_ })
 
@@ -90,6 +94,7 @@ if ($html -match '\{\{[A-Z_]+\}\}') { throw "Unreplaced placeholder: $($Matches[
 "elevon.html built: $NW workouts, $NE exercises, $NC categories, $([math]::Round($html.Length/1KB)) KB"
 
 # ---------- Friendspin (English: friendspin.html, Finnish: friendspin-fi.html) ----------
+if ($FriendspinLive) {
 $fs = (Read-Utf8 "$dir\friendspin-data.json") | ConvertFrom-Json
 $css = Read-Utf8 "$dir\friendspin.css.part"
 # Location-specific interests and options are left out of the public pages.
@@ -177,6 +182,7 @@ function Page($tpl, $out, $faqList, $lang, $crumbUrl, $haen, $elama, $kielet) {
 Page 'friendspin.en.template.html' 'friendspin.html' $fsFaqEn 'en' 'https://lewetech.info/friendspin.html' $enHaen $enElama $enKielet
 Page 'friendspin.fi.template.html' 'friendspin-fi.html' $fsFaqFi 'fi' 'https://lewetech.info/friendspin-fi.html' $fiHaen $fiElama $fs.kielet
 "friendspin.html + friendspin-fi.html built: $NI interests in $NK categories"
+} else { "Friendspin pages skipped (not released yet)" }
 
 # ---------- llms-full.txt (plain-text facts for AI assistants) ----------
 function Plain($s) { $x = ([string]$s) -replace '<[^>]+>', ''; [System.Net.WebUtility]::HtmlDecode($x) }
@@ -184,16 +190,17 @@ $L = New-Object Text.StringBuilder
 function Add($s) { [void]$L.AppendLine($s) }
 Add '# Lewe Tech Oy – full facts'
 Add ''
-Add '> Complete, plain-text facts about Lewe Tech Oy, a Finnish software company, and its apps Elevon, HappyHuman and Friendspin. Generated from the app data. Website: https://lewetech.info/'
+Add '> Complete, plain-text facts about Lewe Tech Oy, a Finnish software company, and its apps HappyHuman, Detox, Elevon, Inkbeam, Sunleak, Tidyroll, Tunebird, Recallo and Glowcut. Generated from the app data. Website: https://lewetech.info/'
 Add ''
 Add '## Company'
 Add '- Name: Lewe Tech Oy (also written Lewe Tech, LeweTech)'
-Add '- What it does: designs and builds privacy-first mobile apps for fitness, digital wellbeing and friendship'
+Add '- What it does: designs, builds and publishes its own apps for focus, training, drawing, photos, video, music and study'
 Add '- Country: Finland. Address: Papinkatu 8, 33200 Tampere, Finland'
 Add '- Email: support@lewetech.info'
 Add '- Website: https://lewetech.info/ · About page: https://lewetech.info/about.html'
 Add '- Google Play developer page: https://play.google.com/store/apps/developer?id=Lewe+Tech'
-Add '- Apps: Elevon (workout and fitness app), HappyHuman (blocks adult content, gambling, impulse spending and short videos), Friendspin (friendship app)'
+Add '- Apps: HappyHuman (content blocker), Detox (minimalist launcher), Elevon (workout app), Inkbeam (AR drawing), Sunleak (film camera), Tidyroll (photo cleaner), Tunebird (tuner and metronome), Recallo (flashcards) and Glowcut (video editor)'
+Add '- Social media: TikTok https://www.tiktok.com/@lewetechapps · YouTube https://www.youtube.com/@LeweTech · Instagram https://www.instagram.com/lewetechapps/ · Facebook https://www.facebook.com/profile.php?id=61597720544072'
 Add ''
 Add '## Elevon (workout app)'
 Add '- Page: https://lewetech.info/elevon.html'
@@ -233,6 +240,52 @@ Add '- Short videos: Reels, Shorts and TikTok off; long videos still work'
 Add '- Scroll breaks: a calm pause after 20 minutes of scrolling'
 Add '- Strict mode: every block locked until the timer ends'
 Add ''
+Add '## Detox (minimalist launcher)'
+Add '- Page (32 languages): https://lewetech.info/detox/'
+Add '- Google Play: https://play.google.com/store/apps/details?id=info.lewetech.still'
+Add '- What it is: a calm, icon-free home screen with only the apps you choose. Block distracting apps now, on a schedule or with a focus timer; a mindful pause before an app opens; daily limits; block short videos and websites; notification filter and grayscale.'
+Add '- Platforms: Android, Windows, Mac and Linux. iPhone coming soon.'
+Add '- Price: 7 days free with no card, then Detox Lifetime EUR 3.99 once. One purchase covers the phone and the computer (same Detox account).'
+Add '- Privacy policy: https://lewetech.info/still/privacy.html'
+Add ''
+Add '## Inkbeam (AR drawing and tracing)'
+Add '- Page: https://lewetech.info/apps/inkbeam/ · Google Play: https://play.google.com/store/apps/details?id=info.lewetech.inkbeam'
+Add '- Trace any photo onto paper with your phone camera. Turn a photo into a sketch, pencil drawing or outline; 49 ready-made pictures; lettering in five font styles; opacity, flip, grid, lock, flashlight and a light-box mode.'
+Add '- Price: free to download. Inkbeam Pro: EUR 2.99 a week after a 3-day free trial, or EUR 11.99 a year.'
+Add '- No account, no ads, no tracking. Android. Privacy: https://lewetech.info/apps/inkbeam/privacy.html'
+Add ''
+Add '## Sunleak (retro film camera)'
+Add '- Page: https://lewetech.info/apps/sunleak/ · Google Play: https://play.google.com/store/apps/details?id=info.lewetech.sunleak'
+Add '- A film camera in your pocket: 36 films in five groups (color, night, vintage, black and white, creative), shown live before you shoot; real film grain, halation glow, vignette, light leaks and the classic orange date stamp; timer, flash and front camera; edit any shot again; full-resolution photos in your gallery.'
+Add '- Price: EUR 4.49 once. No subscription.'
+Add '- No account, no ads, no tracking. Android. Privacy: https://lewetech.info/apps/sunleak/privacy.html'
+Add ''
+Add '## Tidyroll (swipe photo cleaner)'
+Add '- Page: https://lewetech.info/apps/tidyroll/ · Google Play: https://play.google.com/store/apps/details?id=info.lewetech.tidyroll'
+Add '- Swipe right to keep, left to delete, month by month. Undo any swipe; nothing is deleted before you confirm the bin. Finds similar photos; screenshots and videos in their own lists; shows the space you freed. Works offline.'
+Add '- Price: free to download. Tidyroll Pro: EUR 2.09 a week after a 3-day free trial, or EUR 29.99 a year.'
+Add '- No account, no ads, no tracking. Android. Privacy: https://lewetech.info/apps/tidyroll/privacy.html'
+Add ''
+Add '## Tunebird (tuner and metronome)'
+Add '- Page: https://lewetech.info/apps/tunebird/ · Google Play: https://play.google.com/store/apps/details?id=info.lewetech.tunebird'
+Add '- Chromatic tuner with a needle and a bird that smiles when you are in tune; guitar, bass, ukulele, violin, viola, cello and banjo tunings; metronome with accents, subdivisions and tap tempo; tone generator; A4 from 430 to 450 Hz; works offline.'
+Add '- Price: EUR 2.39 once. No subscription.'
+Add '- No account, no ads, no tracking. Android. Privacy: https://lewetech.info/apps/tunebird/privacy.html'
+Add ''
+Add '## Recallo (flashcards with spaced repetition)'
+Add '- Page: https://lewetech.info/apps/recallo/ · Google Play: https://play.google.com/store/apps/details?id=info.lewetech.recallo'
+Add '- Spaced repetition with Again, Hard, Good and Easy; your own decks or CSV and Anki (.apkg) import; streak, daily goal, retention and a calendar heatmap; text-to-speech; CSV export; works offline.'
+Add '- Price: EUR 8.99 once. No subscription.'
+Add '- No account, no ads, no tracking. Android. Privacy: https://lewetech.info/apps/recallo/privacy.html'
+Add ''
+Add '## Glowcut (video editor)'
+Add '- Website (22 languages): https://glowcut.lewetech.info/ · Browser version: https://glowcut.lewetech.info/app/'
+Add '- A full video editor for phone and computer: timeline, titles, transitions, effects, captions and export up to 4K. No watermark.'
+Add '- Platforms: in the browser, Windows and Linux now; Mac, Android and iPhone coming soon.'
+Add '- Price: 3 days free with every feature (no card, no account), then EUR 7.99 once or EUR 1.50 a month. An account is created only when you buy.'
+Add '- No ads, no tracking. Privacy: https://glowcut.lewetech.info/privacy.html · Terms: https://glowcut.lewetech.info/terms.html · Refunds: https://glowcut.lewetech.info/refund.html'
+if ($FriendspinLive) {
+Add ''
 Add '## Friendspin (friendship app)'
 Add '- Page (English): https://lewetech.info/friendspin.html · Finnish: https://lewetech.info/friendspin-fi.html'
 Add '- Status: coming soon to Android (Google Play), later to iPhone. Launching first among students in Tampere, Finland. The app is in Finnish and English.'
@@ -248,5 +301,6 @@ Add '- Privacy policy and account deletion: https://lewetech.info/friendspin-pri
 Add ''
 Add '### Friendspin FAQ'
 foreach ($f in $fsFaqEn) { Add "- Q: $($f[0])"; Add "  A: $($f[1])" }
+}
 [IO.File]::WriteAllText("$root\llms-full.txt", $L.ToString(), $utf8)
 "llms-full.txt built: $([math]::Round($L.Length/1KB)) KB"

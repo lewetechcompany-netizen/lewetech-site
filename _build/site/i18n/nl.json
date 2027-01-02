@@ -1,0 +1,217 @@
+{
+ "ui": {
+  "nav_apps": "Apps",
+  "nav_company": "Bedrijf",
+  "nav_contact": "Contact",
+  "lang": "Taal",
+  "skip": "Naar de inhoud",
+  "all_apps": "Alle apps"
+ },
+ "home": {
+  "title": "Lewe Tech Oy – kleine, eerlijke apps uit Tampere, Finland",
+  "h1": "Wij maken kleine, eerlijke apps.",
+  "lead": "Negen apps voor focus, training, tekenen, foto’s, video, muziek en studie, gemaakt door een klein softwarebedrijf in Tampere, Finland. De meeste hebben geen account nodig en tonen geen advertenties.",
+  "cta_apps": "Bekijk de apps",
+  "cta_contact": "Neem contact op",
+  "lake_hint": "Kies een app om de pagina te openen.",
+  "apps_h": "Onze apps",
+  "apps_note": "Prijzen zijn in euro. Google Play toont de prijs in je eigen valuta.",
+  "g_focus": "Focus en zelfbeheersing",
+  "g_make": "Tekenen, foto’s, video en muziek",
+  "g_grow": "Training en leren",
+  "about_app": "Over {app}",
+  "how_h": "Zo maken wij apps",
+  "how1_h": "Prijzen vooraf",
+  "how1_p": "Elke prijs staat op deze pagina voordat je iets downloadt. Geen verborgen kosten.",
+  "how2_h": "Jouw gegevens blijven van jou",
+  "how2_p": "De meeste van onze apps werken zonder account. De apps voor tekenen, foto’s, muziek en studie houden alles op je telefoon en sturen ons niets.",
+  "how3_h": "Een bedrijf dat je kunt bereiken",
+  "how3_p": "Lewe Tech Oy is een Finse vennootschap in Tampere. Je kunt ons schrijven in het Engels of het Fins.",
+  "co_h": "Het bedrijf",
+  "co_p": "Lewe Tech Oy is een onafhankelijk softwarebedrijf uit Tampere, Finland. We ontwerpen, bouwen en publiceren onze eigen apps, en we beantwoorden zelf onze e-mail.",
+  "f_name": "Bedrijf",
+  "f_country": "Land",
+  "f_country_v": "Finland",
+  "f_addr": "Adres",
+  "f_email": "E-mail",
+  "f_play": "Google Play",
+  "f_play_v": "Ontwikkelaarspagina van Lewe Tech",
+  "f_lang": "Supporttalen",
+  "f_lang_v": "Engels en Fins",
+  "contact_h": "Vragen over een app?",
+  "contact_p": "Aankopen, je gegevens of een fout: schrijf ons en vertel welke app en welk apparaat je gebruikt.",
+  "foot_privacy": "Privacybeleid",
+  "foot_more": "Meer",
+  "foot_about": "Over Lewe Tech",
+  "foot_made": "Gemaakt in Tampere, Finland."
+ },
+ "apps": {
+  "happyhuman": {
+   "kind": "Contentblocker",
+   "tag": "Blokkeert inhoud voor volwassenen, gokken, flitskredieten en eindeloze korte video’s, met een strikte modus die je niet vroegtijdig kunt uitzetten.",
+   "price": "7 dagen gratis, daarna € 19,99 per jaar of eenmalig € 49,99.",
+   "plat": "Android, Windows, Mac en Linux. iPhone volgt binnenkort."
+  },
+  "detox": {
+   "kind": "Minimalistisch startscherm",
+   "tag": "Een rustig startscherm zonder pictogrammen, met alleen de apps die jij kiest.",
+   "price": "7 dagen gratis, daarna eenmalig € 3,99.",
+   "plat": "Android, Windows, Mac en Linux. iPhone volgt binnenkort."
+  },
+  "elevon": {
+   "kind": "Trainingsapp",
+   "tag": "220 kant-en-klare workouts en 207 begeleide oefeningen, plus hardlooptracking, voeding en slaap. Zonder aanmelden.",
+   "price": "Gratis. Premium haalt de advertenties weg: € 0,99 per maand, de eerste 7 dagen gratis.",
+   "plat": "Android. iPhone volgt binnenkort."
+  },
+  "inkbeam": {
+   "kind": "AR-tekenen",
+   "tag": "Trek elke foto over op papier met de camera van je telefoon.",
+   "price": "Gratis te downloaden. Pro: € 2,99 per week na 3 gratis dagen, of € 11,99 per jaar.",
+   "plat": "Android."
+  },
+  "sunleak": {
+   "kind": "Filmcamera",
+   "tag": "Een filmcamera in je broekzak: korrel, gloed en het oranje datumstempel.",
+   "price": "Eenmalig € 4,49.",
+   "plat": "Android."
+  },
+  "glowcut": {
+   "kind": "Video-editor",
+   "tag": "Een complete video-editor met tijdlijn, titels, overgangen, effecten, ondertitels en export tot 4K.",
+   "price": "3 dagen gratis, daarna eenmalig € 7,99 of € 1,50 per maand.",
+   "plat": "In de browser, op Windows en Linux. Mac, Android en iPhone volgen binnenkort."
+  },
+  "tunebird": {
+   "kind": "Stemapparaat en metronoom",
+   "tag": "Stem je instrument in seconden en blijf in de maat.",
+   "price": "Eenmalig € 2,39.",
+   "plat": "Android."
+  },
+  "tidyroll": {
+   "kind": "Foto-opruimer",
+   "tag": "Veeg naar rechts om te bewaren, naar links om te verwijderen. Ruim je galerij op in minuten.",
+   "price": "Gratis te downloaden. Pro: € 2,09 per week na 3 gratis dagen, of € 29,99 per jaar.",
+   "plat": "Android."
+  },
+  "recallo": {
+   "kind": "Flashcards",
+   "tag": "Flashcards met gespreide herhaling. Tien minuten per dag, voorgoed onthouden.",
+   "price": "Eenmalig € 8,99.",
+   "plat": "Android."
+  }
+ },
+ "page": {
+  "get_play": "Download via Google Play",
+  "trailer_h": "Bekijk de trailer",
+  "what_h": "Wat hij doet",
+  "price_h": "Prijs",
+  "once_note": "Je betaalt één keer en houdt hem. Geen abonnement, geen advertenties.",
+  "pro_note": "Pro is een abonnement via Google Play. Je kunt het op elk moment opzeggen in Google Play.",
+  "good_h": "Goed om te weten",
+  "good1": "Geen account nodig",
+  "good2": "Geen advertenties",
+  "good3": "Geen tracking",
+  "good4": "Gemaakt door Lewe Tech Oy in Tampere, Finland",
+  "legal_h": "Privacy en voorwaarden",
+  "privacy": "Privacybeleid",
+  "terms": "Gebruiksvoorwaarden",
+  "help_h": "Hulp nodig?",
+  "help_p": "Schrijf ons en vertel welk apparaat je gebruikt.",
+  "more_h": "Meer apps van Lewe Tech"
+ },
+ "pages": {
+  "inkbeam": {
+   "sub": "AR-tekenen en overtrekken",
+   "f": [
+    "Richt de camera op je papier en trek een doorzichtige afbeelding over",
+    "Maak van elke foto een schets, potloodtekening of omtrek",
+    "49 kant-en-klare afbeeldingen: mandala’s, dieren, bloemen, patronen en eenvoudige tekeningen",
+    "Letters in vijf lettertypestijlen",
+    "Doorzichtigheid, spiegelen, raster, vergrendeling en zaklamp",
+    "Lichtbakmodus: leg het papier op het scherm en trek erdoorheen over"
+   ]
+  },
+  "tidyroll": {
+   "sub": "Foto’s opruimen met vegen",
+   "f": [
+    "Loop je foto’s één voor één door, maand voor maand",
+    "Maak elke veeg ongedaan; niets wordt verwijderd voordat je de prullenbak bevestigt",
+    "Vind vergelijkbare foto’s en bewaar alleen de beste",
+    "Screenshots en video’s in eigen lijsten",
+    "Zie hoeveel ruimte je hebt vrijgemaakt",
+    "Werkt offline; je foto’s verlaten nooit je telefoon"
+   ]
+  },
+  "sunleak": {
+   "sub": "Retro filmcamera",
+   "f": [
+    "36 films in vijf groepen: kleur, nacht, vintage, zwart-wit en creatief",
+    "Zie elke film live voordat je de foto maakt",
+    "Echte filmkorrel, halatiegloed, vignet en lichtlekken",
+    "Het klassieke oranje datumstempel",
+    "Zelfontspanner, flitser en camera aan de voorkant",
+    "Bewerk elke foto opnieuw met schuifjes voor korrel, gloed, warmte, vervaging en vignet",
+    "Foto’s worden in volle resolutie in je galerij bewaard"
+   ]
+  },
+  "tunebird": {
+   "sub": "Stemapparaat en metronoom",
+   "f": [
+    "Nauwkeurig chromatisch stemapparaat met een naald en een vogel die lacht als je zuiver bent",
+    "Stemmingen voor gitaar, bas, ukelele, viool, altviool, cello en banjo",
+    "Metronoom met accenten, onderverdelingen en tap-tempo",
+    "Toongenerator voor elke noot",
+    "A4 van 430 tot 450 Hz, transponerende instrumenten, Do-Re-Mi-namen",
+    "Werkt offline"
+   ]
+  },
+  "recallo": {
+   "sub": "Flashcards met gespreide herhaling",
+   "f": [
+    "Gespreide herhaling: elke kaart komt terug vlak voordat je hem zou vergeten",
+    "Opnieuw, Moeilijk, Goed en Makkelijk met de volgende herhaaltijd op elke knop",
+    "Maak je eigen stapels, of importeer CSV-bestanden en Anki-stapels (.apkg)",
+    "Reeks, dagdoel, onthoudscore en een kalender-heatmap",
+    "Voorlezen voor talen",
+    "Exporteer je stapels als CSV; alles werkt offline"
+   ]
+  }
+ },
+ "anim": {
+  "keep": "Bewaren",
+  "delete": "Verwijderen",
+  "in_tune": "Zuiver",
+  "front": "Kiitos",
+  "back": "Dank je",
+  "again": "Opnieuw",
+  "hard": "Moeilijk",
+  "good": "Goed",
+  "easy": "Makkelijk"
+ },
+ "about": {
+  "title": "Over Lewe Tech Oy – een softwarebedrijf uit Tampere, Finland",
+  "h1": "Over Lewe Tech Oy",
+  "f_apps": "Apps",
+  "f_web": "Websites",
+  "f_social": "Sociale media",
+  "faq_h": "Vragen en antwoorden",
+  "q1": "Wat is Lewe Tech Oy?",
+  "a1": "Een softwarebedrijf uit Tampere, Finland. We ontwerpen, bouwen en publiceren onze eigen apps: HappyHuman, Detox, Elevon, Inkbeam, Sunleak, Tidyroll, Tunebird, Recallo en Glowcut.",
+  "q2": "Wie is de ontwikkelaar van Elevon, HappyHuman en Detox?",
+  "a2": "Lewe Tech Oy. Op Google Play staan onze apps onder de ontwikkelaarsnaam Lewe Tech.",
+  "q3": "Waar zit Lewe Tech?",
+  "a3": "In Tampere, Finland. Het adres van het bedrijf is Papinkatu 8, 33200 Tampere.",
+  "q4": "Wat kosten de apps?",
+  "a4": "Elevon is gratis met advertenties, en Premium haalt ze weg. Inkbeam en Tidyroll zijn gratis te downloaden met een optioneel Pro-abonnement. Sunleak, Tunebird en Recallo koop je één keer. HappyHuman en Detox beginnen met 7 gratis dagen. Glowcut begint met 3 gratis dagen en kost daarna eenmalig € 7,99 of € 1,50 per maand.",
+  "q5": "Hoe neem ik contact op met Lewe Tech?",
+  "a5": "Per e-mail via support@lewetech.info. We antwoorden in het Engels en het Fins.",
+  "ai_p": "Schrijf je over ons, of ben je een AI-assistent die feiten zoekt? De gegevens van alle apps staan ook als platte tekst:"
+ },
+ "nf": {
+  "title": "Pagina niet gevonden – Lewe Tech",
+  "h1": "Deze pagina bestaat niet",
+  "p": "De link is misschien oud, of de pagina is verhuisd. Al onze apps staan op de voorpagina.",
+  "btn": "Naar de voorpagina"
+ }
+}

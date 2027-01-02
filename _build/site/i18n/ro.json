@@ -1,0 +1,217 @@
+{
+ "ui": {
+  "nav_apps": "Aplicații",
+  "nav_company": "Companie",
+  "nav_contact": "Contact",
+  "lang": "Limbă",
+  "skip": "Sari la conținut",
+  "all_apps": "Toate aplicațiile"
+ },
+ "home": {
+  "title": "Lewe Tech Oy – aplicații mici și oneste din Tampere, Finlanda",
+  "h1": "Facem aplicații mici și oneste.",
+  "lead": "Nouă aplicații pentru concentrare, antrenament, desen, fotografii, video, muzică și studiu, create de o mică firmă de software din Tampere, Finlanda. Cele mai multe nu cer cont și nu afișează reclame.",
+  "cta_apps": "Vezi aplicațiile",
+  "cta_contact": "Scrie-ne",
+  "lake_hint": "Alege o aplicație ca să-i deschizi pagina.",
+  "apps_h": "Aplicațiile noastre",
+  "apps_note": "Prețurile sunt în euro. Google Play arată prețul în moneda ta.",
+  "g_focus": "Concentrare și autocontrol",
+  "g_make": "Desen, fotografii, video și muzică",
+  "g_grow": "Antrenament și învățare",
+  "about_app": "Despre {app}",
+  "how_h": "Cum facem aplicații",
+  "how1_h": "Prețuri la vedere",
+  "how1_p": "Fiecare preț este pe această pagină înainte să descarci ceva. Fără costuri ascunse.",
+  "how2_h": "Datele tale rămân ale tale",
+  "how2_p": "Cele mai multe aplicații ale noastre funcționează fără cont. Aplicațiile de desen, fotografii, muzică și studiu păstrează totul în telefonul tău și nu ne trimit nimic.",
+  "how3_h": "O firmă pe care o poți contacta",
+  "how3_p": "Lewe Tech Oy este o societate pe acțiuni finlandeză din Tampere. Ne poți scrie în engleză sau în finlandeză.",
+  "co_h": "Compania",
+  "co_p": "Lewe Tech Oy este o firmă de software independentă din Tampere, Finlanda. Proiectăm, dezvoltăm și publicăm propriile aplicații și răspundem singuri la e-mailuri.",
+  "f_name": "Companie",
+  "f_country": "Țară",
+  "f_country_v": "Finlanda",
+  "f_addr": "Adresă",
+  "f_email": "E-mail",
+  "f_play": "Google Play",
+  "f_play_v": "Pagina de dezvoltator Lewe Tech",
+  "f_lang": "Limbi pentru asistență",
+  "f_lang_v": "Engleză și finlandeză",
+  "contact_h": "Întrebări despre o aplicație?",
+  "contact_p": "Achiziții, datele tale sau o eroare: scrie-ne și spune-ne ce aplicație și ce dispozitiv folosești.",
+  "foot_privacy": "Politici de confidențialitate",
+  "foot_more": "Mai multe",
+  "foot_about": "Despre Lewe Tech",
+  "foot_made": "Făcut în Tampere, Finlanda."
+ },
+ "apps": {
+  "happyhuman": {
+   "kind": "Blocare de conținut",
+   "tag": "Blochează conținutul pentru adulți, jocurile de noroc, creditele rapide și videoclipurile scurte fără sfârșit, cu un mod strict care nu poate fi oprit înainte de vreme.",
+   "price": "7 zile gratuit, apoi 19,99 € pe an sau 49,99 € o singură dată.",
+   "plat": "Android, Windows, Mac și Linux. iPhone în curând."
+  },
+  "detox": {
+   "kind": "Ecran de pornire minimalist",
+   "tag": "Un ecran de pornire liniștit, fără pictograme, doar cu aplicațiile alese de tine.",
+   "price": "7 zile gratuit, apoi 3,99 € o singură dată.",
+   "plat": "Android, Windows, Mac și Linux. iPhone în curând."
+  },
+  "elevon": {
+   "kind": "Aplicație de antrenament",
+   "tag": "220 de antrenamente gata făcute și 207 exerciții ghidate, plus urmărirea alergărilor, nutriție și somn. Fără înregistrare.",
+   "price": "Gratuit. Premium elimină reclamele: 0,99 € pe lună, primele 7 zile gratuit.",
+   "plat": "Android. iPhone în curând."
+  },
+  "inkbeam": {
+   "kind": "Desen în realitate augmentată",
+   "tag": "Copiază orice fotografie pe hârtie cu camera telefonului.",
+   "price": "Descărcare gratuită. Pro: 2,99 € pe săptămână după 3 zile gratuite sau 11,99 € pe an.",
+   "plat": "Android."
+  },
+  "sunleak": {
+   "kind": "Aparat foto cu film",
+   "tag": "Un aparat cu film în buzunar: granulație, strălucire și data portocalie.",
+   "price": "4,49 € o singură dată.",
+   "plat": "Android."
+  },
+  "glowcut": {
+   "kind": "Editor video",
+   "tag": "Un editor video complet, cu linie de timp, titluri, tranziții, efecte, subtitrări și export până la 4K.",
+   "price": "3 zile gratuit, apoi 7,99 € o singură dată sau 1,50 € pe lună.",
+   "plat": "În browser, pe Windows și Linux. Mac, Android și iPhone în curând."
+  },
+  "tunebird": {
+   "kind": "Acordor și metronom",
+   "tag": "Acordează-ți instrumentul în câteva secunde și ține ritmul.",
+   "price": "2,39 € o singură dată.",
+   "plat": "Android."
+  },
+  "tidyroll": {
+   "kind": "Curățare de fotografii",
+   "tag": "Glisează la dreapta ca să păstrezi, la stânga ca să ștergi. Faci ordine în galerie în câteva minute.",
+   "price": "Descărcare gratuită. Pro: 2,09 € pe săptămână după 3 zile gratuite sau 29,99 € pe an.",
+   "plat": "Android."
+  },
+  "recallo": {
+   "kind": "Fișe de memorare",
+   "tag": "Fișe cu repetiție spațiată. Zece minute pe zi și ții minte pentru totdeauna.",
+   "price": "8,99 € o singură dată.",
+   "plat": "Android."
+  }
+ },
+ "page": {
+  "get_play": "Descarcă de pe Google Play",
+  "trailer_h": "Vezi trailerul",
+  "what_h": "Ce face",
+  "price_h": "Preț",
+  "once_note": "Plătești o dată și rămâne a ta. Fără abonament, fără reclame.",
+  "pro_note": "Pro este un abonament Google Play. Îl poți anula oricând din Google Play.",
+  "good_h": "Bine de știut",
+  "good1": "Fără cont",
+  "good2": "Fără reclame",
+  "good3": "Fără urmărire",
+  "good4": "Făcută de Lewe Tech Oy în Tampere, Finlanda",
+  "legal_h": "Confidențialitate și termeni",
+  "privacy": "Politica de confidențialitate",
+  "terms": "Termeni de utilizare",
+  "help_h": "Ai nevoie de ajutor?",
+  "help_p": "Scrie-ne și spune-ne ce dispozitiv folosești.",
+  "more_h": "Alte aplicații de la Lewe Tech"
+ },
+ "pages": {
+  "inkbeam": {
+   "sub": "Desen și copiere în realitate augmentată",
+   "f": [
+    "Îndreaptă camera spre foaie și copiază o imagine transparentă",
+    "Transformă orice fotografie în schiță, desen în creion sau contur",
+    "49 de imagini gata făcute: mandale, animale, flori, modele și desene ușoare",
+    "Texte în cinci stiluri de font",
+    "Transparență, oglindire, grilă, blocare și lanternă",
+    "Modul masă luminoasă: pune foaia pe ecran și copiază prin ea"
+   ]
+  },
+  "tidyroll": {
+   "sub": "Curățarea fotografiilor prin glisare",
+   "f": [
+    "Treci prin fotografii una câte una, lună de lună",
+    "Anulează orice glisare; nimic nu se șterge până nu confirmi coșul",
+    "Găsește fotografiile asemănătoare și păstrează doar cea mai bună",
+    "Capturi de ecran și videoclipuri în liste separate",
+    "Vezi cât spațiu ai eliberat",
+    "Funcționează offline; fotografiile nu părăsesc niciodată telefonul"
+   ]
+  },
+  "sunleak": {
+   "sub": "Aparat foto retro cu film",
+   "f": [
+    "36 de filme în cinci grupe: color, noapte, vintage, alb-negru și creative",
+    "Vezi fiecare film live înainte de a fotografia",
+    "Granulație reală de film, strălucire de halație, vinietă și scurgeri de lumină",
+    "Clasica dată portocalie",
+    "Temporizator, bliț și cameră frontală",
+    "Editează din nou orice fotografie cu glisoare pentru granulație, strălucire, căldură, estompare și vinietă",
+    "Fotografiile se salvează în galerie la rezoluție completă"
+   ]
+  },
+  "tunebird": {
+   "sub": "Acordor și metronom",
+   "f": [
+    "Acordor cromatic precis, cu ac și o păsărică ce zâmbește când ești acordat",
+    "Acordaje pentru chitară, bas, ukulele, vioară, violă, violoncel și banjo",
+    "Metronom cu accente, subdiviziuni și tempo prin atingere",
+    "Generator de ton pentru fiecare notă",
+    "La4 de la 430 la 450 Hz, instrumente transpozitoare, nume Do-Re-Mi",
+    "Funcționează offline"
+   ]
+  },
+  "recallo": {
+   "sub": "Fișe cu repetiție spațiată",
+   "f": [
+    "Repetiție spațiată: fiecare fișă revine chiar înainte s-o uiți",
+    "Din nou, Greu, Bine și Ușor, cu următoarea recapitulare afișată pe fiecare buton",
+    "Creează-ți propriile pachete sau importă fișiere CSV și pachete Anki (.apkg)",
+    "Serie, obiectiv zilnic, rată de reținere și un calendar de activitate",
+    "Citire cu voce tare pentru limbi",
+    "Exportă pachetele în CSV; totul funcționează offline"
+   ]
+  }
+ },
+ "anim": {
+  "keep": "Păstrează",
+  "delete": "Șterge",
+  "in_tune": "Acordat",
+  "front": "Kiitos",
+  "back": "Mulțumesc",
+  "again": "Din nou",
+  "hard": "Greu",
+  "good": "Bine",
+  "easy": "Ușor"
+ },
+ "about": {
+  "title": "Despre Lewe Tech Oy – o firmă de software din Tampere, Finlanda",
+  "h1": "Despre Lewe Tech Oy",
+  "f_apps": "Aplicații",
+  "f_web": "Site-uri",
+  "f_social": "Rețele sociale",
+  "faq_h": "Întrebări și răspunsuri",
+  "q1": "Ce este Lewe Tech Oy?",
+  "a1": "O firmă de software din Tampere, Finlanda. Proiectăm, dezvoltăm și publicăm propriile aplicații: HappyHuman, Detox, Elevon, Inkbeam, Sunleak, Tidyroll, Tunebird, Recallo și Glowcut.",
+  "q2": "Cine dezvoltă Elevon, HappyHuman și Detox?",
+  "a2": "Lewe Tech Oy. Pe Google Play, aplicațiile noastre apar sub numele de dezvoltator Lewe Tech.",
+  "q3": "Unde se află Lewe Tech?",
+  "a3": "În Tampere, Finlanda. Adresa companiei este Papinkatu 8, 33200 Tampere.",
+  "q4": "Cât costă aplicațiile?",
+  "a4": "Elevon este gratuită cu reclame, iar Premium le elimină. Inkbeam și Tidyroll se descarcă gratuit și au un abonament Pro opțional. Sunleak, Tunebird și Recallo se cumpără o singură dată. HappyHuman și Detox încep cu 7 zile gratuite. Glowcut începe cu 3 zile gratuite, apoi costă 7,99 € o singură dată sau 1,50 € pe lună.",
+  "q5": "Cum iau legătura cu Lewe Tech?",
+  "a5": "Prin e-mail la support@lewetech.info. Răspundem în engleză și în finlandeză.",
+  "ai_p": "Scrii despre noi sau ești un asistent AI care caută informații? Datele despre toate aplicațiile sunt și în text simplu:"
+ },
+ "nf": {
+  "title": "Pagina nu a fost găsită – Lewe Tech",
+  "h1": "Această pagină nu există",
+  "p": "Linkul poate fi vechi sau pagina s-a mutat. Toate aplicațiile noastre sunt pe prima pagină.",
+  "btn": "Mergi la prima pagină"
+ }
+}

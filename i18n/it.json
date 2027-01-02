@@ -1,0 +1,217 @@
+{
+ "ui": {
+  "nav_apps": "App",
+  "nav_company": "Azienda",
+  "nav_contact": "Contatti",
+  "lang": "Lingua",
+  "skip": "Vai al contenuto",
+  "all_apps": "Tutte le app"
+ },
+ "home": {
+  "title": "Lewe Tech Oy – app piccole e oneste da Tampere, Finlandia",
+  "h1": "Facciamo app piccole e oneste.",
+  "lead": "Nove app per concentrazione, allenamento, disegno, foto, video, musica e studio, create da una piccola software house di Tampere, in Finlandia. La maggior parte non richiede un account e non mostra pubblicità.",
+  "cta_apps": "Scopri le app",
+  "cta_contact": "Scrivici",
+  "lake_hint": "Scegli un’app per aprire la sua pagina.",
+  "apps_h": "Le nostre app",
+  "apps_note": "Prezzi in euro. Google Play mostra il prezzo nella tua valuta.",
+  "g_focus": "Concentrazione e autocontrollo",
+  "g_make": "Disegno, foto, video e musica",
+  "g_grow": "Allenamento e apprendimento",
+  "about_app": "Scopri {app}",
+  "how_h": "Come facciamo le app",
+  "how1_h": "Prezzi chiari da subito",
+  "how1_p": "Ogni prezzo è su questa pagina prima che tu scarichi qualcosa. Nessun costo nascosto.",
+  "how2_h": "I tuoi dati restano tuoi",
+  "how2_p": "La maggior parte delle nostre app funziona senza account. Le app per disegno, foto, musica e studio tengono tutto sul tuo telefono e non ci inviano nulla.",
+  "how3_h": "Un’azienda che puoi contattare",
+  "how3_p": "Lewe Tech Oy è una società finlandese a responsabilità limitata con sede a Tampere. Puoi scriverci in inglese o in finlandese.",
+  "co_h": "L’azienda",
+  "co_p": "Lewe Tech Oy è una software house indipendente di Tampere, in Finlandia. Progettiamo, sviluppiamo e pubblichiamo le nostre app, e rispondiamo noi stessi alle email.",
+  "f_name": "Società",
+  "f_country": "Paese",
+  "f_country_v": "Finlandia",
+  "f_addr": "Indirizzo",
+  "f_email": "Email",
+  "f_play": "Google Play",
+  "f_play_v": "Pagina sviluppatore di Lewe Tech",
+  "f_lang": "Lingue dell’assistenza",
+  "f_lang_v": "Inglese e finlandese",
+  "contact_h": "Domande su un’app?",
+  "contact_p": "Acquisti, i tuoi dati o un errore: scrivici indicando l’app e il dispositivo che usi.",
+  "foot_privacy": "Informative sulla privacy",
+  "foot_more": "Altro",
+  "foot_about": "Chi è Lewe Tech",
+  "foot_made": "Fatto a Tampere, Finlandia."
+ },
+ "apps": {
+  "happyhuman": {
+   "kind": "Blocco dei contenuti",
+   "tag": "Blocca contenuti per adulti, gioco d’azzardo, prestiti veloci e video brevi senza fine, con una modalità rigida che non si può disattivare prima del tempo.",
+   "price": "7 giorni gratis, poi 19,99 € all’anno o 49,99 € una tantum.",
+   "plat": "Android, Windows, Mac e Linux. iPhone in arrivo."
+  },
+  "detox": {
+   "kind": "Schermata home minimalista",
+   "tag": "Una schermata home tranquilla, senza icone, con solo le app che scegli tu.",
+   "price": "7 giorni gratis, poi 3,99 € una tantum.",
+   "plat": "Android, Windows, Mac e Linux. iPhone in arrivo."
+  },
+  "elevon": {
+   "kind": "App di allenamento",
+   "tag": "220 allenamenti pronti e 207 esercizi guidati, più tracciamento della corsa, alimentazione e sonno. Senza registrazione.",
+   "price": "Gratis. Premium toglie la pubblicità: 0,99 € al mese, i primi 7 giorni gratis.",
+   "plat": "Android. iPhone in arrivo."
+  },
+  "inkbeam": {
+   "kind": "Disegno in realtà aumentata",
+   "tag": "Ricalca qualsiasi foto su carta con la fotocamera del telefono.",
+   "price": "Download gratuito. Pro: 2,99 € a settimana dopo 3 giorni gratis, oppure 11,99 € all’anno.",
+   "plat": "Android."
+  },
+  "sunleak": {
+   "kind": "Fotocamera a pellicola",
+   "tag": "Una fotocamera a pellicola in tasca: grana, bagliore e la data arancione.",
+   "price": "4,49 € una tantum.",
+   "plat": "Android."
+  },
+  "glowcut": {
+   "kind": "Editor video",
+   "tag": "Un editor video completo con timeline, titoli, transizioni, effetti, sottotitoli ed esportazione fino al 4K.",
+   "price": "3 giorni gratis, poi 7,99 € una tantum o 1,50 € al mese.",
+   "plat": "Nel browser, su Windows e Linux. Mac, Android e iPhone in arrivo."
+  },
+  "tunebird": {
+   "kind": "Accordatore e metronomo",
+   "tag": "Accorda il tuo strumento in pochi secondi e tieni il tempo.",
+   "price": "2,39 € una tantum.",
+   "plat": "Android."
+  },
+  "tidyroll": {
+   "kind": "Pulizia foto",
+   "tag": "Scorri a destra per tenere, a sinistra per eliminare. Riordina la galleria in pochi minuti.",
+   "price": "Download gratuito. Pro: 2,09 € a settimana dopo 3 giorni gratis, oppure 29,99 € all’anno.",
+   "plat": "Android."
+  },
+  "recallo": {
+   "kind": "Flashcard",
+   "tag": "Flashcard con ripetizione dilazionata. Dieci minuti al giorno, ricordato per sempre.",
+   "price": "8,99 € una tantum.",
+   "plat": "Android."
+  }
+ },
+ "page": {
+  "get_play": "Disponibile su Google Play",
+  "trailer_h": "Guarda il trailer",
+  "what_h": "Cosa fa",
+  "price_h": "Prezzo",
+  "once_note": "Paghi una volta e resta tua. Niente abbonamento, niente pubblicità.",
+  "pro_note": "Pro è un abbonamento Google Play. Puoi annullarlo quando vuoi in Google Play.",
+  "good_h": "Buono a sapersi",
+  "good1": "Nessun account",
+  "good2": "Nessuna pubblicità",
+  "good3": "Nessun tracciamento",
+  "good4": "Creata da Lewe Tech Oy a Tampere, Finlandia",
+  "legal_h": "Privacy e termini",
+  "privacy": "Informativa sulla privacy",
+  "terms": "Termini di utilizzo",
+  "help_h": "Serve aiuto?",
+  "help_p": "Scrivici e indicaci il dispositivo che usi.",
+  "more_h": "Altre app di Lewe Tech"
+ },
+ "pages": {
+  "inkbeam": {
+   "sub": "Disegno e ricalco in realtà aumentata",
+   "f": [
+    "Punta la fotocamera sul foglio e ricalca un’immagine trasparente",
+    "Trasforma qualsiasi foto in schizzo, disegno a matita o contorno",
+    "49 immagini pronte: mandala, animali, fiori, motivi e disegni facili",
+    "Scritte in cinque stili di carattere",
+    "Opacità, specchio, griglia, blocco e torcia",
+    "Modalità tavolo luminoso: appoggia il foglio sullo schermo e ricalca attraverso"
+   ]
+  },
+  "tidyroll": {
+   "sub": "Pulizia delle foto con uno scorrimento",
+   "f": [
+    "Passa le foto una alla volta, mese per mese",
+    "Annulla qualsiasi scorrimento; nulla viene eliminato finché non confermi il cestino",
+    "Trova le foto simili e tieni solo la migliore",
+    "Screenshot e video in liste separate",
+    "Guarda quanto spazio hai liberato",
+    "Funziona offline; le tue foto non lasciano mai il telefono"
+   ]
+  },
+  "sunleak": {
+   "sub": "Fotocamera a pellicola retrò",
+   "f": [
+    "36 pellicole in cinque gruppi: colore, notte, vintage, bianco e nero, creative",
+    "Vedi ogni pellicola dal vivo prima di scattare",
+    "Vera grana della pellicola, alone di alonatura, vignettatura e infiltrazioni di luce",
+    "La classica data arancione",
+    "Autoscatto, flash e fotocamera frontale",
+    "Rimodifica ogni scatto con cursori per grana, bagliore, calore, sbiadimento e vignettatura",
+    "Le foto vengono salvate nella galleria a piena risoluzione"
+   ]
+  },
+  "tunebird": {
+   "sub": "Accordatore e metronomo",
+   "f": [
+    "Accordatore cromatico preciso con lancetta e un uccellino che sorride quando sei intonato",
+    "Accordature per chitarra, basso, ukulele, violino, viola, violoncello e banjo",
+    "Metronomo con accenti, suddivisioni e tap tempo",
+    "Generatore di toni per ogni nota",
+    "La4 da 430 a 450 Hz, strumenti traspositori, nomi Do-Re-Mi",
+    "Funziona offline"
+   ]
+  },
+  "recallo": {
+   "sub": "Flashcard con ripetizione dilazionata",
+   "f": [
+    "Ripetizione dilazionata: ogni carta torna proprio prima che tu la dimentichi",
+    "Ancora, Difficile, Bene e Facile, con il prossimo ripasso indicato su ogni pulsante",
+    "Crea i tuoi mazzi o importa file CSV e mazzi Anki (.apkg)",
+    "Serie, obiettivo giornaliero, tasso di memorizzazione e calendario delle attività",
+    "Sintesi vocale per le lingue",
+    "Esporta i mazzi in CSV; tutto funziona offline"
+   ]
+  }
+ },
+ "anim": {
+  "keep": "Tieni",
+  "delete": "Elimina",
+  "in_tune": "Intonato",
+  "front": "Kiitos",
+  "back": "Grazie",
+  "again": "Ancora",
+  "hard": "Difficile",
+  "good": "Bene",
+  "easy": "Facile"
+ },
+ "about": {
+  "title": "Chi è Lewe Tech Oy – una software house di Tampere, Finlandia",
+  "h1": "Chi è Lewe Tech Oy",
+  "f_apps": "App",
+  "f_web": "Siti web",
+  "f_social": "Social",
+  "faq_h": "Domande e risposte",
+  "q1": "Che cos’è Lewe Tech Oy?",
+  "a1": "Una software house di Tampere, in Finlandia. Progettiamo, sviluppiamo e pubblichiamo le nostre app: HappyHuman, Detox, Elevon, Inkbeam, Sunleak, Tidyroll, Tunebird, Recallo e Glowcut.",
+  "q2": "Chi sviluppa Elevon, HappyHuman e Detox?",
+  "a2": "Lewe Tech Oy. Su Google Play le nostre app compaiono con il nome sviluppatore Lewe Tech.",
+  "q3": "Dove si trova Lewe Tech?",
+  "a3": "A Tampere, in Finlandia. L’indirizzo della società è Papinkatu 8, 33200 Tampere.",
+  "q4": "Quanto costano le app?",
+  "a4": "Elevon è gratis con pubblicità, e Premium la toglie. Inkbeam e Tidyroll si scaricano gratis e hanno un abbonamento Pro facoltativo. Sunleak, Tunebird e Recallo si acquistano una volta sola. HappyHuman e Detox iniziano con 7 giorni gratis. Glowcut inizia con 3 giorni gratis, poi costa 7,99 € una tantum o 1,50 € al mese.",
+  "q5": "Come contatto Lewe Tech?",
+  "a5": "Via email a support@lewetech.info. Rispondiamo in inglese e in finlandese.",
+  "ai_p": "Scrivi di noi, o sei un assistente IA in cerca di dati? Le informazioni su tutte le app sono disponibili anche in testo semplice:"
+ },
+ "nf": {
+  "title": "Pagina non trovata – Lewe Tech",
+  "h1": "Questa pagina non esiste",
+  "p": "Il link potrebbe essere vecchio, oppure la pagina è stata spostata. Tutte le nostre app sono nella pagina iniziale.",
+  "btn": "Vai alla pagina iniziale"
+ }
+}
