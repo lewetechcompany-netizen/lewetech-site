@@ -4,6 +4,11 @@
 Run:  python3 _build/site/build.py
 Text: _build/site/en.json (English, baked into the HTML) and
       _build/site/i18n/<lang>.json (the other 32 languages, copied to /i18n/).
+The home page and the five app pages also exist ready-made in every language (/fi/, /fi/apps/recallo/ ...),
+so that search engines and AI assistants can read them without JavaScript. lt.js sends visitors to their own language.
+      _build/site/descriptions.json: the long descriptions of the App Store texts
+      _build/site/faq.json: questions and answers of the app pages (where a language has none, there is no section)
+      _build/site/stores.json: App Store ids (apple_live = approved) and the versions for computers
 Jekyll does not publish folders that start with "_", so this tooling stays private.
 """
 import json, os, html, math, shutil, datetime, colorsys
@@ -22,11 +27,24 @@ TODAY = datetime.date.today().isoformat()
 YEAR = datetime.date.today().year
 
 def esc(s): return html.escape(s, quote=True)
+LANG, CUR = "en", E          # the language that is being built
+STORES = json.load(open(os.path.join(HERE, "stores.json"), encoding="utf-8"))
+DESC = json.load(open(os.path.join(HERE, "descriptions.json"), encoding="utf-8"))
+FAQ = json.load(open(os.path.join(HERE, "faq.json"), encoding="utf-8"))
+RTL = {"ar", "he", "fa", "ur"}
 def T(key):
-    v = E
-    for k in key.split("."):
-        v = v[int(k)] if isinstance(v, list) else v[k]
-    return v
+    for v in (CUR, E):
+        try:
+            for k in key.split("."):
+                v = v[int(k)] if isinstance(v, list) else v[k]
+            return v
+        except (KeyError, IndexError):
+            pass
+    raise KeyError(key)
+def base(lang=None):
+    """The start of the addresses in a language: "" or "/fi"."""
+    lang = lang or LANG
+    return "" if lang == "en" else "/" + lang
 
 # ---------------------------------------------------------------- apps
 APPS = [
@@ -75,6 +93,9 @@ APPS = [
 BY = {a["k"]: a for a in APPS}
 GROUPS = ["g_focus", "g_make", "g_grow"]
 PAGES = ["inkbeam", "tidyroll", "sunleak", "tunebird", "recallo"]
+GUIDE = json.load(open(os.path.join(HERE, "guides.json"), encoding="utf-8"))   # English articles, one per app
+GUIDE_DATE = "2027-01-02"   # when the prices of the other apps were looked up
+GUIDES = {k: (g["slug"], g["link"]) for k, g in GUIDE.items()}
 
 def lum(hexc):
     r, g, b = [int(hexc[i:i + 2], 16) / 255 for i in (1, 3, 5)]
@@ -96,7 +117,12 @@ def button_colour(a):
 for a in APPS: a["btn"] = button_colour(a)
 
 # ---------------------------------------------------------------- shared pieces
-def head(title_key, title, desc_key, desc, canonical, og_image, extra="", og_size=(1200, 630)):
+def head(title_key, title, desc_key, desc, canonical, og_image, extra="", og_size=(1200, 630), path=None):
+    """path: the address without the language, for pages that exist in every language."""
+    if path is not None:
+        canonical = SITE + base() + path
+        extra = "\n".join(f'<link rel="alternate" hreflang="{c}" href="{SITE}{base(c)}{path}">' for c, _ in LANG_NAMES) \
+            + f'\n<link rel="alternate" hreflang="x-default" href="{SITE}{path}">\n' + extra
     t = f'<title data-i="{title_key}">{esc(title)}</title>' if title_key else f"<title>{esc(title)}</title>"
     d = (f'<meta name="description" content="{esc(desc)}" data-ia="content={desc_key}">' if desc_key
          else f'<meta name="description" content="{esc(desc)}">')
@@ -109,6 +135,7 @@ def head(title_key, title, desc_key, desc, canonical, og_image, extra="", og_siz
 <meta name="theme-color" content="#FFFFFF">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Lewe Tech">
+<meta property="og:locale" content="{LANG.replace("-", "_")}">
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:url" content="{canonical}">
@@ -129,7 +156,8 @@ LANG_NAMES = [("en", "English"), ("fi", "Suomi"), ("sv", "Svenska"), ("no", "Nor
     ("ar", "العربية"), ("he", "עברית"), ("fa", "فارسی"), ("ur", "اردو"), ("hi", "हिन्दी"),
     ("bn", "বাংলা"), ("id", "Bahasa Indonesia"), ("vi", "Tiếng Việt"), ("th", "ไทย"),
     ("zh", "简体中文"), ("zh-TW", "繁體中文"), ("ja", "日本語"), ("ko", "한국어")]
-LANG_OPTIONS = "".join(f'<option value="{c}" lang="{c}">{n}</option>' for c, n in LANG_NAMES)
+def lang_options():
+    return "".join(f'<option value="{c}" lang="{c}"{" selected" if c == LANG else ""}>{n}</option>' for c, n in LANG_NAMES)
 
 def topbar(links):
     nav = "".join(f'<a href="{h}" data-i="{k}">{esc(T(k))}</a>' for h, k in links)
@@ -137,7 +165,7 @@ def topbar(links):
 <header class="top"><div class="wrap">
 <a class="brand" href="/"><img src="/logo.png" alt="" width="32" height="32">Lewe Tech</a>
 <nav aria-label="Lewe Tech">{nav}</nav>
-<select class="lang" aria-label="{esc(T("ui.lang"))}" data-ia="aria-label=ui.lang">{LANG_OPTIONS}</select>
+<select class="lang" aria-label="{esc(T("ui.lang"))}" data-ia="aria-label=ui.lang">{lang_options()}</select>
 </div></header>"""
 
 def footer():
@@ -238,13 +266,13 @@ def home_ld():
          "sameAs": [PLAY_DEV] + [u for _, u in SOCIAL] + ["https://happyhuman.info/"],
          "contactPoint": {"@type": "ContactPoint", "contactType": "customer support", "email": MAIL,
                           "availableLanguage": ["English", "Finnish"]},
-         "description": "Independent software company from Tampere, Finland. It makes the apps HappyHuman, Detox, Elevon, Inkbeam, Sunleak, Tidyroll, Tunebird, Recallo and Glowcut.",
+         "description": "Independent software company from Tampere, Finland. It makes the apps HappyHuman, Detox, Elevon, Inkbeam, Sunleak, Rollibri, Tunebird, Recallo and Glowcut.",
          "foundingLocation": {"@type": "Place", "name": "Tampere, Finland"},
          "address": {"@type": "PostalAddress", "streetAddress": "Papinkatu 8", "postalCode": "33200",
                      "addressLocality": "Tampere", "addressCountry": "FI"},
          "areaServed": "Worldwide"},
         {"@type": "WebSite", "@id": f"{SITE}/#site", "url": f"{SITE}/", "name": "Lewe Tech",
-         "publisher": {"@id": f"{SITE}/#org"}, "inLanguage": "en"},
+         "publisher": {"@id": f"{SITE}/#org"}, "inLanguage": LANG},
         {"@type": "ItemList", "name": "Apps by Lewe Tech Oy", "itemListElement": apps},
     ]
     return json.dumps({"@context": "https://schema.org", "@graph": g}, ensure_ascii=False)
@@ -276,7 +304,7 @@ def build_home():
 <!-- Built by _build/site/build.py: edit _build/site/en.json and _build/site/i18n/*.json, then run python3 _build/site/build.py -->
 <html lang="en" data-built-by="lewetech-site">
 <head>
-{head("home.title", T("home.title"), "home.lead", T("home.lead"), SITE + "/", SITE + "/assets/og/home.jpg", extra)}
+{head("home.title", T("home.title"), "home.lead", T("home.lead"), SITE + "/", SITE + "/assets/og/home.jpg", extra, path="/")}
 </head>
 <body>
 {topbar([("#apps", "ui.nav_apps"), ("#about", "ui.nav_company"), ("#contact", "ui.nav_contact")])}
@@ -384,16 +412,70 @@ def demo(k):
 PLAY_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6 3.8v16.4c0 .8.9 1.3 1.6.9l13-8.2c.6-.4.6-1.3 0-1.7l-13-8.2C6.9 2.5 6 3 6 3.8z"/></svg>'
 CHECK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M5 12.5l4.5 4.5L19 7.5"/></svg>'
 
+APPLE_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>'
+
+def files(k):
+    """The files for computers: (name, address), or None."""
+    d = STORES.get(k, {})
+    if not d.get("version"): return None
+    n = d["desktop"]; u = f"/apps/{n.lower()}/download/"
+    return [(f, u + f) for f in (f"{n}-Setup.exe", f"{n}-linux-amd64.deb", f"{n}-linux-x64.tar.gz")]
+
+def apple_url(k):
+    d = STORES.get(k, {})
+    return f'https://apps.apple.com/app/id{d["apple"]}' if d.get("apple_live") else None
+
 def app_ld(a):
-    url = f"{SITE}/apps/{a.get('slug', a['k'])}/"
-    g = [{"@type": "MobileApplication", "@id": url + "#app", "name": a["full"], "alternateName": a["name"],
-          "url": url, "operatingSystem": "Android", "applicationCategory": a["cat"],
-          "description": T(f"apps.{a['k']}.tag"), "installUrl": a["play"], "downloadUrl": a["play"],
-          "image": f"{SITE}/{a['icon']}",
-          "offers": {"@type": "Offer", "price": a["price"], "priceCurrency": "EUR"},
-          "publisher": {"@id": f"{SITE}/#org"}},
+    k = a["k"]; url = f"{SITE}{base()}/apps/{a.get('slug', k)}/"
+    main = f"{SITE}/apps/{a.get('slug', k)}/"
+    systems, links = ["Android"], [a["play"]]
+    offers = [{"@type": "Offer", "price": a["price"], "priceCurrency": "EUR", "category": "Android", "url": a["play"], "description": T(f"apps.{k}.price")}]
+    if apple_url(k):
+        systems += STORES[k]["apple_os"].split(", "); links.append(apple_url(k))
+        offers.append(dict(offers[0], category="App Store", url=apple_url(k)))
+    if files(k):
+        systems += ["Windows 10", "Windows 11", "Linux"]; links += [SITE + u for _, u in files(k)]
+        offers.append({"@type": "Offer", "price": "0", "priceCurrency": "EUR", "category": "Windows, Linux", "url": url + "#download", "description": T("page.dl_free")})
+    g = [{"@type": "SoftwareApplication" if files(k) else "MobileApplication", "@id": main + "#app", "name": a["full"], "alternateName": a["name"],
+          "url": url, "operatingSystem": ", ".join(systems), "applicationCategory": a["cat"], "inLanguage": LANG,
+          "description": T(f"apps.{k}.tag"), "featureList": T(f"pages.{k}.f"), "installUrl": a["play"], "downloadUrl": links,
+          "image": f"{SITE}/{a['icon']}", "screenshot": f"{SITE}/apps/{a.get('slug', k)}/feature.jpg",
+          "offers": offers, "publisher": {"@id": f"{SITE}/#org"}},
          {"@type": "Organization", "@id": f"{SITE}/#org", "name": "Lewe Tech Oy", "url": f"{SITE}/"}]
+    qa = FAQ.get(k, {}).get(LANG)
+    if qa:
+        g.append({"@type": "FAQPage", "@id": url + "#faq", "inLanguage": LANG, "mainEntity": [
+            {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": t}} for q, t in qa]})
     return json.dumps({"@context": "https://schema.org", "@graph": g}, ensure_ascii=False)
+
+def prose(text):
+    """The long description: paragraphs, headings in capitals and lists."""
+    out = []
+    for block in text.split("\n\n"):
+        ls = block.split("\n")
+        if ls[0][:1] not in "•-" and len(ls) > 1 and len(ls[0]) < 60:
+            out.append(f"<h3>{esc(ls.pop(0))}</h3>")
+        items = [l for l in ls if l[:1] == "•" or l[:2] in ("1.", "2.", "3.", "4.")]
+        if items and len(items) == len(ls):
+            tag = "ul" if ls[0][0] == "•" else "ol"
+            out.append(f"<{tag}>" + "".join(f"<li>{esc(l.lstrip('•1234. ').strip())}</li>" for l in ls) + f"</{tag}>")
+        else:
+            out += [f"<p>{esc(l)}</p>" for l in ls if l.strip()]
+    return "".join(out)
+
+def downloads(k):
+    fs = files(k)
+    if not fs: return ""
+    (w, wu), (d, du), (t, tu) = fs
+    note = lambda key: esc(T(key).replace("{app}", BY[k]["name"]))
+    return f"""<section class="app-sec" id="download"><div class="wrap">
+<h2>{esc(T("page.dl_h"))}</h2>
+<p class="dl-free">{esc(T("page.dl_free"))}</p>
+<div class="dls">
+<div class="dl"><b>Windows</b><span>{esc(T("page.win_sub"))}</span><a class="btn btn-app" href="{wu}">{APPLE_SVG}<span dir="ltr">{w}</span></a><p>{note("page.win_note")}</p></div>
+<div class="dl"><b>Linux</b><span>{esc(T("page.linux_sub"))}</span><a class="btn btn-app" href="{du}">{APPLE_SVG}<span dir="ltr">.deb</span></a> <a class="btn btn-line" href="{tu}"><span dir="ltr">.tar.gz</span></a><p>{note("page.linux_note")}</p></div>
+</div>
+</div></section>"""
 
 def build_app(k):
     a = BY[k]
@@ -407,7 +489,20 @@ def build_app(k):
 </div></section>"""
     more = "".join(f'<a href="{b["href"]}">{icon(b, 64)}<span>{b["name"]}</span></a>' for b in APPS if b["k"] != k)
     chips = "".join(f'<span>{CHECK}<b data-i="page.good{i}">{esc(T(f"page.good{i}"))}</b></span>' for i in (1, 2, 3, 4))
-    title = f'{a["full"]} – Lewe Tech Oy'
+    d = DESC.get(k, {}).get(LANG)
+    title = f'{d["name"] if d else a["full"]} – Lewe Tech Oy'
+    about = f"""<section class="app-sec"><div class="wrap narrow prose">
+<h2>{esc(d["name"])}</h2>
+{prose(d["text"])}
+</div></section>""" if d else ""
+    qa = FAQ.get(k, {}).get(LANG)
+    faq = f"""<section class="app-sec" id="faq"><div class="wrap narrow">
+<h2>{esc(T("about.faq_h"))}</h2>
+<div class="qas">{"".join(f'<details class="qa" open><summary>{esc(q)}</summary><p>{esc(t)}</p></details>' for q, t in qa)}</div>
+</div></section>""" if qa else ""
+    guide = f"""<p class="guide"><a href="/guides/{GUIDES[k][0]}.html" hreflang="en">{esc(GUIDES[k][1])}</a></p>""" if k in GUIDES else ""
+    apple = f'<a class="btn btn-app" href="{apple_url(k)}">{APPLE_SVG}<span>{esc(T("page.get_apple"))}</span></a>' if apple_url(k) else ""
+    computer = f'<a class="btn btn-line" href="#download">Windows · Linux</a>' if files(k) else ""
     desc = T(f"apps.{k}.tag") + " " + T(f"apps.{k}.price")
     style = f'--a1:{a["a1"]};--a2:{a["a2"]};--btn:{a["btn"]}'
     note = "pro_note" if a["price"] == "0" else "once_note"
@@ -416,7 +511,7 @@ def build_app(k):
 <!-- Built by _build/site/build.py: edit _build/site/en.json and _build/site/i18n/*.json, then run python3 _build/site/build.py -->
 <html lang="en" data-built-by="lewetech-site">
 <head>
-{head(None, title, None, desc, f"{SITE}/apps/{sl}/", f"{SITE}/apps/{sl}/feature.jpg", extra, og_size=(1024, 500))}
+{head(None, title, None, desc, f"{SITE}/apps/{sl}/", f"{SITE}/apps/{sl}/feature.jpg", extra, og_size=(1024, 500), path=f"/apps/{sl}/")}
 </head>
 <body style="{style}">
 {topbar([("/#apps", "ui.all_apps"), ("/#contact", "ui.nav_contact")])}
@@ -427,11 +522,12 @@ def build_app(k):
 <h1>{a["name"]}</h1>
 <p class="sub" data-i="pages.{k}.sub">{esc(T(f"pages.{k}.sub"))}</p>
 <p class="tagline" data-i="apps.{k}.tag">{esc(T(f"apps.{k}.tag"))}</p>
-<div class="buy"><a class="btn btn-app" href="{a["play"]}">{PLAY_SVG}<span data-i="page.get_play">{esc(T("page.get_play"))}</span></a><p class="pr" data-i="apps.{k}.price">{esc(T(f"apps.{k}.price"))}</p></div>
+<div class="buy"><a class="btn btn-app" href="{a["play"]}">{PLAY_SVG}<span data-i="page.get_play">{esc(T("page.get_play"))}</span></a>{apple}{computer}<p class="pr" data-i="apps.{k}.price">{esc(T(f"apps.{k}.price"))}</p></div>
 </div>
 <div class="stage" aria-hidden="true">{demo(k)}</div>
 </div></section>
 {trailer}
+{downloads(k)}
 <section class="app-sec"><div class="wrap">
 <h2 data-i="page.what_h">{esc(T("page.what_h"))}</h2>
 <ul class="feats">{feats}</ul>
@@ -440,13 +536,16 @@ def build_app(k):
 <div><h2 data-i="page.price_h">{esc(T("page.price_h"))}</h2><p class="big-price" data-i="apps.{k}.price">{esc(T(f"apps.{k}.price"))}</p><p class="price-note" data-i="page.{note}">{esc(T("page." + note))}</p></div>
 <div><h2 data-i="page.good_h">{esc(T("page.good_h"))}</h2><div class="chips">{chips}</div></div>
 </div></section>
+{about}
+{faq}
 <section class="app-sec"><div class="wrap twocol">
-<div><h2 data-i="page.legal_h">{esc(T("page.legal_h"))}</h2><p class="links"><a href="privacy.html" data-i="page.privacy">{esc(T("page.privacy"))}</a><a href="terms.html" data-i="page.terms">{esc(T("page.terms"))}</a></p></div>
+<div><h2 data-i="page.legal_h">{esc(T("page.legal_h"))}</h2><p class="links"><a href="/apps/{sl}/privacy.html" data-i="page.privacy">{esc(T("page.privacy"))}</a><a href="/apps/{sl}/terms.html" data-i="page.terms">{esc(T("page.terms"))}</a></p></div>
 <div><h2 data-i="page.help_h">{esc(T("page.help_h"))}</h2><p data-i="page.help_p">{esc(T("page.help_p"))}</p><a class="mail" href="mailto:{MAIL}?subject={a["name"]}">{MAIL}</a></div>
 </div></section>
 <section class="app-sec"><div class="wrap">
 <h2 data-i="page.more_h">{esc(T("page.more_h"))}</h2>
 <div class="more">{more}</div>
+{guide}
 </div></section>
 </main>
 {footer()}
@@ -455,6 +554,66 @@ def build_app(k):
 """
     write(f"apps/{sl}/index.html", page)
 
+
+# ---------------------------------------------------------------- guides
+def build_guides():
+    """/guides/: one article per app that answers the question people really have, with an honest comparison."""
+    d = datetime.date.fromisoformat(GUIDE_DATE); day = f"{d.day} {d:%B %Y}"
+    def page(rel, title, desc, body, ld, img):
+        write(rel, f"""<!DOCTYPE html>
+<!-- Built by _build/site/build.py from _build/site/guides.json -->
+<html lang="en" data-built-by="lewetech-site" data-fixed="en">
+<head>
+{head(None, title + " – Lewe Tech", None, desc, f"{SITE}/{rel.replace('index.html', '')}", img, '<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", "@graph": ld}, ensure_ascii=False) + "</script>", og_size=(1024, 500))}
+</head>
+<body>
+{topbar([("/#apps", "ui.all_apps"), ("/#contact", "ui.nav_contact")])}
+<main id="main">
+{body}
+</main>
+{footer()}
+</body>
+</html>
+""")
+    for k, g in GUIDE.items():
+        a = BY[k]; sl = a.get("slug", k); rel = f'guides/{g["slug"]}.html'
+        t = g["table"]
+        table = ("<table><thead><tr>" + "".join(f'<th scope="col">{esc(c)}</th>' for c in t[0]) + "</tr></thead><tbody>"
+                 + "".join("<tr>" + f'<th scope="row">{esc(r[0])}</th>' + "".join(f'<td data-app="{esc(t[0][i + 1])}">{esc(c)}</td>' for i, c in enumerate(r[1:])) + "</tr>" for r in t[1:]) + "</tbody></table>")
+        secs = "".join(f"<h2>{esc(h)}</h2>" + "".join(f"<p>{esc(x)}</p>" for x in ps) for h, ps in g["sections"])
+        choose = "".join(f"<li><strong>Choose {esc(n)}</strong> if {esc(x)}</li>" for n, x in g["choose"])
+        how_h, steps = g["how"]
+        names = ", ".join(t[0][2:-1]) + " and " + t[0][-1]
+        body = f"""<section class="page-head"><div class="wrap narrow">
+<h1>{esc(g["title"])}</h1>
+<p class="lead">{esc(g["answer"])}</p>
+<p class="byline">By <a href="/about.html">Lewe Tech Oy</a>, the maker of <a href="/apps/{sl}/">{a["name"]}</a>. Updated <time datetime="{GUIDE_DATE}">{day}</time>.</p>
+</div></section>
+<section class="sec tight"><div class="wrap narrow prose article">
+{secs}
+<h2>{esc(how_h)}</h2>
+<ol>{"".join(f"<li>{esc(x)}</li>" for x in steps)}</ol>
+<h2>The apps side by side</h2>
+<div class="tbl">{table}</div>
+<p class="fine">We make {a["name"]}, so read this with that in mind. The facts about {esc(names)} come from their own store pages and websites, checked on {day}. Prices change and differ by country.</p>
+<h2>Which one should you choose?</h2>
+<ul>{choose}</ul>
+<p class="cta"><a class="btn btn-ink" href="/apps/{sl}/">{a["name"]}: price, pictures and downloads</a></p>
+<h2>More guides</h2>
+<ul>{"".join(f'<li><a href="/guides/{x["slug"]}.html">{esc(x["title"])}</a></li>' for j, x in GUIDE.items() if j != k)}</ul>
+</div></section>"""
+        url = f"{SITE}/{rel}"
+        ld = [{"@type": "Article", "@id": url + "#article", "headline": g["title"], "description": g["desc"], "url": url, "inLanguage": "en",
+               "datePublished": GUIDE_DATE, "dateModified": GUIDE_DATE, "image": f"{SITE}/apps/{sl}/feature.jpg",
+               "author": {"@id": f"{SITE}/#org"}, "publisher": {"@id": f"{SITE}/#org"}, "about": {"@id": f"{SITE}/apps/{sl}/#app"}},
+              {"@type": "HowTo", "name": how_h, "step": [{"@type": "HowToStep", "position": i + 1, "text": x} for i, x in enumerate(steps)]},
+              {"@type": "Organization", "@id": f"{SITE}/#org", "name": "Lewe Tech Oy", "url": f"{SITE}/", "logo": f"{SITE}/logo.png"}]
+        page(rel, g["title"], g["desc"], body, ld, f"{SITE}/apps/{sl}/feature.jpg")
+    items = "".join(f'<li><a href="/guides/{g["slug"]}.html"><strong>{esc(g["title"])}</strong></a><br>{esc(g["desc"])}</li>' for g in GUIDE.values())
+    page("guides/index.html", "Guides: study, music, photos and drawing", "Short, practical guides by Lewe Tech Oy: flashcards, tuning, cleaning up photos, tracing and film-look photos.",
+         f"""<section class="page-head"><div class="wrap narrow"><h1>Guides</h1><p class="lead">Short, practical guides from the people who make the apps.</p></div></section>
+<section class="sec tight"><div class="wrap narrow prose article"><ul class="guides">{items}</ul></div></section>""",
+         [{"@type": "CollectionPage", "url": f"{SITE}/guides/", "name": "Guides", "publisher": {"@id": f"{SITE}/#org"}}], f"{SITE}/assets/og/home.jpg")
 
 # ---------------------------------------------------------------- about page
 def build_about():
@@ -559,11 +718,17 @@ def build_404():
 
 # ---------------------------------------------------------------- helpers
 def write(rel, text):
+    if LANG != "en":
+        rel = f"{LANG}/{rel}"
+        text = text.replace('<html lang="en"', f'<html lang="{LANG}"{" dir=" + chr(34) + "rtl" + chr(34) if LANG in RTL else ""} data-fixed="{LANG}"', 1)
+        for b in [""] + [f"apps/{BY[k].get('slug', k)}/" for k in PAGES]:   # links stay in the language
+            for end in ('"', "#"):
+                text = text.replace(f'href="/{b}{end}', f'href="/{LANG}/{b}{end}')
     p = os.path.join(ROOT, rel)
     os.makedirs(os.path.dirname(p), exist_ok=True)
     with open(p, "w", encoding="utf-8", newline="\n") as f:
         f.write(text)
-    print("wrote", rel, len(text))
+    if LANG in ("en", "fi"): print("wrote", rel, len(text))
 
 def icons():
     from PIL import Image
@@ -571,6 +736,16 @@ def icons():
     for a in APPS:
         im = Image.open(os.path.join(ROOT, a["icon"])).convert("RGBA").resize((256, 256), Image.LANCZOS)
         im.save(os.path.join(out, a["k"] + ".webp"), "WEBP", quality=90, method=6)
+
+def sitemap():
+    """sitemap-languages.xml: the pages that exist in every language. (sitemap.xml has the other pages and is edited by hand.)"""
+    paths = ["/"] + [f"/apps/{BY[k].get('slug', k)}/" for k in PAGES]
+    out = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
+    for p in paths:
+        alt = "".join(f'<xhtml:link rel="alternate" hreflang="{c}" href="{SITE}{base(c)}{p}"/>' for c, _ in LANG_NAMES)
+        out += [f"<url><loc>{SITE}{base(c)}{p}</loc><lastmod>{TODAY}</lastmod>{alt}</url>" for c, _ in LANG_NAMES]
+    out += [f"<url><loc>{SITE}/guides/{x}</loc><lastmod>{GUIDE_DATE}</lastmod></url>" for x in [""] + [g["slug"] + ".html" for g in GUIDE.values()]]
+    write("sitemap-languages.xml", "\n".join(out + ["</urlset>", ""]))
 
 def i18n():
     out = os.path.join(ROOT, "i18n"); os.makedirs(out, exist_ok=True)
@@ -591,3 +766,9 @@ if __name__ == "__main__":
     VER = h.hexdigest()[:8]
     icons(); i18n(); build_home(); build_about(); build_404()
     for k in PAGES: build_app(k)
+    for LANG, _ in LANG_NAMES[1:]:
+        CUR = json.load(open(os.path.join(HERE, "i18n", LANG + ".json"), encoding="utf-8"))
+        build_home()
+        for k in PAGES: build_app(k)
+    LANG, CUR = "en", E
+    build_guides(); sitemap()

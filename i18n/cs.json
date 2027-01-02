@@ -68,13 +68,13 @@
    "kind": "Kreslení v AR",
    "tag": "Obkreslete jakoukoli fotku na papír pomocí fotoaparátu v telefonu.",
    "price": "Stažení zdarma. Pro: 2,99 € týdně po 3 dnech zdarma, nebo 11,99 € ročně.",
-   "plat": "Android."
+   "plat": "Android. iPhone brzy."
   },
   "sunleak": {
    "kind": "Analogový fotoaparát",
    "tag": "Fotoaparát na film v kapse: zrno, záře a oranžové datum.",
    "price": "Jednorázově 4,49 €.",
-   "plat": "Android."
+   "plat": "Android. iPhone brzy."
   },
   "glowcut": {
    "kind": "Videoeditor",
@@ -86,19 +86,19 @@
    "kind": "Ladička a metronom",
    "tag": "Nalaďte nástroj během pár sekund a držte rytmus.",
    "price": "Jednorázově 2,39 €.",
-   "plat": "Android."
+   "plat": "Android · Windows · Linux. iPhone brzy."
   },
   "tidyroll": {
    "kind": "Úklid fotek",
    "tag": "Přejeďte doprava a fotku si nechte, doleva a smažte ji. Galerii uklidíte za pár minut.",
    "price": "Stažení zdarma. Pro: 2,09 € týdně po 3 dnech zdarma, nebo 29,99 € ročně.",
-   "plat": "Android."
+   "plat": "Android · Windows · Linux. iPhone brzy."
   },
   "recallo": {
    "kind": "Kartičky",
    "tag": "Kartičky s opakováním v intervalech. Deset minut denně a zapamatováno natrvalo.",
    "price": "Jednorázově 8,99 €.",
-   "plat": "Android."
+   "plat": "Android · Windows · Linux. iPhone brzy."
   }
  },
  "page": {
@@ -118,7 +118,14 @@
   "terms": "Podmínky použití",
   "help_h": "Potřebujete pomoc?",
   "help_p": "Napište nám a uveďte, jaké zařízení používáte.",
-  "more_h": "Další aplikace od Lewe Tech"
+  "more_h": "Další aplikace od Lewe Tech",
+  "dl_h": "Stáhnout do počítače",
+  "dl_free": "Verze pro Windows a Linux jsou zdarma a mají všechny funkce.",
+  "get_apple": "Stáhnout v App Storu",
+  "win_sub": "Windows 10 a 11 · 64bitový instalátor",
+  "linux_sub": "Jakákoli distribuce (.tar.gz) · Ubuntu, Debian, Mint (.deb)",
+  "win_note": "Windows může hlásit „Systém Windows ochránil váš počítač“, protože {app} je nový. Zvolte Další informace a pak Přesto spustit.",
+  "linux_note": "Linux: rozbalte .tar.gz a spusťte install.sh, nebo otevřete .deb v instalátoru softwaru."
  },
  "pages": {
   "inkbeam": {
@@ -162,7 +169,7 @@
     "Ladění pro kytaru, baskytaru, ukulele, housle, violu, violoncello a banjo",
     "Metronom s akcenty, děleními a ťukáním tempa",
     "Generátor tónů pro každou notu",
-    "A4 od 430 do 450 Hz, transponující nástroje, názvy Do-Re-Mi",
+    "A4 od 415 do 446 Hz, transponující nástroje, názvy Do-Re-Mi",
     "Funguje offline"
    ]
   },

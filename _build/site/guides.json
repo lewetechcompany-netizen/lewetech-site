@@ -1,0 +1,454 @@
+{
+ "recallo": {
+  "slug": "flashcards-spaced-repetition",
+  "link": "Guide: flashcards with spaced repetition and how the apps compare",
+  "title": "Flashcards with spaced repetition: how it works and which app to choose",
+  "desc": "How spaced repetition works, and a plain comparison of Recallo, Anki, Quizlet and Brainscape: devices, prices, offline use, import and sync.",
+  "answer": "If you want a simple flashcard app that works offline, has no account and no subscription, Recallo is made for that: free on Windows and Linux, €8.99 once on Android. If you need add-ons, shared decks and sync, choose Anki. If your class already shares sets in Quizlet, use Quizlet.",
+  "sections": [
+   [
+    "How spaced repetition works",
+    [
+     "You see a card, try to remember the answer and then tell the app how well it went. A card you know comes back after days, then weeks, then months. A card you forgot comes back in minutes. You spend your time on the cards you are about to forget, and not on the ones you already know.",
+     "Ten minutes every day works better than an hour once a week, because the reviews arrive on time."
+    ]
+   ]
+  ],
+  "table": [
+   [
+    "",
+    "Recallo",
+    "Anki",
+    "Quizlet",
+    "Brainscape"
+   ],
+   [
+    "Devices",
+    "Android, Windows, Linux; iPhone, iPad and Mac coming soon",
+    "Windows, Mac, Linux, Android, iPhone",
+    "Web, Android, iPhone",
+    "Web, Android, iPhone"
+   ],
+   [
+    "Price",
+    "Free on Windows and Linux; €8.99 once on Android",
+    "Free on computers and Android; $24.99 once on iPhone",
+    "Free with ads; Plus is a subscription",
+    "Free version; Pro is a subscription"
+   ],
+   [
+    "Works without an account",
+    "Yes",
+    "Yes (an account is needed for sync)",
+    "No",
+    "No"
+   ],
+   [
+    "Import",
+    "Anki .apkg, CSV, TSV",
+    "Anki packages, CSV, text",
+    "Pasted text",
+    "CSV"
+   ],
+   [
+    "Sync between devices",
+    "No; move decks as files",
+    "Yes, free",
+    "Yes",
+    "Yes"
+   ],
+   [
+    "Ready-made shared decks",
+    "Two starter decks",
+    "Thousands",
+    "Very many",
+    "Yes, also certified ones"
+   ]
+  ],
+  "choose": [
+   [
+    "Recallo",
+    "you want to start in a minute, study offline and pay once or nothing."
+   ],
+   [
+    "Anki",
+    "you want full control, add-ons, shared decks and sync, and do not mind learning the settings."
+   ],
+   [
+    "Quizlet",
+    "your teacher or friends share sets there and you like games and tests."
+   ],
+   [
+    "Brainscape",
+    "you want ready-made, edited decks for an exam."
+   ]
+  ],
+  "how": [
+   "How to make good flashcards",
+   [
+    "Ask one thing per card.",
+    "Write the answer in your own words, and keep it short.",
+    "For words, add the article or an example sentence.",
+    "Make the cards yourself: it is already studying.",
+    "Review every day, even if only for a few minutes."
+   ]
+  ]
+ },
+ "tunebird": {
+  "slug": "tuner-and-metronome-app",
+  "link": "Guide: how to tune by ear and by app, and how the tuner apps compare",
+  "title": "Tuner and metronome apps without a subscription: how to choose",
+  "desc": "What to look for in a tuner app, how to tune a guitar step by step, and a plain comparison of Tunebird, TonalEnergy, GuitarTuna and BOSS Tuner.",
+  "answer": "If you want a chromatic tuner, a metronome and a reference tone in one simple app with no ads and no subscription, Tunebird does that: free on Windows and Linux, €2.39 once on Android. For deep practice analysis choose TonalEnergy. For chords, songs and lessons choose GuitarTuna.",
+  "sections": [
+   [
+    "What to look for in a tuner",
+    [
+     "A chromatic tuner hears every note, so it works for any instrument and any tuning. A tuner that only knows the six strings of a guitar is easier for a beginner, but it cannot help with a violin, a clarinet or a voice.",
+     "The needle shows cents. One semitone is 100 cents, and a difference of a few cents is hard to hear. Check also that you can change A4: most bands use 440 Hz, many orchestras 442 Hz and baroque groups 415 Hz."
+    ]
+   ]
+  ],
+  "table": [
+   [
+    "",
+    "Tunebird",
+    "TonalEnergy",
+    "GuitarTuna",
+    "BOSS Tuner"
+   ],
+   [
+    "Devices",
+    "Android, Windows, Linux; iPhone, iPad and Mac coming soon",
+    "iPhone, iPad, Android",
+    "iPhone, iPad, Android",
+    "iPhone, iPad, Android"
+   ],
+   [
+    "Price",
+    "Free on Windows and Linux; €2.39 once on Android",
+    "$5.99 once in the US App Store",
+    "Free version with ads; subscriptions from $1.99",
+    "Free"
+   ],
+   [
+    "Made for",
+    "Any instrument (chromatic)",
+    "Any instrument (chromatic)",
+    "Guitar, bass, ukulele, violin",
+    "Any instrument (chromatic)"
+   ],
+   [
+    "Metronome",
+    "Yes, 30–300 BPM",
+    "Yes",
+    "Yes",
+    "No"
+   ],
+   [
+    "Reference tones",
+    "Yes, three sounds",
+    "Yes",
+    "Not mentioned in the App Store",
+    "Yes"
+   ],
+   [
+    "More",
+    "Transposing instruments, Do-Re-Mi, A4 415–446 Hz",
+    "Recording, sound analysis",
+    "Chords, songs, lessons",
+    "The display of the BOSS pedal tuner"
+   ]
+  ],
+  "choose": [
+   [
+    "Tunebird",
+    "you want a tuner, a metronome and a tone in one small app, also on a computer."
+   ],
+   [
+    "TonalEnergy",
+    "you play in an orchestra or a band and want to analyse your sound."
+   ],
+   [
+    "GuitarTuna",
+    "you are learning the guitar and want chords and songs in the same app."
+   ],
+   [
+    "BOSS Tuner",
+    "you want a free, plain tuner and nothing else."
+   ]
+  ],
+  "how": [
+   "How to tune a guitar with an app",
+   [
+    "Put the phone near the sound hole and choose Guitar.",
+    "Play the low E string and let it ring.",
+    "If the needle is on the left, tighten the string. If it is on the right, loosen it.",
+    "Tune up to the note, not down to it: the string stays in tune better.",
+    "Do the same for A, D, G, B and E, then check the first string again."
+   ]
+  ]
+ },
+ "tidyroll": {
+  "slug": "clean-up-phone-photos",
+  "link": "Guide: how to clean up thousands of photos, and how the cleaner apps compare",
+  "title": "How to clean up thousands of photos without losing the good ones",
+  "desc": "A simple way to clean a full gallery in small steps, and a plain comparison of the swipe cleaners Rollibri, Slidebox and Swipewipe.",
+  "answer": "Clean one month at a time, start with videos and screenshots, and use an app that shows one photo at a time and deletes nothing before you confirm it. Rollibri works like that: 30 photos a day are free on Android, and the Windows and Linux versions are free without a limit.",
+  "sections": [
+   [
+    "Where the space goes",
+    [
+     "One minute of 4K video can take as much space as a hundred photos, so the biggest videos are the fastest place to start. Screenshots come next: most of them were needed for one day. Bursts and near-identical photos are third. Single photos take the least space, so there is no hurry with them."
+    ]
+   ]
+  ],
+  "table": [
+   [
+    "",
+    "Rollibri",
+    "Slidebox",
+    "Swipewipe"
+   ],
+   [
+    "Devices",
+    "Android, Windows, Linux; iPhone, iPad and Mac coming soon",
+    "iPhone, iPad, Android",
+    "iPhone, iPad, Android"
+   ],
+   [
+    "Price",
+    "Android: 30 photos a day free, Pro €2.09 a week or €29.99 a year. Windows and Linux: free",
+    "Free version; $4.99 a month or $49.99 a year",
+    "Free version; premium from £3.99 a week in the UK App Store"
+   ],
+   [
+    "Swipe to keep or delete",
+    "Yes",
+    "Yes",
+    "Yes"
+   ],
+   [
+    "Similar photos",
+    "Yes (Pro)",
+    "Yes",
+    "Yes"
+   ],
+   [
+    "Sorting into albums",
+    "No",
+    "Yes",
+    "No"
+   ],
+   [
+    "Ads",
+    "No",
+    "Yes, in the free version",
+    "Advertising data is collected"
+   ],
+   [
+    "Data collected, from the store page",
+    "None",
+    "Usage data, diagnostics",
+    "Identifiers, usage data, purchases"
+   ]
+  ],
+  "choose": [
+   [
+    "Rollibri",
+    "you want to clean by swiping, on the phone or on a computer, without an account, ads or tracking."
+   ],
+   [
+    "Slidebox",
+    "you also want to sort your photos into albums."
+   ],
+   [
+    "Swipewipe",
+    "you use an iPhone and like to go through the photos of this day in earlier years."
+   ]
+  ],
+  "how": [
+   "A plan that takes ten minutes a day",
+   [
+    "Make sure your photos have a backup.",
+    "Delete the ten biggest videos you no longer need.",
+    "Go through the screenshots.",
+    "Let the app group similar photos and keep the best one of each.",
+    "Swipe through one month a day, and empty the bin when you are sure.",
+    "On Android and iPhone, deleted photos stay in the phone's own trash for about 30 days. Empty it too if you need the space now."
+   ]
+  ]
+ },
+ "inkbeam": {
+  "slug": "trace-photo-onto-paper",
+  "link": "Guide: how to trace a photo onto paper with a phone",
+  "title": "How to trace a photo onto paper with your phone",
+  "desc": "Three ways to trace a picture with a phone, step by step, and a plain comparison of the AR drawing apps Inkbeam, Da Vinci Eye and Sketchar.",
+  "answer": "Put the phone on a glass above the paper, open an AR drawing app such as Inkbeam, lay a see-through photo over the camera picture and follow the lines with your pencil. You need no projector, no light table and no drawing skills.",
+  "sections": [
+   [
+    "Three ways to trace with a phone",
+    [
+     "Camera over the paper: the phone stands above the sheet and shows the paper with a see-through picture on top. This works with any paper, also thick watercolour paper, and the picture can be bigger than the phone.",
+     "Light box: the phone is under thin paper and the picture shines through. This is the easiest way for small pictures and letters.",
+     "Grid: the picture and the paper have the same squares and you copy one square at a time. This is the slowest way, and it teaches you the most."
+    ]
+   ]
+  ],
+  "table": [
+   [
+    "",
+    "Inkbeam",
+    "Da Vinci Eye",
+    "Sketchar"
+   ],
+   [
+    "Devices",
+    "Android; iPhone coming soon",
+    "iPhone, iPad, Android, Vision Pro",
+    "iPhone, iPad, Android"
+   ],
+   [
+    "Price",
+    "Free version; Pro €11.99 a year or €2.99 a week after 3 free days",
+    "Free version; from $1.99 a month, Pro $9.99 a month",
+    "Free version; $7.99 a week, $17.99 a month or $69.99 a year"
+   ],
+   [
+    "Own photos",
+    "Yes",
+    "Yes",
+    "Yes"
+   ],
+   [
+    "Ready-made pictures",
+    "Animals, flowers, patterns, mandalas, easy drawings",
+    "Yes",
+    "550+ drawing lessons"
+   ],
+   [
+    "Special features",
+    "Light box, pencil and outline looks, five lettering styles",
+    "Values and shading, AR mode for an easel",
+    "Courses, contests, a community, drawing on the screen"
+   ]
+  ],
+  "choose": [
+   [
+    "Inkbeam",
+    "you want to start tracing at once, without an account, ads or tracking."
+   ],
+   [
+    "Da Vinci Eye",
+    "you paint and want help with values and shading, or you use an Apple Vision Pro."
+   ],
+   [
+    "Sketchar",
+    "you want drawing lessons and a community."
+   ]
+  ],
+  "how": [
+   "Tracing a photo, step by step",
+   [
+    "Choose a photo with clear edges and little background.",
+    "Turn it into lines: Inkbeam has a pencil look and an outline look.",
+    "Put the phone on a glass or a stack of books, about 20–30 cm above the paper.",
+    "Move and resize the picture with two fingers, then lock it.",
+    "Draw the big shapes first and the details last.",
+    "Move the opacity slider now and then to see your own lines."
+   ]
+  ]
+ },
+ "sunleak": {
+  "slug": "film-look-phone-photos",
+  "link": "Guide: how to get a real film look with a phone",
+  "title": "How to get a real film look with a phone camera",
+  "desc": "What makes a photo look like film, how to shoot it with a phone, and a plain comparison of the film camera apps Sunleak, Dazz Cam and Huji Cam.",
+  "answer": "Film look comes from four things: grain, glow around bright lights, softer highlights and a colour cast that depends on the film. An app that does all four while you shoot is the easiest way. Sunleak has 36 films for €4.49 once, with no subscription and no ads.",
+  "sections": [
+   [
+    "What makes a photo look like film",
+    [
+     "Grain is strongest in the middle tones and weakest in pure white. Even noise over the whole picture looks digital.",
+     "Halation is the red or orange glow around lamps and bright edges. It comes from light that bounces back from the back of the film.",
+     "Highlights turn soft before they turn white, and shadows often have a little colour: green, blue or brown, depending on the film.",
+     "Light leaks and the orange date stamp belong to cheap cameras. Use them now and then, not in every photo."
+    ]
+   ]
+  ],
+  "table": [
+   [
+    "",
+    "Sunleak",
+    "Dazz Cam",
+    "Huji Cam"
+   ],
+   [
+    "Devices",
+    "Android; iPhone coming soon",
+    "iPhone",
+    "iPhone, iPad, Android"
+   ],
+   [
+    "Price",
+    "€4.49 once, everything included",
+    "Free version; Pro $19.99 once, or a subscription",
+    "Free; extra options $0.99"
+   ],
+   [
+    "Films or cameras",
+    "36 films",
+    "Many cameras, lenses and accessories",
+    "One disposable camera look"
+   ],
+   [
+    "Viewfinder",
+    "The whole screen, with the film live",
+    "The whole screen",
+    "A tiny viewfinder, like in a disposable camera"
+   ],
+   [
+    "Change the film after the shot",
+    "Yes",
+    "Photos can be imported and edited",
+    "Photos can be imported (paid option)"
+   ],
+   [
+    "Video",
+    "No",
+    "Yes",
+    "No"
+   ],
+   [
+    "Date stamp",
+    "Yes, three formats",
+    "Yes",
+    "Yes"
+   ]
+  ],
+  "choose": [
+   [
+    "Sunleak",
+    "you use Android, want many films for one price and like to change the film afterwards."
+   ],
+   [
+    "Dazz Cam",
+    "you use an iPhone and also want video."
+   ],
+   [
+    "Huji Cam",
+    "you want one look and no settings, like a disposable camera."
+   ]
+  ],
+  "how": [
+   "Shooting film-like photos with a phone",
+   [
+    "Shoot in the golden hour, or use the flash indoors.",
+    "Keep one light source behind or beside the subject: the glow needs a bright edge.",
+    "Choose a warm film for sun, a night film for neon and a black-and-white film for strong shapes.",
+    "Do not zoom. Step closer.",
+    "Take one photo and move on. That is part of the look."
+   ]
+  ]
+ }
+}

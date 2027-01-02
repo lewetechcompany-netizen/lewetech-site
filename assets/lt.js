@@ -36,6 +36,17 @@
     return "en";
   }
 
+  // Pages that exist ready-made in every language (/fi/apps/recallo/): the address of the same page in a language.
+  var fixed = root.getAttribute("data-fixed");
+  function other(lang) {
+    var l = document.querySelector('link[rel="alternate"][hreflang="' + lang + '"]');
+    if (!l) return null;
+    try {
+      var q = new URLSearchParams(location.search); q.delete("lang"); q = q.toString();
+      return new URL(l.href).pathname + (q ? "?" + q : "") + location.hash;
+    } catch (e) { return null; }
+  }
+
   function get(d, key) {
     return key.split(".").reduce(function (o, k) { return o == null ? o : o[k]; }, d);
   }
@@ -78,6 +89,7 @@
     s.addEventListener("change", function () {
       var v = s.value;
       store("lt-lang", v);
+      if (other(v)) { location.href = other(v); return; }
       try {
         var u = new URL(location.href);
         if (v === "en") u.searchParams.delete("lang"); else u.searchParams.set("lang", v);
@@ -86,9 +98,10 @@
       load(v);
     });
   });
-  var first = pick();
+  var first = fixed || pick();
+  if (!fixed && first !== "en" && other(first)) { location.replace(other(first)); return; }
   document.querySelectorAll("select.lang").forEach(function (s) { s.value = first; });
-  if (first !== "en") load(first);
+  if (first !== "en" && !fixed) load(first);
 
   // header line once the page scrolls
   var top = document.querySelector(".top");

@@ -68,13 +68,13 @@
    "kind": "AR-tekenen",
    "tag": "Trek elke foto over op papier met de camera van je telefoon.",
    "price": "Gratis te downloaden. Pro: € 2,99 per week na 3 gratis dagen, of € 11,99 per jaar.",
-   "plat": "Android."
+   "plat": "Android. iPhone volgt binnenkort."
   },
   "sunleak": {
    "kind": "Filmcamera",
    "tag": "Een filmcamera in je broekzak: korrel, gloed en het oranje datumstempel.",
    "price": "Eenmalig € 4,49.",
-   "plat": "Android."
+   "plat": "Android. iPhone volgt binnenkort."
   },
   "glowcut": {
    "kind": "Video-editor",
@@ -86,19 +86,19 @@
    "kind": "Stemapparaat en metronoom",
    "tag": "Stem je instrument in seconden en blijf in de maat.",
    "price": "Eenmalig € 2,39.",
-   "plat": "Android."
+   "plat": "Android · Windows · Linux. iPhone volgt binnenkort."
   },
   "tidyroll": {
    "kind": "Foto-opruimer",
    "tag": "Veeg naar rechts om te bewaren, naar links om te verwijderen. Ruim je galerij op in minuten.",
    "price": "Gratis te downloaden. Pro: € 2,09 per week na 3 gratis dagen, of € 29,99 per jaar.",
-   "plat": "Android."
+   "plat": "Android · Windows · Linux. iPhone volgt binnenkort."
   },
   "recallo": {
    "kind": "Flashcards",
    "tag": "Flashcards met gespreide herhaling. Tien minuten per dag, voorgoed onthouden.",
    "price": "Eenmalig € 8,99.",
-   "plat": "Android."
+   "plat": "Android · Windows · Linux. iPhone volgt binnenkort."
   }
  },
  "page": {
@@ -118,7 +118,14 @@
   "terms": "Gebruiksvoorwaarden",
   "help_h": "Hulp nodig?",
   "help_p": "Schrijf ons en vertel welk apparaat je gebruikt.",
-  "more_h": "Meer apps van Lewe Tech"
+  "more_h": "Meer apps van Lewe Tech",
+  "dl_h": "Download voor je computer",
+  "dl_free": "De versies voor Windows en Linux zijn gratis en hebben alle functies.",
+  "get_apple": "Download in de App Store",
+  "win_sub": "Windows 10 en 11 · 64-bit installatieprogramma",
+  "linux_sub": "Elke distributie (.tar.gz) · Ubuntu, Debian, Mint (.deb)",
+  "win_note": "Windows meldt misschien ‘Uw pc is beveiligd door Windows’ omdat {app} nieuw is. Kies Meer informatie en daarna Toch uitvoeren.",
+  "linux_note": "Linux: pak de .tar.gz uit en start install.sh, of open de .deb in je software-installatie."
  },
  "pages": {
   "inkbeam": {
@@ -162,7 +169,7 @@
     "Stemmingen voor gitaar, bas, ukelele, viool, altviool, cello en banjo",
     "Metronoom met accenten, onderverdelingen en tap-tempo",
     "Toongenerator voor elke noot",
-    "A4 van 430 tot 450 Hz, transponerende instrumenten, Do-Re-Mi-namen",
+    "A4 van 415 tot 446 Hz, transponerende instrumenten, Do-Re-Mi-namen",
     "Werkt offline"
    ]
   },

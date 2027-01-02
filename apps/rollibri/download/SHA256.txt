@@ -1,0 +1,3 @@
+9c4a57b90e21809d31ba4ac530079257e65129eda5a95948d87d4abff886da7d  Rollibri-Setup.exe
+1b209aaecf18dc4593ed637ff515c9f519fc1c85dd0ecf6407074f1a9e4f0cbe  Rollibri-linux-amd64.deb
+2de09e9b2dd764aada04d59bd2dbbe227003e4a80952235f9b08144fb5bf7e75  Rollibri-linux-x64.tar.gz

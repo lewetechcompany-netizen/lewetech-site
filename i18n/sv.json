@@ -68,13 +68,13 @@
    "kind": "AR-teckning",
    "tag": "Rita av vilket foto som helst på papper med mobilkameran.",
    "price": "Gratis att ladda ner. Pro: 2,99 € i veckan efter 3 gratisdagar, eller 11,99 € per år.",
-   "plat": "Android."
+   "plat": "Android. iPhone kommer snart."
   },
   "sunleak": {
    "kind": "Filmkamera",
    "tag": "En filmkamera i fickan: korn, glöd och den orange datumstämpeln.",
    "price": "4,49 € en gång.",
-   "plat": "Android."
+   "plat": "Android. iPhone kommer snart."
   },
   "glowcut": {
    "kind": "Videoredigerare",
@@ -86,19 +86,19 @@
    "kind": "Stämapparat och metronom",
    "tag": "Stäm ditt instrument på några sekunder och håll takten.",
    "price": "2,39 € en gång.",
-   "plat": "Android."
+   "plat": "Android · Windows · Linux. iPhone kommer snart."
   },
   "tidyroll": {
    "kind": "Fotorensare",
    "tag": "Svep höger för att behålla, vänster för att radera. Rensa galleriet på några minuter.",
    "price": "Gratis att ladda ner. Pro: 2,09 € i veckan efter 3 gratisdagar, eller 29,99 € per år.",
-   "plat": "Android."
+   "plat": "Android · Windows · Linux. iPhone kommer snart."
   },
   "recallo": {
    "kind": "Flashcards",
    "tag": "Flashcards med spaced repetition. Tio minuter om dagen, ihågkommet för gott.",
    "price": "8,99 € en gång.",
-   "plat": "Android."
+   "plat": "Android · Windows · Linux. iPhone kommer snart."
   }
  },
  "page": {
@@ -118,7 +118,14 @@
   "terms": "Användarvillkor",
   "help_h": "Behöver du hjälp?",
   "help_p": "Skriv till oss och berätta vilken enhet du använder.",
-  "more_h": "Fler appar från Lewe Tech"
+  "more_h": "Fler appar från Lewe Tech",
+  "dl_h": "Ladda ner till datorn",
+  "dl_free": "Versionerna för Windows och Linux är gratis och har alla funktioner.",
+  "get_apple": "Hämta i App Store",
+  "win_sub": "Windows 10 och 11 · 64-bitars installationsprogram",
+  "linux_sub": "Alla distributioner (.tar.gz) · Ubuntu, Debian, Mint (.deb)",
+  "win_note": "Windows kan säga ”Windows skyddade datorn” eftersom {app} är nytt. Välj Mer information och sedan Kör ändå.",
+  "linux_note": "Linux: packa upp .tar.gz och kör install.sh, eller öppna .deb i programinstalleraren."
  },
  "pages": {
   "inkbeam": {
@@ -162,7 +169,7 @@
     "Stämningar för gitarr, bas, ukulele, fiol, altfiol, cello och banjo",
     "Metronom med accenter, underindelningar och tap tempo",
     "Tongenerator för varje ton",
-    "A4 från 430 till 450 Hz, transponerande instrument, Do-Re-Mi-namn",
+    "A4 från 415 till 446 Hz, transponerande instrument, Do-Re-Mi-namn",
     "Fungerar offline"
    ]
   },

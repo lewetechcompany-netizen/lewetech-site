@@ -68,13 +68,13 @@
    "kind": "Desen în realitate augmentată",
    "tag": "Copiază orice fotografie pe hârtie cu camera telefonului.",
    "price": "Descărcare gratuită. Pro: 2,99 € pe săptămână după 3 zile gratuite sau 11,99 € pe an.",
-   "plat": "Android."
+   "plat": "Android. iPhone în curând."
   },
   "sunleak": {
    "kind": "Aparat foto cu film",
    "tag": "Un aparat cu film în buzunar: granulație, strălucire și data portocalie.",
    "price": "4,49 € o singură dată.",
-   "plat": "Android."
+   "plat": "Android. iPhone în curând."
   },
   "glowcut": {
    "kind": "Editor video",
@@ -86,19 +86,19 @@
    "kind": "Acordor și metronom",
    "tag": "Acordează-ți instrumentul în câteva secunde și ține ritmul.",
    "price": "2,39 € o singură dată.",
-   "plat": "Android."
+   "plat": "Android · Windows · Linux. iPhone în curând."
   },
   "tidyroll": {
    "kind": "Curățare de fotografii",
    "tag": "Glisează la dreapta ca să păstrezi, la stânga ca să ștergi. Faci ordine în galerie în câteva minute.",
    "price": "Descărcare gratuită. Pro: 2,09 € pe săptămână după 3 zile gratuite sau 29,99 € pe an.",
-   "plat": "Android."
+   "plat": "Android · Windows · Linux. iPhone în curând."
   },
   "recallo": {
    "kind": "Fișe de memorare",
    "tag": "Fișe cu repetiție spațiată. Zece minute pe zi și ții minte pentru totdeauna.",
    "price": "8,99 € o singură dată.",
-   "plat": "Android."
+   "plat": "Android · Windows · Linux. iPhone în curând."
   }
  },
  "page": {
@@ -118,7 +118,14 @@
   "terms": "Termeni de utilizare",
   "help_h": "Ai nevoie de ajutor?",
   "help_p": "Scrie-ne și spune-ne ce dispozitiv folosești.",
-  "more_h": "Alte aplicații de la Lewe Tech"
+  "more_h": "Alte aplicații de la Lewe Tech",
+  "dl_h": "Descarcă pentru computer",
+  "dl_free": "Versiunile pentru Windows și Linux sunt gratuite și au toate funcțiile.",
+  "get_apple": "Descarcă din App Store",
+  "win_sub": "Windows 10 și 11 · program de instalare pe 64 de biți",
+  "linux_sub": "Orice distribuție (.tar.gz) · Ubuntu, Debian, Mint (.deb)",
+  "win_note": "Windows poate afișa „Windows v-a protejat PC-ul” pentru că {app} este nou. Alege Mai multe informații, apoi Rulează oricum.",
+  "linux_note": "Linux: dezarhivează .tar.gz și rulează install.sh, sau deschide .deb în programul de instalare."
  },
  "pages": {
   "inkbeam": {
@@ -162,7 +169,7 @@
     "Acordaje pentru chitară, bas, ukulele, vioară, violă, violoncel și banjo",
     "Metronom cu accente, subdiviziuni și tempo prin atingere",
     "Generator de ton pentru fiecare notă",
-    "La4 de la 430 la 450 Hz, instrumente transpozitoare, nume Do-Re-Mi",
+    "La4 de la 415 la 446 Hz, instrumente transpozitoare, nume Do-Re-Mi",
     "Funcționează offline"
    ]
   },

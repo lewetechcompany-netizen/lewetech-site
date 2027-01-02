@@ -68,13 +68,13 @@
    "kind": "Dibujo con realidad aumentada",
    "tag": "Calca cualquier foto en papel con la cámara del móvil.",
    "price": "Descarga gratis. Pro: 2,99 € a la semana tras 3 días gratis, o 11,99 € al año.",
-   "plat": "Android."
+   "plat": "Android. iPhone, muy pronto."
   },
   "sunleak": {
    "kind": "Cámara analógica",
    "tag": "Una cámara de carrete en el bolsillo: grano, brillo y la fecha naranja.",
    "price": "4,49 € en un solo pago.",
-   "plat": "Android."
+   "plat": "Android. iPhone, muy pronto."
   },
   "glowcut": {
    "kind": "Editor de vídeo",
@@ -86,19 +86,19 @@
    "kind": "Afinador y metrónomo",
    "tag": "Afina tu instrumento en segundos y mantén el ritmo.",
    "price": "2,39 € en un solo pago.",
-   "plat": "Android."
+   "plat": "Android · Windows · Linux. iPhone, muy pronto."
   },
   "tidyroll": {
    "kind": "Limpiador de fotos",
    "tag": "Desliza a la derecha para guardar y a la izquierda para borrar. Ordena tu galería en minutos.",
    "price": "Descarga gratis. Pro: 2,09 € a la semana tras 3 días gratis, o 29,99 € al año.",
-   "plat": "Android."
+   "plat": "Android · Windows · Linux. iPhone, muy pronto."
   },
   "recallo": {
    "kind": "Tarjetas de estudio",
    "tag": "Tarjetas con repetición espaciada. Diez minutos al día y lo recuerdas para siempre.",
    "price": "8,99 € en un solo pago.",
-   "plat": "Android."
+   "plat": "Android · Windows · Linux. iPhone, muy pronto."
   }
  },
  "page": {
@@ -118,7 +118,14 @@
   "terms": "Condiciones de uso",
   "help_h": "¿Necesitas ayuda?",
   "help_p": "Escríbenos y dinos qué dispositivo usas.",
-  "more_h": "Más apps de Lewe Tech"
+  "more_h": "Más apps de Lewe Tech",
+  "dl_h": "Descargar para el ordenador",
+  "dl_free": "Las versiones para Windows y Linux son gratis y tienen todas las funciones.",
+  "get_apple": "Consíguelo en el App Store",
+  "win_sub": "Windows 10 y 11 · instalador de 64 bits",
+  "linux_sub": "Cualquier distribución (.tar.gz) · Ubuntu, Debian, Mint (.deb)",
+  "win_note": "Windows puede decir «Windows protegió su PC» porque {app} es nuevo. Elige Más información y luego Ejecutar de todas formas.",
+  "linux_note": "Linux: descomprime el .tar.gz y ejecuta install.sh, o abre el .deb en tu instalador de software."
  },
  "pages": {
   "inkbeam": {
@@ -162,7 +169,7 @@
     "Afinaciones para guitarra, bajo, ukelele, violín, viola, violonchelo y banjo",
     "Metrónomo con acentos, subdivisiones y tempo por toques",
     "Generador de tonos para cada nota",
-    "La4 de 430 a 450 Hz, instrumentos transpositores, nombres Do-Re-Mi",
+    "La4 de 415 a 446 Hz, instrumentos transpositores, nombres Do-Re-Mi",
     "Funciona sin conexión"
    ]
   },

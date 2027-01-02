@@ -68,13 +68,13 @@
    "kind": "AR-piirtäminen",
    "tag": "Jäljennä mikä tahansa kuva paperille puhelimen kameralla.",
    "price": "Ilmainen ladata. Pro: 2,99 € viikossa 3 ilmaisen päivän jälkeen tai 11,99 € vuodessa.",
-   "plat": "Android."
+   "plat": "Android. iPhone-versio tulossa."
   },
   "sunleak": {
    "kind": "Filmikamera",
    "tag": "Filmikamera taskussa: rakeisuus, hehku ja oranssi päivämääräleima.",
    "price": "4,49 € kertamaksuna.",
-   "plat": "Android."
+   "plat": "Android. iPhone-versio tulossa."
   },
   "glowcut": {
    "kind": "Videoeditori",
@@ -86,19 +86,19 @@
    "kind": "Viritin ja metronomi",
    "tag": "Viritä soittimesi sekunneissa ja pysy tahdissa.",
    "price": "2,39 € kertamaksuna.",
-   "plat": "Android."
+   "plat": "Android · Windows · Linux. iPhone-versio tulossa."
   },
   "tidyroll": {
    "kind": "Kuvien siivous",
    "tag": "Pyyhkäise oikealle säilyttääksesi, vasemmalle poistaaksesi. Siisti galleria minuuteissa.",
    "price": "Ilmainen ladata. Pro: 2,09 € viikossa 3 ilmaisen päivän jälkeen tai 29,99 € vuodessa.",
-   "plat": "Android."
+   "plat": "Android · Windows · Linux. iPhone-versio tulossa."
   },
   "recallo": {
    "kind": "Muistikortit",
    "tag": "Muistikortit ja jaksotettu kertaus. Kymmenen minuuttia päivässä, muistissa pysyvästi.",
    "price": "8,99 € kertamaksuna.",
-   "plat": "Android."
+   "plat": "Android · Windows · Linux. iPhone-versio tulossa."
   }
  },
  "page": {
@@ -118,7 +118,14 @@
   "terms": "Käyttöehdot",
   "help_h": "Tarvitsetko apua?",
   "help_p": "Kirjoita meille ja kerro, mitä laitetta käytät.",
-  "more_h": "Lisää Lewe Techin sovelluksia"
+  "more_h": "Lisää Lewe Techin sovelluksia",
+  "dl_h": "Lataa tietokoneelle",
+  "dl_free": "Windows- ja Linux-versiot ovat ilmaisia, ja niissä on kaikki ominaisuudet.",
+  "get_apple": "Lataa App Storesta",
+  "win_sub": "Windows 10 ja 11 · 64-bittinen asennusohjelma",
+  "linux_sub": "Mikä tahansa jakelu (.tar.gz) · Ubuntu, Debian, Mint (.deb)",
+  "win_note": "Windows voi sanoa ”Windows suojasi tietokonettasi”, koska {app} on uusi. Valitse Lisätietoja ja sitten Suorita silti.",
+  "linux_note": "Linux: pura .tar.gz ja aja install.sh, tai avaa .deb ohjelmistoasentimessa."
  },
  "pages": {
   "inkbeam": {
@@ -162,7 +169,7 @@
     "Kitaran, basson, ukulelen, viulun, alttoviulun, sellon ja banjon vireet",
     "Metronomi aksenteilla, jaoilla ja napautustempolla",
     "Äänigeneraattori jokaiselle sävelelle",
-    "A4 430–450 Hz, transponoivat soittimet, Do-Re-Mi-nimet",
+    "A4 415–446 Hz, transponoivat soittimet, Do-Re-Mi-nimet",
     "Toimii ilman nettiä"
    ]
   },

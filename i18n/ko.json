@@ -68,13 +68,13 @@
    "kind": "AR 드로잉",
    "tag": "휴대폰 카메라로 어떤 사진이든 종이에 따라 그릴 수 있습니다.",
    "price": "무료 다운로드. Pro: 3일 무료 후 주 €2.99 또는 연 €11.99.",
-   "plat": "Android."
+   "plat": "Android. iPhone 버전 출시 예정."
   },
   "sunleak": {
    "kind": "필름 카메라",
    "tag": "주머니 속 필름 카메라: 입자, 빛 번짐, 주황색 날짜 표시.",
    "price": "한 번 결제 €4.49.",
-   "plat": "Android."
+   "plat": "Android. iPhone 버전 출시 예정."
   },
   "glowcut": {
    "kind": "영상 편집기",
@@ -86,19 +86,19 @@
    "kind": "튜너와 메트로놈",
    "tag": "악기를 몇 초 만에 조율하고 박자를 지키세요.",
    "price": "한 번 결제 €2.39.",
-   "plat": "Android."
+   "plat": "Android · Windows · Linux. iPhone 버전 출시 예정."
   },
   "tidyroll": {
    "kind": "사진 정리",
    "tag": "오른쪽으로 밀면 남기고, 왼쪽으로 밀면 삭제. 몇 분이면 갤러리가 깔끔해집니다.",
    "price": "무료 다운로드. Pro: 3일 무료 후 주 €2.09 또는 연 €29.99.",
-   "plat": "Android."
+   "plat": "Android · Windows · Linux. iPhone 버전 출시 예정."
   },
   "recallo": {
    "kind": "플래시카드",
    "tag": "간격 반복 플래시카드. 하루 10분으로 오래 기억합니다.",
    "price": "한 번 결제 €8.99.",
-   "plat": "Android."
+   "plat": "Android · Windows · Linux. iPhone 버전 출시 예정."
   }
  },
  "page": {
@@ -118,7 +118,14 @@
   "terms": "이용약관",
   "help_h": "도움이 필요하신가요?",
   "help_p": "사용하는 기기를 적어 이메일을 보내 주세요.",
-  "more_h": "Lewe Tech의 다른 앱"
+  "more_h": "Lewe Tech의 다른 앱",
+  "dl_h": "컴퓨터용 다운로드",
+  "dl_free": "Windows와 Linux 버전은 무료이며 모든 기능을 제공합니다.",
+  "get_apple": "App Store에서 다운로드",
+  "win_sub": "Windows 10 및 11 · 64비트 설치 프로그램",
+  "linux_sub": "모든 배포판 (.tar.gz) · Ubuntu, Debian, Mint (.deb)",
+  "win_note": "{app}가 새 앱이라 Windows가 \"Windows의 PC 보호\" 메시지를 표시할 수 있습니다. 추가 정보를 선택한 다음 실행을 선택하세요.",
+  "linux_note": "Linux: .tar.gz 압축을 풀고 install.sh를 실행하거나 .deb를 소프트웨어 설치 프로그램에서 여세요."
  },
  "pages": {
   "inkbeam": {
@@ -162,7 +169,7 @@
     "기타, 베이스, 우쿨렐레, 바이올린, 비올라, 첼로, 밴조 조율",
     "강세, 박 세분, 탭 템포를 갖춘 메트로놈",
     "모든 음을 위한 톤 생성기",
-    "A4 430~450 Hz, 이조 악기, 도레미 계이름 지원",
+    "A4 415~446 Hz, 이조 악기, 도레미 계이름 지원",
     "오프라인으로 작동"
    ]
   },

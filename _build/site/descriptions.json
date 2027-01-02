@@ -1,0 +1,592 @@
+{
+ "recallo": {
+  "en": {
+   "name": "Recallo: Flashcards & SRS",
+   "text": "Recallo is a fast, beautiful flashcard app built on spaced repetition, the proven way to remember things for good. Each card comes back right before you would forget it, so ten minutes a day is enough.\n\nSTUDY SMARTER\n• Spaced repetition with learning steps and smart intervals\n• Again, Hard, Good and Easy: the next review time is shown on each button\n• Streak, cards reviewed today, retention and a 15-week calendar\n• Text-to-speech for language cards\n\nYOUR CARDS, YOUR WAY\n• Make your own decks in seconds\n• Import CSV and TSV files or decks exported from Anki (.apkg)\n• Export any deck as CSV\n• Search, edit and organise your cards\n• Two ready-made decks to start with\n\nONE PRICE\nNo subscription, no ads, no account. Works offline.\n\nPRIVATE BY DESIGN\nYour cards and study history stay on your phone."
+  },
+  "fi": {
+   "name": "Recallo: muistikortit",
+   "text": "Recallo on nopea ja kaunis muistikorttisovellus, joka perustuu jaksotettuun kertaukseen, todistetusti tehokkaimpaan tapaan muistaa asiat pysyvästi. Kortti palaa juuri ennen kuin unohtaisit sen, joten kymmenen minuuttia päivässä riittää.\n\nOPISKELE FIKSUMMIN\n• Jaksotettu kertaus oppimisvaiheilla ja älykkäillä väleillä\n• Uudelleen, Vaikea, Hyvä ja Helppo: seuraava kertausaika näkyy jokaisessa painikkeessa\n• Putki, päivän kertaukset, muistiprosentti ja 15 viikon kalenteri\n• Puhesynteesi kielikortteihin\n\nOMAT KORTTISI, OMALLA TAVALLASI\n• Tee omia pakkoja sekunneissa\n• Tuo CSV- ja TSV-tiedostoja tai Ankista vietyjä pakkoja (.apkg)\n• Vie mikä tahansa pakka CSV-tiedostona\n• Hae, muokkaa ja järjestä kortteja\n• Kaksi valmista pakkaa aloitukseen\n\nYKSI HINTA\nEi tilausta, ei mainoksia, ei tiliä. Toimii ilman nettiä.\n\nYKSITYISYYS\nKorttisi ja opiskeluhistoriasi pysyvät puhelimessasi."
+  },
+  "sv": {
+   "name": "Recallo: Flashcards & SRS",
+   "text": "Recallo är en snabb och snygg flashcard-app byggd på intervallrepetition, det beprövade sättet att minnas saker för gott. Varje kort kommer tillbaka precis innan du skulle glömma det, så tio minuter om dagen räcker.\n\nPLUGGA SMARTARE\n• Intervallrepetition med inlärningssteg och smarta intervall\n• Igen, Svår, Bra och Lätt: nästa repetitionstid visas på varje knapp\n• Svit, kort repeterade i dag, minnesgrad och en kalender över 15 veckor\n• Text till tal för språkkort\n\nDINA KORT, PÅ DITT SÄTT\n• Skapa egna kortlekar på några sekunder\n• Importera CSV- och TSV-filer eller kortlekar exporterade från Anki (.apkg)\n• Exportera vilken kortlek som helst som CSV\n• Sök, redigera och organisera dina kort\n• Två färdiga kortlekar att börja med\n\nETT PRIS\nEngångsköp. Inget abonnemang, inga annonser, inget konto. Fungerar offline.\n\nINTEGRITET\nDina kort och din studiehistorik stannar i telefonen."
+  },
+  "no": {
+   "name": "Recallo: Flashcards & SRS",
+   "text": "Recallo er en rask og vakker flashcard-app som viser hvert kort rett før du ville glemt det. Ti minutter om dagen er nok.\n\n• Repetisjon med smarte intervaller\n• Igjen, Vanskelig, Bra og Lett med neste dato på knappen\n• Importer CSV, TSV og bunker fra Anki (.apkg)\n• Opplesing for språkkort\n• Dager på rad, statistikk og kalender\n\nEngangskjøp. Ikke abonnement, ingen reklame, ingen konto. Virker uten nett, og kortene blir på telefonen."
+  },
+  "da": {
+   "name": "Recallo: Flashcards & SRS",
+   "text": "Recallo er en hurtig og smuk flashcard-app, der viser hvert kort, lige før du ville glemme det. Ti minutter om dagen er nok.\n\n• Spaced repetition med smarte intervaller\n• Igen, Svært, Godt og Let med næste dato på knappen\n• Importér CSV, TSV og bunker fra Anki (.apkg)\n• Oplæsning til sprogkort\n• Dage i træk, statistik og kalender\n\nEngangskøb. Intet abonnement, ingen reklamer, ingen konto. Virker offline, og dine kort bliver på telefonen."
+  },
+  "de": {
+   "name": "Recallo: Karteikarten & SRS",
+   "text": "Recallo ist eine schnelle, schöne Karteikarten-App mit verteilter Wiederholung, der bewährten Methode, sich Dinge dauerhaft zu merken. Jede Karte kommt genau dann zurück, bevor du sie vergessen würdest, deshalb reichen zehn Minuten am Tag.\n\nSCHLAUER LERNEN\n• Verteilte Wiederholung mit Lernschritten und klugen Intervallen\n• Nochmal, Schwer, Gut und Einfach: Der nächste Wiederholungstermin steht auf jeder Taste\n• Serie, heute wiederholte Karten, Behaltensquote und ein Kalender über 15 Wochen\n• Sprachausgabe für Sprachkarten\n\nDEINE KARTEN, DEIN WEG\n• Eigene Stapel in Sekunden erstellen\n• CSV- und TSV-Dateien oder aus Anki exportierte Stapel (.apkg) importieren\n• Jeden Stapel als CSV exportieren\n• Karten suchen, bearbeiten und ordnen\n• Zwei fertige Stapel für den Anfang\n\nEIN PREIS\nEinmalkauf. Kein Abo, keine Werbung, kein Konto. Funktioniert offline.\n\nDATENSCHUTZ\nDeine Karten und dein Lernverlauf bleiben auf deinem Handy."
+  },
+  "nl": {
+   "name": "Recallo: Flashcards & SRS",
+   "text": "Recallo is een snelle, mooie flashcard-app gebaseerd op gespreide herhaling, de bewezen manier om dingen voorgoed te onthouden. Elke kaart komt terug net voordat je hem zou vergeten, dus tien minuten per dag is genoeg.\n\nSLIMMER LEREN\n• Gespreide herhaling met leerstappen en slimme intervallen\n• Opnieuw, Moeilijk, Goed en Makkelijk: op elke knop zie je wanneer de volgende herhaling is\n• Reeks, kaarten herhaald vandaag, onthoudpercentage en een kalender van 15 weken\n• Tekst-naar-spraak voor taalkaarten\n\nJOUW KAARTEN, JOUW MANIER\n• Maak in een paar seconden je eigen stapels\n• Importeer CSV- en TSV-bestanden of stapels die uit Anki zijn geëxporteerd (.apkg)\n• Exporteer elke stapel als CSV\n• Zoek, bewerk en orden je kaarten\n• Twee kant-en-klare stapels om mee te beginnen\n\nEÉN PRIJS\nEenmalige aankoop. Geen abonnement, geen reclame, geen account. Werkt offline.\n\nPRIVACY\nJe kaarten en je leergeschiedenis blijven op je telefoon."
+  },
+  "fr": {
+   "name": "Recallo : cartes mémoire SRS",
+   "text": "Recallo est une appli de cartes mémoire rapide et élégante, basée sur la répétition espacée, la méthode éprouvée pour retenir durablement. Chaque carte revient juste avant que vous ne l'oubliiez : dix minutes par jour suffisent.\n\nAPPRENEZ MIEUX\n• Répétition espacée avec étapes d'apprentissage et intervalles intelligents\n• À revoir, Difficile, Bien et Facile : la prochaine révision est indiquée sur chaque bouton\n• Série, cartes révisées aujourd'hui, taux de rétention et calendrier sur 15 semaines\n• Synthèse vocale pour les cartes de langue\n\nVOS CARTES, À VOTRE FAÇON\n• Créez vos paquets en quelques secondes\n• Importez des fichiers CSV et TSV ou des paquets exportés d'Anki (.apkg)\n• Exportez n'importe quel paquet en CSV\n• Recherchez, modifiez et organisez vos cartes\n• Deux paquets prêts à l'emploi pour commencer\n\nUN SEUL PRIX\nAchat unique. Pas d'abonnement, pas de pub, pas de compte. Fonctionne hors ligne.\n\nCONFIDENTIALITÉ\nVos cartes et votre historique restent sur votre téléphone."
+  },
+  "es": {
+   "name": "Recallo: Tarjetas de estudio",
+   "text": "Recallo es una app de tarjetas de estudio rápida y bonita basada en la repetición espaciada, el método probado para recordar las cosas para siempre. Cada tarjeta vuelve justo antes de que la olvides, así que diez minutos al día son suficientes.\n\nESTUDIA MEJOR\n• Repetición espaciada con pasos de aprendizaje e intervalos inteligentes\n• Otra vez, Difícil, Bien y Fácil: cada botón muestra cuándo será el próximo repaso\n• Racha, tarjetas repasadas hoy, retención y un calendario de 15 semanas\n• Texto a voz para tarjetas de idiomas\n\nTUS TARJETAS, A TU MANERA\n• Crea tus propios mazos en segundos\n• Importa archivos CSV y TSV o mazos exportados de Anki (.apkg)\n• Exporta cualquier mazo como CSV\n• Busca, edita y organiza tus tarjetas\n• Dos mazos listos para empezar\n\nUN SOLO PRECIO\nPago único. Sin suscripción, sin anuncios, sin cuenta. Funciona sin conexión.\n\nPRIVACIDAD\nTus tarjetas y tu historial de estudio se quedan en tu teléfono."
+  },
+  "it": {
+   "name": "Recallo: Flashcard e SRS",
+   "text": "Recallo è un'app di flashcard veloce ed elegante basata sulla ripetizione dilazionata, il metodo collaudato per ricordare le cose per sempre. Ogni carta torna appena prima che tu la dimentichi, quindi bastano dieci minuti al giorno.\n\nSTUDIA MEGLIO\n• Ripetizione dilazionata con fasi di apprendimento e intervalli intelligenti\n• Di nuovo, Difficile, Bene e Facile: ogni pulsante mostra quando sarà il prossimo ripasso\n• Serie, carte ripassate oggi, memorizzazione e un calendario di 15 settimane\n• Sintesi vocale per le carte di lingue\n\nLE TUE CARTE, A MODO TUO\n• Crea i tuoi mazzi in pochi secondi\n• Importa file CSV e TSV o mazzi esportati da Anki (.apkg)\n• Esporta qualsiasi mazzo in CSV\n• Cerca, modifica e organizza le tue carte\n• Due mazzi pronti per iniziare\n\nUN SOLO PREZZO\nAcquisto unico. Nessun abbonamento, nessuna pubblicità, nessun account. Funziona offline.\n\nPRIVACY\nLe tue carte e la cronologia di studio restano sul telefono."
+  },
+  "pt": {
+   "name": "Recallo: Flashcards e SRS",
+   "text": "O Recallo é um app de flashcards rápido e bonito, baseado em repetição espaçada, o método comprovado para lembrar das coisas de vez. Cada cartão volta logo antes de você esquecer, então dez minutos por dia bastam.\n\nESTUDE MELHOR\n• Repetição espaçada com etapas de aprendizado e intervalos inteligentes\n• De novo, Difícil, Bom e Fácil: cada botão mostra quando será a próxima revisão\n• Sequência, cartões revisados hoje, retenção e um calendário de 15 semanas\n• Leitura em voz alta para cartões de idiomas\n\nSEUS CARTÕES, DO SEU JEITO\n• Crie seus próprios baralhos em segundos\n• Importe arquivos CSV e TSV ou baralhos exportados do Anki (.apkg)\n• Exporte qualquer baralho como CSV\n• Pesquise, edite e organize seus cartões\n• Dois baralhos prontos para começar\n\nPREÇO ÚNICO\nCompra única. Sem assinatura, sem anúncios, sem conta. Funciona offline.\n\nPRIVACIDADE\nSeus cartões e seu histórico de estudo ficam no seu celular."
+  },
+  "pl": {
+   "name": "Recallo: Fiszki i SRS",
+   "text": "Recallo to szybka i ładna aplikacja z fiszkami oparta na powtórkach w odstępach, sprawdzonej metodzie zapamiętywania na dobre. Każda fiszka wraca tuż przed tym, zanim ją zapomnisz, więc wystarczy dziesięć minut dziennie.\n\nUCZ SIĘ MĄDRZEJ\n• Powtórki w odstępach z etapami nauki i inteligentnymi interwałami\n• Jeszcze raz, Trudne, Dobre i Łatwe: na każdym przycisku widać termin kolejnej powtórki\n• Seria, fiszki powtórzone dzisiaj, skuteczność zapamiętywania i kalendarz z 15 tygodni\n• Czytanie na głos dla fiszek językowych\n\nTWOJE FISZKI, PO TWOJEMU\n• Twórz własne talie w kilka sekund\n• Importuj pliki CSV i TSV lub talie wyeksportowane z Anki (.apkg)\n• Eksportuj dowolną talię do CSV\n• Wyszukuj, edytuj i porządkuj fiszki\n• Dwie gotowe talie na start\n\nJEDNA CENA\nJednorazowy zakup. Bez subskrypcji, bez reklam, bez konta. Działa offline.\n\nPRYWATNOŚĆ\nTwoje fiszki i historia nauki zostają w telefonie."
+  },
+  "cs": {
+   "name": "Recallo: Kartičky na učení",
+   "text": "Recallo je rychlá a krásná aplikace s kartičkami, která každou ukáže těsně předtím, než byste ji zapomněli. Stačí deset minut denně.\n\n• Opakování s chytrými intervaly\n• Znovu, Těžké, Dobré a Lehké s dalším termínem přímo na tlačítku\n• Import CSV, TSV a balíčků z Anki (.apkg)\n• Předčítání jazykových kartiček\n• Série dní, statistiky a kalendář\n\nJednorázový nákup. Bez předplatného, bez reklam, bez účtu. Funguje offline a kartičky zůstávají v telefonu."
+  },
+  "ro": {
+   "name": "Recallo: Cartonașe de învățat",
+   "text": "Recallo este o aplicație rapidă și frumoasă care îți arată fiecare cartonaș chiar înainte să îl uiți. Zece minute pe zi sunt de ajuns.\n\n• Repetare la intervale inteligente\n• Din nou, Greu, Bine și Ușor, cu data următoare pe buton\n• Importă CSV, TSV și pachete Anki (.apkg)\n• Citire cu voce tare pentru limbi străine\n• Zile la rând, statistici și calendar\n\nO singură plată. Fără abonament, fără reclame, fără cont. Merge offline, iar cartonașele rămân pe telefon."
+  },
+  "hu": {
+   "name": "Recallo: Tanulókártyák",
+   "text": "A Recallo gyors és szép tanulókártya-app, amely közvetlenül azelőtt mutatja a kártyát, hogy elfelejtenéd. Napi tíz perc elég.\n\n• Ismétlés okos időközökkel\n• Újra, Nehéz, Jó és Könnyű, a gombon a következő időponttal\n• CSV-, TSV- és Anki-paklik (.apkg) importálása\n• Felolvasás a nyelvi kártyákhoz\n• Napi sorozat, statisztika és naptár\n\nEgyszeri vásárlás. Nincs előfizetés, nincs reklám, nincs fiók. Offline is működik, a kártyáid a telefonodon maradnak."
+  },
+  "el": {
+   "name": "Recallo: Κάρτες μάθησης",
+   "text": "Το Recallo είναι μια γρήγορη και όμορφη εφαρμογή που δείχνει κάθε κάρτα λίγο πριν την ξεχάσεις. Δέκα λεπτά τη μέρα φτάνουν.\n\n• Επανάληψη με έξυπνα διαστήματα\n• Ξανά, Δύσκολο, Καλό και Εύκολο με τον επόμενο χρόνο στο κουμπί\n• Εισαγωγή CSV, TSV και τράπουλων Anki (.apkg)\n• Ανάγνωση δυνατά για κάρτες γλωσσών\n• Σερί ημερών, στατιστικά και ημερολόγιο\n\nΕφάπαξ αγορά. Χωρίς συνδρομή, διαφημίσεις ή λογαριασμό. Δουλεύει χωρίς σύνδεση και οι κάρτες μένουν στο κινητό."
+  },
+  "ru": {
+   "name": "Recallo: Карточки для учёбы",
+   "text": "Recallo – быстрое и красивое приложение с карточками, которое показывает каждую прямо перед тем, как ты её забудешь. Десяти минут в день достаточно.\n\n• Повторение с умными интервалами\n• Снова, Трудно, Хорошо и Легко со следующей датой на кнопке\n• Импорт CSV, TSV и колод Anki (.apkg)\n• Озвучивание языковых карточек\n• Дни подряд, статистика и календарь\n\nРазовая покупка. Без подписки, рекламы и аккаунта. Работает офлайн, карточки остаются в телефоне."
+  },
+  "uk": {
+   "name": "Recallo: Картки для навчання",
+   "text": "Recallo – швидкий і гарний додаток із картками, який показує кожну саме перед тим, як ти її забудеш. Десяти хвилин на день досить.\n\n• Повторення з розумними інтервалами\n• Знову, Важко, Добре й Легко з наступною датою на кнопці\n• Імпорт CSV, TSV і колод Anki (.apkg)\n• Озвучення мовних карток\n• Дні поспіль, статистика й календар\n\nОдноразова покупка. Без підписки, реклами й акаунта. Працює офлайн, картки залишаються в телефоні."
+  },
+  "tr": {
+   "name": "Recallo: Bilgi Kartları & SRS",
+   "text": "Recallo, aralıklı tekrara dayanan hızlı ve şık bir bilgi kartı uygulamasıdır; bilgileri kalıcı olarak hatırlamanın kanıtlanmış yolu. Her kart tam unutmak üzereyken geri gelir, bu yüzden günde on dakika yeterlidir.\n\nDAHA AKILLI ÇALIŞ\n• Öğrenme adımları ve akıllı aralıklarla aralıklı tekrar\n• Tekrar, Zor, İyi ve Kolay: bir sonraki tekrar zamanı her düğmede görünür\n• Seri, bugün tekrarlanan kartlar, hatırlama oranı ve 15 haftalık takvim\n• Dil kartları için metin okuma\n\nKARTLARIN, SENİN TARZIN\n• Saniyeler içinde kendi destelerini oluştur\n• CSV ve TSV dosyalarını veya Anki'den dışa aktarılan desteleri (.apkg) içe aktar\n• Herhangi bir desteyi CSV olarak dışa aktar\n• Kartlarını ara, düzenle ve organize et\n• Başlamak için iki hazır deste\n\nTEK FİYAT\nTek seferlik satın alma. Abonelik yok, reklam yok, hesap yok. Çevrimdışı çalışır.\n\nGİZLİLİK\nKartların ve çalışma geçmişin telefonunda kalır."
+  },
+  "ar": {
+   "name": "Recallo: بطاقات تعليمية",
+   "text": "‏Recallo تطبيق بطاقات سريع وجميل يعرض كل بطاقة قبل أن تنساها مباشرة. عشر دقائق يوميًا تكفي.\n\n• تكرار بفواصل ذكية\n• مجددًا وصعب وجيد وسهل مع الموعد القادم على الزر\n• استيراد CSV وTSV ومجموعات Anki (.apkg)\n• قراءة بصوت عالٍ لبطاقات اللغات\n• أيام متتالية وإحصاءات وتقويم\n\nشراء لمرة واحدة. بدون اشتراك وبدون إعلانات وبدون حساب. يعمل بدون إنترنت وتبقى بطاقاتك على هاتفك."
+  },
+  "he": {
+   "name": "Recallo: כרטיסיות לימוד",
+   "text": "Recallo היא אפליקציית כרטיסיות מהירה ויפה שמציגה כל כרטיס רגע לפני ששוכחים אותו. עשר דקות ביום מספיקות.\n\n• חזרה במרווחים חכמים\n• שוב, קשה, טוב וקל עם המועד הבא על הכפתור\n• ייבוא CSV, TSV וחבילות Anki (.apkg)\n• הקראה לכרטיסי שפה\n• רצף ימים, סטטיסטיקה ולוח שנה\n\nרכישה חד-פעמית. בלי מינוי, בלי פרסומות, בלי חשבון. עובד בלי אינטרנט, והכרטיסים נשארים בטלפון."
+  },
+  "hi": {
+   "name": "Recallo: फ़्लैशकार्ड और SRS",
+   "text": "Recallo एक तेज़ और सुंदर फ़्लैशकार्ड ऐप है जो स्पेस्ड रिपिटिशन पर आधारित है, यानी चीज़ों को हमेशा के लिए याद रखने का आज़माया हुआ तरीका। हर कार्ड ठीक उससे पहले लौटता है जब आप उसे भूलने वाले हों, इसलिए रोज़ दस मिनट काफ़ी हैं।\n\nस्मार्ट तरीके से पढ़ें\n• लर्निंग स्टेप्स और स्मार्ट इंटरवल के साथ स्पेस्ड रिपिटिशन\n• फिर से, कठिन, अच्छा और आसान: हर बटन पर अगली रिव्यू का समय दिखता है\n• स्ट्रीक, आज रिव्यू किए गए कार्ड, याद रखने की दर और 15 हफ़्तों का कैलेंडर\n• भाषा कार्ड के लिए टेक्स्ट-टू-स्पीच\n\nआपके कार्ड, आपके तरीके से\n• सेकंडों में अपने डेक बनाएँ\n• CSV और TSV फ़ाइलें या Anki से एक्सपोर्ट किए गए डेक (.apkg) इंपोर्ट करें\n• किसी भी डेक को CSV के रूप में एक्सपोर्ट करें\n• अपने कार्ड खोजें, एडिट करें और व्यवस्थित करें\n• शुरुआत के लिए दो तैयार डेक\n\nएक ही क़ीमत\nएक बार की ख़रीद। कोई सदस्यता नहीं, कोई विज्ञापन नहीं, कोई खाता नहीं। ऑफ़लाइन काम करता है।\n\nगोपनीयता\nआपके कार्ड और पढ़ाई का इतिहास आपके फ़ोन पर ही रहता है।"
+  },
+  "id": {
+   "name": "Recallo: Kartu Hafalan & SRS",
+   "text": "Recallo adalah aplikasi kartu hafalan yang cepat dan indah berbasis pengulangan berjarak, cara terbukti untuk mengingat sesuatu selamanya. Setiap kartu muncul kembali tepat sebelum kamu lupa, jadi sepuluh menit sehari sudah cukup.\n\nBELAJAR LEBIH CERDAS\n• Pengulangan berjarak dengan langkah belajar dan interval pintar\n• Lagi, Sulit, Bagus, dan Mudah: waktu ulasan berikutnya terlihat di setiap tombol\n• Rangkaian hari, kartu yang diulas hari ini, tingkat ingatan, dan kalender 15 minggu\n• Teks ke suara untuk kartu bahasa\n\nKARTUMU, CARAMU\n• Buat dek sendiri dalam hitungan detik\n• Impor file CSV dan TSV atau dek yang diekspor dari Anki (.apkg)\n• Ekspor dek apa pun sebagai CSV\n• Cari, edit, dan atur kartumu\n• Dua dek siap pakai untuk memulai\n\nSATU HARGA\nSekali beli. Tanpa langganan, tanpa iklan, tanpa akun. Berfungsi offline.\n\nPRIVASI\nKartu dan riwayat belajarmu tetap di ponselmu."
+  },
+  "vi": {
+   "name": "Recallo: Thẻ ghi nhớ & SRS",
+   "text": "Recallo là ứng dụng thẻ ghi nhớ nhanh và đẹp, dựa trên phương pháp lặp lại ngắt quãng, cách đã được chứng minh để nhớ lâu. Mỗi thẻ quay lại đúng lúc bạn sắp quên, nên chỉ cần mười phút mỗi ngày.\n\nHỌC THÔNG MINH HƠN\n• Lặp lại ngắt quãng với các bước học và khoảng cách thông minh\n• Học lại, Khó, Tốt và Dễ: thời gian ôn tiếp theo hiện trên từng nút\n• Chuỗi ngày học, số thẻ đã ôn hôm nay, tỷ lệ ghi nhớ và lịch 15 tuần\n• Đọc thành tiếng cho thẻ ngôn ngữ\n\nTHẺ CỦA BẠN, THEO CÁCH CỦA BẠN\n• Tạo bộ thẻ riêng chỉ trong vài giây\n• Nhập tệp CSV, TSV hoặc bộ thẻ xuất từ Anki (.apkg)\n• Xuất bất kỳ bộ thẻ nào dưới dạng CSV\n• Tìm kiếm, chỉnh sửa và sắp xếp thẻ\n• Hai bộ thẻ có sẵn để bắt đầu\n\nMỘT GIÁ DUY NHẤT\nMua một lần. Không đăng ký, không quảng cáo, không tài khoản. Hoạt động ngoại tuyến.\n\nQUYỀN RIÊNG TƯ\nThẻ và lịch sử học của bạn luôn nằm trong điện thoại."
+  },
+  "th": {
+   "name": "Recallo: แฟลชการ์ด",
+   "text": "Recallo เป็นแอปแฟลชการ์ดที่เร็วและสวย แสดงการ์ดแต่ละใบก่อนที่คุณจะลืมพอดี วันละสิบนาทีก็พอ\n\n• ทบทวนด้วยช่วงเวลาอัจฉริยะ\n• อีกครั้ง ยาก ดี ง่าย พร้อมเวลาถัดไปบนปุ่ม\n• นำเข้า CSV, TSV และสำรับ Anki (.apkg)\n• อ่านออกเสียงสำหรับการ์ดภาษา\n• วันต่อเนื่อง สถิติ และปฏิทิน\n\nซื้อครั้งเดียว ไม่ต้องสมัคร ไม่มีโฆษณา ไม่ต้องมีบัญชี ใช้แบบออฟไลน์ได้ และการ์ดอยู่ในโทรศัพท์ของคุณ"
+  },
+  "zh": {
+   "name": "Recallo：记忆卡片与间隔重复",
+   "text": "Recallo 是一款基于间隔重复的快速、精美的记忆卡片应用，间隔重复是经过验证的长期记忆方法。每张卡片都会在你快要忘记之前再次出现，所以每天十分钟就够了。\n\n更聪明地学习\n• 带学习步骤和智能间隔的间隔重复\n• 重来、困难、良好和简单：每个按钮上都显示下次复习时间\n• 连续学习天数、今日复习卡片数、记忆保持率和 15 周日历\n• 语言卡片支持朗读\n\n你的卡片，你做主\n• 几秒钟就能创建自己的卡组\n• 导入 CSV 和 TSV 文件或从 Anki 导出的卡组（.apkg）\n• 将任意卡组导出为 CSV\n• 搜索、编辑和整理卡片\n• 附带两个现成的卡组，马上开始\n\n一次付费\n一次性购买。无订阅，无广告，无需账号。可离线使用。\n\n隐私\n你的卡片和学习记录都保存在你的手机上。"
+  },
+  "zh-TW": {
+   "name": "Recallo：記憶卡片與間隔重複",
+   "text": "Recallo 是一款基於間隔重複的快速、精美的記憶卡片應用，間隔重複是經過驗證的長期記憶方法。每張卡片都會在你快要忘記之前再次出現，所以每天十分鐘就夠了。\n\n更聰明地學習\n• 帶學習步驟和智慧間隔的間隔重複\n• 重來、困難、良好和簡單：每個按鈕上都顯示下次複習時間\n• 連續學習天數、今日複習卡片數、記憶保持率和 15 週日歷\n• 語言卡片支援朗讀\n\n你的卡片，你做主\n• 幾秒鐘就能建立自己的卡組\n• 匯入 CSV 和 TSV 檔案或從 Anki 匯出的卡組（.apkg）\n• 將任意卡組匯出為 CSV\n• 搜尋、編輯和整理卡片\n• 附帶兩個現成的卡組，馬上開始\n\n一次付費\n一次性購買。無訂閱，無廣告，無需賬號。可離線使用。\n\n隱私\n你的卡片和學習記錄都儲存在你的手機上。"
+  },
+  "ja": {
+   "name": "Recallo: 暗記カード・SRS",
+   "text": "Recallo は、間隔反復（スペースド・リピティション）を使った、速くて美しい暗記カードアプリ。忘れかけるちょうどその前にカードが戻ってくるので、1日10分で十分です。\n\n賢く学ぶ\n• 学習ステップとスマートな間隔による間隔反復\n• もう一度・難しい・正解・簡単：次の復習タイミングが各ボタンに表示\n• 連続記録、今日復習したカード数、定着率、15週間のカレンダー\n• 語学カードの読み上げ機能\n\n自分らしくカードを作る\n• 数秒で自分だけのデッキを作成\n• CSV・TSV ファイルや Anki からエクスポートしたデッキ（.apkg）をインポート\n• どのデッキも CSV でエクスポート\n• カードの検索、編集、整理\n• すぐに始められる2つのデッキ付き\n\n買い切り\n一度の購入だけ。サブスクなし、広告なし、アカウント不要。オフラインで使えます。\n\nプライバシー\nカードと学習履歴はスマホの中だけに保存されます。"
+  },
+  "ko": {
+   "name": "Recallo: 암기 카드 & SRS",
+   "text": "Recallo는 간격 반복을 기반으로 한 빠르고 아름다운 암기 카드 앱입니다. 간격 반복은 오래 기억하는 검증된 방법이에요. 카드는 잊어버리기 직전에 다시 나타나서 하루 10분이면 충분합니다.\n\n더 똑똑하게 공부하기\n• 학습 단계와 스마트한 간격을 갖춘 간격 반복\n• 다시, 어려움, 좋음, 쉬움: 다음 복습 시간이 각 버튼에 표시돼요\n• 연속 학습, 오늘 복습한 카드, 기억률, 15주 달력\n• 언어 카드용 음성 읽기\n\n나만의 방식으로 카드 만들기\n• 몇 초 만에 나만의 덱 만들기\n• CSV, TSV 파일 또는 Anki에서 내보낸 덱(.apkg) 가져오기\n• 모든 덱을 CSV로 내보내기\n• 카드 검색, 편집, 정리\n• 바로 시작할 수 있는 두 가지 덱 제공\n\n한 번 구매\n일회성 구매. 구독 없음, 광고 없음, 계정 없음. 오프라인에서도 작동합니다.\n\n개인정보 보호\n카드와 학습 기록은 휴대폰에만 저장됩니다."
+  }
+ },
+ "tunebird": {
+  "en": {
+   "name": "Tunebird: Tuner & Metronome",
+   "text": "Tunebird is the friendly practice companion for every musician: an accurate tuner, a metronome and a tone generator in one simple app. The little bird smiles when you are in tune.\n\nTUNER\n• Chromatic tuner that hears every note\n• Clear needle with cents, plus the bird that smiles when you are in tune\n• Guitar, drop D, half step down, bass, ukulele, violin, viola, cello and banjo tunings\n• A4 from 415 to 446 Hz, transposing instruments (B♭, E♭, F) and Do-Re-Mi note names\n\nMETRONOME\n• Steady, sample-exact clicks from 30 to 300 BPM\n• Accents, time signatures and subdivisions\n• Tap tempo and three click sounds\n\nTONE GENERATOR\n• Play any note as a reference tone, in three sounds\n\nONE PRICE\nNo subscription, no ads, no account. Works offline.\n\nPRIVATE BY DESIGN\nThe tuner listens only while it is open. The sound is analysed on your phone and never recorded or sent anywhere."
+  },
+  "fi": {
+   "name": "Tunebird: viritin ja metronomi",
+   "text": "Tunebird on jokaisen muusikon ystävällinen harjoituskaveri: tarkka viritin, metronomi ja äänigeneraattori yhdessä selkeässä sovelluksessa. Pieni lintu hymyilee, kun olet vireessä.\n\nVIRITIN\n• Kromaattinen viritin, joka kuulee jokaisen sävelen\n• Selkeä osoitin senteillä sekä lintu, joka hymyilee vireessä\n• Kitaran, drop D:n, puoli sävelaskelta alemman, basson, ukulelen, viulun, alttoviulun, sellon ja banjon vireet\n• A4 415–446 Hz, transponoivat soittimet (B♭, E♭, F) ja Do-Re-Mi-nimet\n\nMETRONOMI\n• Tasaiset, näytteen tarkat iskut 30–300 BPM\n• Aksentit, tahtilajit ja jaot\n• Napautustempo ja kolme iskuääntä\n\nÄÄNIGENERAATTORI\n• Soita mikä tahansa sävel vertailuääneksi kolmella soundilla\n\nYKSI HINTA\nEi tilausta, ei mainoksia, ei tiliä. Toimii ilman nettiä.\n\nYKSITYISYYS\nViritin kuuntelee vain ollessaan auki. Ääni analysoidaan puhelimessasi, eikä sitä koskaan tallenneta tai lähetetä minnekään."
+  },
+  "sv": {
+   "name": "Tunebird: Stämmare & metronom",
+   "text": "Tunebird är den vänliga övningskompisen för alla musiker: en exakt stämapparat, en metronom och en tongenerator i en enkel app. Den lilla fågeln ler när du är stämd.\n\nSTÄMAPPARAT\n• Kromatisk stämapparat som hör varje ton\n• Tydlig nål med cent, plus fågeln som ler när du är rätt stämd\n• Stämningar för gitarr, drop D, halvton ner, bas, ukulele, fiol, altfiol, cello och banjo\n• A4 från 415 till 446 Hz, transponerande instrument (B♭, E♭, F) och do-re-mi-namn\n\nMETRONOM\n• Stadiga, sampelexakta klick från 30 till 300 BPM\n• Accenter, taktarter och underdelningar\n• Tap tempo och tre klickljud\n\nTONGENERATOR\n• Spela vilken ton som helst som referenston, med tre ljud\n\nETT PRIS\nEngångsköp. Inget abonnemang, inga annonser, inget konto. Fungerar offline.\n\nINTEGRITET\nStämapparaten lyssnar bara när den är öppen. Ljudet analyseras i telefonen och spelas aldrig in eller skickas någonstans."
+  },
+  "no": {
+   "name": "Tunebird: Stemmer & metronom",
+   "text": "Tunebird er den vennlige øvekameraten for alle musikere. Den lille fuglen smiler når du treffer tonen.\n\n• Kromatisk stemmer med tydelig nål og cent\n• Gitar, drop D, bass, ukulele, fiolin, bratsj, cello og banjo\n• A4 fra 415 til 446 Hz og transponerende instrumenter\n• Metronom fra 30 til 300 BPM med aksenter, taktarter og tapp-tempo\n• Referansetoner i tre lyder\n\nEngangskjøp. Ikke abonnement, ingen reklame, ingen konto. Virker uten nett, og lyden tas aldri opp."
+  },
+  "da": {
+   "name": "Tunebird: Stemmer & metronom",
+   "text": "Tunebird er den venlige øvekammerat til alle musikere. Den lille fugl smiler, når du rammer tonen.\n\n• Kromatisk stemmer med tydelig nål og cent\n• Guitar, drop D, bas, ukulele, violin, bratsch, cello og banjo\n• A4 fra 415 til 446 Hz og transponerende instrumenter\n• Metronom fra 30 til 300 BPM med accenter, taktarter og tap-tempo\n• Referencetoner i tre lyde\n\nEngangskøb. Intet abonnement, ingen reklamer, ingen konto. Virker offline, og lyden optages aldrig."
+  },
+  "de": {
+   "name": "Tunebird: Stimmgerät, Metronom",
+   "text": "Tunebird ist der freundliche Übungsbegleiter für alle Musiker: ein präzises Stimmgerät, ein Metronom und ein Tongenerator in einer einfachen App. Der kleine Vogel lächelt, wenn du richtig gestimmt bist.\n\nSTIMMGERÄT\n• Chromatisches Stimmgerät, das jeden Ton hört\n• Klare Nadel mit Cent-Anzeige, dazu der Vogel, der lächelt, wenn du gestimmt bist\n• Stimmungen für Gitarre, Drop D, Halbton tiefer, Bass, Ukulele, Violine, Bratsche, Cello und Banjo\n• A4 von 415 bis 446 Hz, transponierende Instrumente (B♭, E♭, F) und Do-Re-Mi-Notennamen\n\nMETRONOM\n• Gleichmäßige, samplegenaue Klicks von 30 bis 300 BPM\n• Betonungen, Taktarten und Unterteilungen\n• Tap-Tempo und drei Klickklänge\n\nTONGENERATOR\n• Spiele jeden Ton als Referenzton, in drei Klängen\n\nEIN PREIS\nEinmalkauf. Kein Abo, keine Werbung, kein Konto. Funktioniert offline.\n\nDATENSCHUTZ\nDas Stimmgerät hört nur zu, solange es geöffnet ist. Der Klang wird auf deinem Handy analysiert und nie aufgenommen oder irgendwohin gesendet."
+  },
+  "nl": {
+   "name": "Tunebird: Tuner & metronoom",
+   "text": "Tunebird is de vriendelijke oefenmaat voor elke muzikant: een nauwkeurige tuner, een metronoom en een toongenerator in één eenvoudige app. Het vogeltje lacht als je zuiver gestemd bent.\n\nTUNER\n• Chromatische tuner die elke noot hoort\n• Duidelijke naald met cents, plus het vogeltje dat lacht als je zuiver bent\n• Stemmingen voor gitaar, drop D, halve toon lager, bas, ukelele, viool, altviool, cello en banjo\n• A4 van 415 tot 446 Hz, transponerende instrumenten (B♭, E♭, F) en do-re-mi-namen\n\nMETRONOOM\n• Stabiele, sample-exacte klikken van 30 tot 300 BPM\n• Accenten, maatsoorten en onderverdelingen\n• Tap tempo en drie klikgeluiden\n\nTOONGENERATOR\n• Speel elke noot als referentietoon, met drie klanken\n\nEÉN PRIJS\nEenmalige aankoop. Geen abonnement, geen reclame, geen account. Werkt offline.\n\nPRIVACY\nDe tuner luistert alleen als hij open is. Het geluid wordt op je telefoon geanalyseerd en nooit opgenomen of verstuurd."
+  },
+  "fr": {
+   "name": "Tunebird : Accordeur Métronome",
+   "text": "Tunebird est le compagnon d'entraînement sympa de tous les musiciens : un accordeur précis, un métronome et un générateur de sons dans une seule appli simple. Le petit oiseau sourit quand vous êtes juste.\n\nACCORDEUR\n• Accordeur chromatique qui entend toutes les notes\n• Aiguille claire avec les cents, et l'oiseau qui sourit quand c'est juste\n• Accordages guitare, drop D, un demi-ton plus bas, basse, ukulélé, violon, alto, violoncelle et banjo\n• La4 de 415 à 446 Hz, instruments transpositeurs (Si♭, Mi♭, Fa) et noms de notes do-ré-mi\n\nMÉTRONOME\n• Clics réguliers et précis, de 30 à 300 BPM\n• Accents, mesures et subdivisions\n• Tap tempo et trois sons de clic\n\nGÉNÉRATEUR DE SONS\n• Jouez n'importe quelle note comme son de référence, avec trois timbres\n\nUN SEUL PRIX\nAchat unique. Pas d'abonnement, pas de pub, pas de compte. Fonctionne hors ligne.\n\nCONFIDENTIALITÉ\nL'accordeur n'écoute que lorsqu'il est ouvert. Le son est analysé sur votre téléphone et n'est jamais enregistré ni envoyé."
+  },
+  "es": {
+   "name": "Tunebird: Afinador y metrónomo",
+   "text": "Tunebird es el compañero de práctica para cualquier músico: un afinador preciso, un metrónomo y un generador de tonos en una app sencilla. El pajarito sonríe cuando estás afinado.\n\nAFINADOR\n• Afinador cromático que escucha todas las notas\n• Aguja clara con cents, y el pájaro que sonríe cuando estás afinado\n• Afinaciones para guitarra, drop D, medio tono abajo, bajo, ukelele, violín, viola, violonchelo y banjo\n• La4 de 415 a 446 Hz, instrumentos transpositores (Si♭, Mi♭, Fa) y nombres de notas do-re-mi\n\nMETRÓNOMO\n• Clics estables y exactos de 30 a 300 BPM\n• Acentos, compases y subdivisiones\n• Tap tempo y tres sonidos de clic\n\nGENERADOR DE TONOS\n• Toca cualquier nota como tono de referencia, con tres sonidos\n\nUN SOLO PRECIO\nPago único. Sin suscripción, sin anuncios, sin cuenta. Funciona sin conexión.\n\nPRIVACIDAD\nEl afinador solo escucha mientras está abierto. El sonido se analiza en tu teléfono y nunca se graba ni se envía."
+  },
+  "it": {
+   "name": "Tunebird: Accordatore",
+   "text": "Tunebird è il compagno di pratica amichevole per ogni musicista: un accordatore preciso, un metronomo e un generatore di toni in un'unica app semplice. L'uccellino sorride quando sei intonato.\n\nACCORDATORE\n• Accordatore cromatico che sente ogni nota\n• Lancetta chiara con i cent, più l'uccellino che sorride quando sei intonato\n• Accordature per chitarra, drop D, mezzo tono sotto, basso, ukulele, violino, viola, violoncello e banjo\n• La4 da 415 a 446 Hz, strumenti traspositori (Si♭, Mi♭, Fa) e nomi delle note do-re-mi\n\nMETRONOMO\n• Clic regolari e precisi da 30 a 300 BPM\n• Accenti, tempi e suddivisioni\n• Tap tempo e tre suoni di clic\n\nGENERATORE DI TONI\n• Suona qualsiasi nota come tono di riferimento, con tre suoni\n\nUN SOLO PREZZO\nAcquisto unico. Nessun abbonamento, nessuna pubblicità, nessun account. Funziona offline.\n\nPRIVACY\nL'accordatore ascolta solo quando è aperto. Il suono viene analizzato sul telefono e non viene mai registrato né inviato."
+  },
+  "pt": {
+   "name": "Tunebird: Afinador e Metrônomo",
+   "text": "O Tunebird é o companheiro de estudo de todo músico: um afinador preciso, um metrônomo e um gerador de tons em um app simples. O passarinho sorri quando você está afinado.\n\nAFINADOR\n• Afinador cromático que ouve todas as notas\n• Ponteiro claro com cents, e o pássaro que sorri quando você está afinado\n• Afinações para violão e guitarra, drop D, meio tom abaixo, baixo, ukulele, violino, viola, violoncelo e banjo\n• Lá4 de 415 a 446 Hz, instrumentos transpositores (Si♭, Mi♭, Fá) e nomes de notas dó-ré-mi\n\nMETRÔNOMO\n• Cliques estáveis e exatos de 30 a 300 BPM\n• Acentos, compassos e subdivisões\n• Tap tempo e três sons de clique\n\nGERADOR DE TONS\n• Toque qualquer nota como tom de referência, com três sons\n\nPREÇO ÚNICO\nCompra única. Sem assinatura, sem anúncios, sem conta. Funciona offline.\n\nPRIVACIDADE\nO afinador só escuta enquanto está aberto. O som é analisado no seu celular e nunca é gravado nem enviado."
+  },
+  "pl": {
+   "name": "Tunebird: Stroik i metronom",
+   "text": "Tunebird to przyjazny towarzysz ćwiczeń dla każdego muzyka: precyzyjny stroik, metronom i generator dźwięku w jednej prostej aplikacji. Mały ptaszek uśmiecha się, gdy jesteś nastrojony.\n\nSTROIK\n• Stroik chromatyczny, który słyszy każdy dźwięk\n• Wyraźna wskazówka z centami i ptaszek, który uśmiecha się, gdy strój jest idealny\n• Stroje dla gitary, drop D, pół tonu niżej, basu, ukulele, skrzypiec, altówki, wiolonczeli i banjo\n• A4 od 415 do 446 Hz, instrumenty transponujące (B♭, E♭, F) i nazwy dźwięków do-re-mi\n\nMETRONOM\n• Równe, dokładne kliknięcia od 30 do 300 BPM\n• Akcenty, metrum i podziały\n• Tap tempo i trzy dźwięki kliknięcia\n\nGENERATOR DŹWIĘKU\n• Zagraj dowolny dźwięk jako ton odniesienia, w trzech barwach\n\nJEDNA CENA\nJednorazowy zakup. Bez subskrypcji, bez reklam, bez konta. Działa offline.\n\nPRYWATNOŚĆ\nStroik słucha tylko wtedy, gdy jest otwarty. Dźwięk jest analizowany w telefonie i nigdy nie jest nagrywany ani wysyłany."
+  },
+  "cs": {
+   "name": "Tunebird: Ladička a metronom",
+   "text": "Tunebird je přátelský parťák na cvičení pro každého muzikanta. Ptáček se usměje, když ladíte.\n\n• Chromatická ladička s jasnou ručičkou a centy\n• Kytara, drop D, basa, ukulele, housle, viola, violoncello a banjo\n• A4 od 415 do 446 Hz a transponující nástroje\n• Metronom od 30 do 300 BPM s důrazy, takty a vyťukáním tempa\n• Referenční tóny ve třech zvucích\n\nJednorázový nákup. Bez předplatného, bez reklam, bez účtu. Funguje offline a zvuk se nikdy nenahrává."
+  },
+  "ro": {
+   "name": "Tunebird: Acordor și metronom",
+   "text": "Tunebird este partenerul prietenos de exersat al oricărui muzician. Pasărea zâmbește când ești acordat.\n\n• Acordor cromatic cu ac clar și cenți\n• Chitară, drop D, bas, ukulele, vioară, violă, violoncel și banjo\n• A4 între 415 și 446 Hz și instrumente transpozitorii\n• Metronom de la 30 la 300 BPM cu accente, măsuri și tempo prin atingere\n• Tonuri de referință în trei sunete\n\nO singură plată. Fără abonament, fără reclame, fără cont. Merge offline, iar sunetul nu este înregistrat niciodată."
+  },
+  "hu": {
+   "name": "Tunebird: Hangoló és metronóm",
+   "text": "A Tunebird minden zenész barátságos gyakorlótársa. A kismadár mosolyog, ha tiszta a hang.\n\n• Kromatikus hangoló jól látható mutatóval és centekkel\n• Gitár, drop D, basszusgitár, ukulele, hegedű, brácsa, cselló és bendzsó\n• A4 415 és 446 Hz között, transzponáló hangszerekkel\n• Metronóm 30 és 300 BPM között hangsúlyokkal és koppintós tempóval\n• Referenciahangok három hangzással\n\nEgyszeri vásárlás. Nincs előfizetés, nincs reklám, nincs fiók. Offline is működik, a hangot soha nem rögzíti."
+  },
+  "el": {
+   "name": "Tunebird: Κουρδιστήρι",
+   "text": "Το Tunebird είναι ο φιλικός σύντροφος κάθε μουσικού στην εξάσκηση. Το πουλάκι χαμογελά όταν πετυχαίνεις τον τόνο.\n\n• Χρωματικό κουρδιστήρι με καθαρή βελόνα και σεντς\n• Κιθάρα, drop D, μπάσο, γιουκαλίλι, βιολί, βιόλα, τσέλο και μπάντζο\n• A4 από 415 έως 446 Hz και όργανα μεταφοράς\n• Μετρονόμος από 30 έως 300 BPM με τονισμούς, μέτρα και τέμπο με χτύπημα\n• Τόνοι αναφοράς με τρεις ήχους\n\nΕφάπαξ αγορά. Χωρίς συνδρομή, διαφημίσεις ή λογαριασμό. Δουλεύει χωρίς σύνδεση και ο ήχος δεν ηχογραφείται ποτέ."
+  },
+  "ru": {
+   "name": "Tunebird: Тюнер и метроном",
+   "text": "Tunebird – дружелюбный помощник для занятий любого музыканта. Птичка улыбается, когда ты попадаешь в ноту.\n\n• Хроматический тюнер с чёткой стрелкой и центами\n• Гитара, drop D, бас, укулеле, скрипка, альт, виолончель и банджо\n• A4 от 415 до 446 Гц и транспонирующие инструменты\n• Метроном от 30 до 300 BPM с акцентами, размерами и темпом по нажатию\n• Эталонные тоны с тремя звуками\n\nРазовая покупка. Без подписки, рекламы и аккаунта. Работает офлайн, звук никогда не записывается."
+  },
+  "uk": {
+   "name": "Tunebird: Тюнер і метроном",
+   "text": "Tunebird – привітний помічник для занять кожного музиканта. Пташка усміхається, коли ти влучаєш у ноту.\n\n• Хроматичний тюнер із чіткою стрілкою та центами\n• Гітара, drop D, бас, укулеле, скрипка, альт, віолончель і банджо\n• A4 від 415 до 446 Гц і транспонувальні інструменти\n• Метроном від 30 до 300 BPM з акцентами, розмірами й темпом за дотиком\n• Еталонні тони з трьома звуками\n\nОдноразова покупка. Без підписки, реклами й акаунта. Працює офлайн, звук ніколи не записується."
+  },
+  "tr": {
+   "name": "Tunebird: Akort ve Metronom",
+   "text": "Tunebird her müzisyen için samimi bir çalışma arkadaşı: hassas bir akort cihazı, bir metronom ve bir ton üreteci tek bir basit uygulamada. Akordun doğru olduğunda küçük kuş gülümser.\n\nAKORT CİHAZI\n• Her notayı duyan kromatik akort cihazı\n• Sent gösteren net bir ibre ve akordun doğru olduğunda gülümseyen kuş\n• Gitar, drop D, yarım ses pes, bas, ukulele, keman, viyola, çello ve banjo akortları\n• 415–446 Hz arası A4, transpoze çalgılar (B♭, E♭, F) ve do-re-mi nota adları\n\nMETRONOM\n• 30–300 BPM arası düzenli ve hassas tıklamalar\n• Vurgular, ölçüler ve alt bölümler\n• Tap tempo ve üç tıklama sesi\n\nTON ÜRETECİ\n• Herhangi bir notayı üç farklı sesle referans ton olarak çal\n\nTEK FİYAT\nTek seferlik satın alma. Abonelik yok, reklam yok, hesap yok. Çevrimdışı çalışır.\n\nGİZLİLİK\nAkort cihazı yalnızca açıkken dinler. Ses telefonunda analiz edilir; asla kaydedilmez veya bir yere gönderilmez."
+  },
+  "ar": {
+   "name": "Tunebird: موالف ومترونوم",
+   "text": "‏Tunebird رفيق التدريب الودود لكل موسيقي. يبتسم العصفور عندما تضبط النغمة.\n\n• موالف كروماتي بمؤشر واضح وسنتات\n• جيتار وdrop D وباص ويوكوليلي وكمان وفيولا وتشيلو وبانجو\n• ‏A4 من 415 إلى 446 هرتز وآلات النقل\n• مترونوم من 30 إلى 300 BPM مع التشديد والموازين وتحديد السرعة بالنقر\n• نغمات مرجعية بثلاثة أصوات\n\nشراء لمرة واحدة. بدون اشتراك وبدون إعلانات وبدون حساب. يعمل بدون إنترنت ولا يُسجَّل الصوت أبدًا."
+  },
+  "he": {
+   "name": "Tunebird: טיונר ומטרונום",
+   "text": "Tunebird היא שותפה ידידותית לאימון לכל מוזיקאי. הציפור מחייכת כשאתם מכוונים.\n\n• טיונר כרומטי עם מחוג ברור וסנטים\n• גיטרה, drop D, בס, יוקולילי, כינור, ויולה, צ'לו ובנג'ו\n• A4 מ-415 עד 446 הרץ וכלים בטרנספוזיציה\n• מטרונום מ-30 עד 300 BPM עם הדגשות, משקלים וקצב בהקשה\n• צלילי ייחוס בשלושה גוונים\n\nרכישה חד-פעמית. בלי מינוי, בלי פרסומות, בלי חשבון. עובד בלי אינטרנט, והצליל אף פעם לא מוקלט."
+  },
+  "hi": {
+   "name": "Tunebird: ट्यूनर और मेट्रोनोम",
+   "text": "Tunebird हर संगीतकार का दोस्ताना रियाज़ साथी है: एक सटीक ट्यूनर, एक मेट्रोनोम और एक टोन जनरेटर, एक ही आसान ऐप में। सुर सही होने पर छोटी चिड़िया मुस्कुराती है।\n\nट्यूनर\n• हर सुर को सुनने वाला क्रोमैटिक ट्यूनर\n• सेंट के साथ साफ़ सुई, और सुर सही होने पर मुस्कुराती चिड़िया\n• गिटार, ड्रॉप D, आधा सुर नीचे, बेस, यूकुलेले, वायलिन, वायोला, चेलो और बैंजो ट्यूनिंग\n• A4 415 से 446 Hz तक, ट्रांसपोज़िंग वाद्य (B♭, E♭, F) और डो-रे-मी नोट नाम\n\nमेट्रोनोम\n• 30 से 300 BPM तक स्थिर, सटीक क्लिक\n• एक्सेंट, ताल चिह्न और सबडिविज़न\n• टैप टेम्पो और तीन क्लिक ध्वनियाँ\n\nटोन जनरेटर\n• किसी भी सुर को तीन ध्वनियों में संदर्भ टोन की तरह बजाएँ\n\nएक ही क़ीमत\nएक बार की ख़रीद। कोई सदस्यता नहीं, कोई विज्ञापन नहीं, कोई खाता नहीं। ऑफ़लाइन काम करता है।\n\nगोपनीयता\nट्यूनर सिर्फ़ तब सुनता है जब ऐप खुला हो। आवाज़ का विश्लेषण आपके फ़ोन पर होता है और उसे कभी रिकॉर्ड या कहीं भेजा नहीं जाता।"
+  },
+  "id": {
+   "name": "Tunebird: Tuner & Metronom",
+   "text": "Tunebird adalah teman latihan yang ramah untuk setiap musisi: tuner yang akurat, metronom, dan generator nada dalam satu aplikasi sederhana. Burung kecilnya tersenyum saat nadamu pas.\n\nTUNER\n• Tuner kromatik yang mendengar setiap nada\n• Jarum jelas dengan sen, plus burung yang tersenyum saat nadamu pas\n• Stem gitar, drop D, turun setengah nada, bas, ukulele, biola, viola, cello, dan banjo\n• A4 dari 415 sampai 446 Hz, alat musik transposisi (B♭, E♭, F), dan nama nada do-re-mi\n\nMETRONOM\n• Ketukan stabil dan presisi dari 30 sampai 300 BPM\n• Aksen, birama, dan subdivisi\n• Tap tempo dan tiga suara ketukan\n\nGENERATOR NADA\n• Mainkan nada apa pun sebagai nada acuan, dengan tiga suara\n\nSATU HARGA\nSekali beli. Tanpa langganan, tanpa iklan, tanpa akun. Berfungsi offline.\n\nPRIVASI\nTuner hanya mendengarkan saat aplikasi terbuka. Suara dianalisis di ponselmu dan tidak pernah direkam atau dikirim ke mana pun."
+  },
+  "vi": {
+   "name": "Tunebird: Lên dây & Đếm nhịp",
+   "text": "Tunebird là người bạn luyện tập thân thiện cho mọi nhạc công: máy lên dây chính xác, máy đếm nhịp và máy tạo âm trong một ứng dụng đơn giản. Chú chim nhỏ sẽ mỉm cười khi bạn lên dây chuẩn.\n\nLÊN DÂY\n• Máy lên dây chromatic nghe được mọi nốt\n• Kim chỉ rõ ràng có hiển thị cent, cùng chú chim mỉm cười khi bạn chuẩn\n• Cách lên dây cho guitar, drop D, hạ nửa cung, bass, ukulele, violin, viola, cello và banjo\n• A4 từ 415 đến 446 Hz, nhạc cụ dịch giọng (B♭, E♭, F) và tên nốt Đô-Rê-Mi\n\nĐẾM NHỊP\n• Tiếng gõ đều và chính xác từ 30 đến 300 BPM\n• Phách mạnh, nhịp và chia phách\n• Gõ để đo tempo và ba âm thanh gõ\n\nTẠO ÂM\n• Phát bất kỳ nốt nào làm âm chuẩn, với ba âm sắc\n\nMỘT GIÁ DUY NHẤT\nMua một lần. Không đăng ký, không quảng cáo, không tài khoản. Hoạt động ngoại tuyến.\n\nQUYỀN RIÊNG TƯ\nMáy lên dây chỉ nghe khi ứng dụng đang mở. Âm thanh được phân tích trên điện thoại và không bao giờ bị ghi âm hay gửi đi."
+  },
+  "th": {
+   "name": "Tunebird: จูนเนอร์ & เมโทรนอม",
+   "text": "Tunebird คือเพื่อนซ้อมดนตรีของนักดนตรีทุกคน นกน้อยจะยิ้มเมื่อเสียงของคุณตรง\n\n• จูนเนอร์โครมาติกพร้อมเข็มชัดเจนและหน่วยเซนต์\n• กีตาร์ drop D เบส อูคูเลเล่ ไวโอลิน วิโอลา เชลโล และแบนโจ\n• A4 ตั้งแต่ 415 ถึง 446 Hz และเครื่องดนตรีทรานสโพส\n• เมโทรนอม 30 ถึง 300 BPM พร้อมเน้นเสียง อัตราจังหวะ และแตะตั้งเทมโป\n• เสียงอ้างอิง 3 แบบ\n\nซื้อครั้งเดียว ไม่ต้องสมัคร ไม่มีโฆษณา ไม่ต้องมีบัญชี ใช้แบบออฟไลน์ได้ และไม่บันทึกเสียง"
+  },
+  "zh": {
+   "name": "Tunebird：调音器和节拍器",
+   "text": "Tunebird 是每位音乐人的贴心练习伙伴：精准的调音器、节拍器和音源发生器，集成在一个简单的应用里。音准对了，小鸟就会微笑。\n\n调音器\n• 能听出每个音的半音阶调音器\n• 带音分显示的清晰指针，音准时小鸟会微笑\n• 吉他、Drop D、降半音、贝斯、尤克里里、小提琴、中提琴、大提琴和班卓琴调音\n• A4 可设为 415 至 446 Hz，支持移调乐器（B♭、E♭、F）和唱名（do-re-mi）\n\n节拍器\n• 30 至 300 BPM 稳定精准的节拍\n• 重音、拍号和细分\n• 敲击测速和三种节拍音\n\n音源发生器\n• 用三种音色把任意音作为参考音播放\n\n一次付费\n一次性购买。无订阅，无广告，无需账号。可离线使用。\n\n隐私\n调音器只在打开时聆听。声音在你的手机上分析，绝不会被录制或发送。"
+  },
+  "zh-TW": {
+   "name": "Tunebird：調音器和節拍器",
+   "text": "Tunebird 是每位音樂人的貼心練習夥伴：精準的調音器、節拍器和音源發生器，整合在一個簡單的應用裡。音準對了，小鳥就會微笑。\n\n調音器\n• 能聽出每個音的半音階調音器\n• 帶音分顯示的清晰指標，音準時小鳥會微笑\n• 吉他、Drop D、降半音、貝斯、尤克里裡、小提琴、中提琴、大提琴和班卓琴調音\n• A4 可設為 415 至 446 Hz，支援移調樂器（B♭、E♭、F）和唱名（do-re-mi）\n\n節拍器\n• 30 至 300 BPM 穩定精準的節拍\n• 重音、拍號和細分\n• 敲擊測速和三種節拍音\n\n音源發生器\n• 用三種音色把任意音作為參考音播放\n\n一次付費\n一次性購買。無訂閱，無廣告，無需賬號。可離線使用。\n\n隱私\n調音器只在開啟時聆聽。聲音在你的手機上分析，絕不會被錄製或傳送。"
+  },
+  "ja": {
+   "name": "Tunebird: チューナー＆メトロノーム",
+   "text": "Tunebird はすべてのミュージシャンのための、やさしい練習パートナー。高精度なチューナー、メトロノーム、トーンジェネレーターがひとつのシンプルなアプリに。チューニングが合うと小鳥がにっこり笑います。\n\nチューナー\n• すべての音を聞き取るクロマチックチューナー\n• セント表示つきの見やすい針と、音が合うと笑う小鳥\n• ギター、ドロップD、半音下げ、ベース、ウクレレ、バイオリン、ビオラ、チェロ、バンジョーのチューニング\n• A4 は 415〜446 Hz、移調楽器（B♭、E♭、F）、ドレミ表記にも対応\n\nメトロノーム\n• 30〜300 BPM の安定した正確なクリック\n• アクセント、拍子、細分化\n• タップテンポと3種類のクリック音\n\nトーンジェネレーター\n• 好きな音を基準音として3種類の音色で再生\n\n買い切り\n一度の購入だけ。サブスクなし、広告なし、アカウント不要。オフラインで使えます。\n\nプライバシー\nチューナーが音を聞くのはアプリを開いている間だけ。音はスマホの中で解析され、録音や送信は一切されません。"
+  },
+  "ko": {
+   "name": "Tunebird: 튜너 & 메트로놈",
+   "text": "Tunebird는 모든 음악가를 위한 친근한 연습 파트너입니다. 정확한 튜너, 메트로놈, 톤 제너레이터를 하나의 간단한 앱에 담았어요. 음이 맞으면 작은 새가 웃어요.\n\n튜너\n• 모든 음을 듣는 크로매틱 튜너\n• 센트가 표시되는 선명한 바늘과 음이 맞으면 웃는 새\n• 기타, 드롭 D, 반음 내림, 베이스, 우쿨렐레, 바이올린, 비올라, 첼로, 밴조 튜닝\n• A4 415~446 Hz, 이조 악기(B♭, E♭, F), 도레미 음이름\n\n메트로놈\n• 30~300 BPM의 안정적이고 정확한 클릭\n• 강세, 박자표, 세분화\n• 탭 템포와 세 가지 클릭 소리\n\n톤 제너레이터\n• 원하는 음을 세 가지 음색의 기준음으로 재생\n\n한 번 구매\n일회성 구매. 구독 없음, 광고 없음, 계정 없음. 오프라인에서도 작동합니다.\n\n개인정보 보호\n튜너는 앱이 열려 있을 때만 소리를 듣습니다. 소리는 휴대폰에서 분석되며 절대 녹음되거나 전송되지 않습니다."
+  }
+ },
+ "tidyroll": {
+  "en": {
+   "name": "Rollibri: Swipe Photo Cleaner",
+   "text": "Your gallery is full of blurry shots, duplicates and old screenshots. Rollibri makes cleaning it fast and even fun: swipe right to keep a photo, swipe left to put it in the bin.\n\nWHY YOU WILL LOVE IT\n• One photo at a time, month by month, so it never feels like too much\n• Undo any swipe; nothing is deleted until you empty the bin\n• Find similar photos and keep only the best one (Pro)\n• Clean up videos, the biggest first (Pro)\n• Screenshots in their own list, plus a shuffle mode for random memories\n• See how many megabytes and gigabytes you have freed\n• Works offline: your photos never leave your phone\n\nHOW IT WORKS\n1. Choose a month, your screenshots or shuffle\n2. Swipe right to keep, left to delete\n3. Open the bin, check it and delete everything at once\n\nROLLIBRI PRO\nDelete as many photos as you like (30 a day are free), find similar photos and clean up videos.\n\nPRIVATE BY DESIGN\nNo account, no ads, no tracking. No photo, video or thumbnail is ever uploaded."
+  },
+  "fi": {
+   "name": "Rollibri: kuvien siivous",
+   "text": "Galleriasi on täynnä epätarkkoja kuvia, tuplakuvia ja vanhoja kuvakaappauksia. Rollibri tekee siivoamisesta nopeaa ja jopa hauskaa: pyyhkäise oikealle säilyttääksesi kuvan, vasemmalle laittaaksesi sen roskakoriin.\n\nMIKSI TYKKÄÄT SIITÄ\n• Yksi kuva kerrallaan, kuukausi kerrallaan, joten urakka ei tunnu liian suurelta\n• Peru mikä tahansa pyyhkäisy; mitään ei poisteta ennen kuin tyhjennät roskakorin\n• Löydä samankaltaiset kuvat ja säilytä vain paras (Pro)\n• Siivoa videot suurimmasta alkaen (Pro)\n• Kuvakaappaukset omana listanaan sekä sekoitustila satunnaisille muistoille\n• Näe, montako megatavua ja gigatavua olet vapauttanut\n• Toimii ilman nettiä: kuvasi eivät koskaan lähde puhelimesta\n\nNÄIN SE TOIMII\n1. Valitse kuukausi, kuvakaappaukset tai sekoitus\n2. Pyyhkäise oikealle säilyttääksesi, vasemmalle poistaaksesi\n3. Avaa roskakori, tarkista se ja poista kaikki kerralla\n\nROLLIBRI PRO\nPoista niin monta kuvaa kuin haluat (30 päivässä ilmaiseksi), löydä samankaltaiset kuvat ja siivoa videot.\n\nYKSITYISYYS\nEi tiliä, ei mainoksia, ei seurantaa. Yhtään kuvaa, videota tai pikkukuvaa ei lähetetä minnekään."
+  },
+  "sv": {
+   "name": "Rollibri: Svep och rensa foton",
+   "text": "Ditt galleri är fullt av suddiga bilder, dubbletter och gamla skärmbilder. Rollibri gör rensningen snabb och till och med rolig: svep åt höger för att behålla ett foto och åt vänster för att lägga det i papperskorgen.\n\nDÄRFÖR KOMMER DU ATT GILLA DEN\n• Ett foto i taget, månad för månad, så det aldrig känns för mycket\n• Ångra vilket svep som helst; inget raderas förrän du tömmer papperskorgen\n• Hitta liknande foton och behåll bara det bästa (Pro)\n• Rensa videor, de största först (Pro)\n• Skärmbilder i en egen lista, plus blandat läge för slumpade minnen\n• Se hur många megabyte och gigabyte du har frigjort\n• Fungerar offline: dina foton lämnar aldrig telefonen\n\nSÅ FUNGERAR DET\n1. Välj en månad, dina skärmbilder eller blandat\n2. Svep åt höger för att behålla, åt vänster för att radera\n3. Öppna papperskorgen, kontrollera och radera allt på en gång\n\nROLLIBRI PRO\n\nINTEGRITET\nInget konto, inga annonser, ingen spårning. Inga foton, videor eller miniatyrer laddas någonsin upp."
+  },
+  "no": {
+   "name": "Rollibri: Rydd i bildene",
+   "text": "Galleriet er fullt av uskarpe bilder, duplikater og gamle skjermbilder. Med Rollibri går ryddingen fort: sveip til høyre for å beholde og til venstre for å slette.\n\n• Ett bilde om gangen, måned for måned\n• Ingenting slettes før du tømmer kurven\n• Finn lignende bilder og behold det beste (Pro)\n• Rydd i videoer, størst først (Pro)\n• Se hvor mange gigabyte du har frigjort\n\nIngen konto, ingen reklame. Bildene dine forlater aldri telefonen."
+  },
+  "da": {
+   "name": "Rollibri: Ryd op i fotos",
+   "text": "Dit galleri er fuldt af uskarpe billeder, dubletter og gamle skærmbilleder. Med Rollibri går oprydningen hurtigt: swipe til højre for at beholde og til venstre for at slette.\n\n• Ét foto ad gangen, måned for måned\n• Intet slettes, før du tømmer kurven\n• Find lignende fotos, og behold det bedste (Pro)\n• Ryd op i videoer, største først (Pro)\n• Se, hvor mange gigabyte du har frigjort\n\nIngen konto, ingen reklamer. Dine fotos forlader aldrig telefonen."
+  },
+  "de": {
+   "name": "Rollibri: Galerie aufräumen",
+   "text": "Deine Galerie ist voller verwackelter Bilder, Duplikate und alter Screenshots. Mit Rollibri räumst du schnell und sogar mit Spaß auf: Wische nach rechts, um ein Foto zu behalten, und nach links, um es in den Papierkorb zu legen.\n\nDAS WIRST DU LIEBEN\n• Ein Foto nach dem anderen, Monat für Monat, damit es nie zu viel wird\n• Jedes Wischen lässt sich rückgängig machen; gelöscht wird erst, wenn du den Papierkorb leerst\n• Ähnliche Fotos finden und nur das beste behalten (Pro)\n• Videos aufräumen, die größten zuerst (Pro)\n• Screenshots in einer eigenen Liste, dazu ein Zufallsmodus für alte Erinnerungen\n• Sieh, wie viele Megabyte und Gigabyte du freigegeben hast\n• Funktioniert offline: Deine Fotos verlassen nie dein Handy\n\nSO FUNKTIONIERT ES\n1. Wähle einen Monat, deine Screenshots oder den Zufallsmodus\n2. Nach rechts wischen zum Behalten, nach links zum Löschen\n3. Papierkorb öffnen, prüfen und alles auf einmal löschen\n\nROLLIBRI PRO\n\nDATENSCHUTZ\nKein Konto, keine Werbung, kein Tracking. Kein Foto, Video oder Vorschaubild wird jemals hochgeladen."
+  },
+  "nl": {
+   "name": "Rollibri: Foto's opruimen",
+   "text": "Je galerij staat vol wazige foto's, dubbele foto's en oude screenshots. Met Rollibri is opruimen snel en zelfs leuk: veeg naar rechts om een foto te bewaren en naar links om hem in de prullenbak te gooien.\n\nDAAROM WORD JE ER BLIJ VAN\n• Eén foto tegelijk, maand voor maand, zodat het nooit te veel wordt\n• Elke veeg is ongedaan te maken; er wordt niets gewist tot je de prullenbak leegt\n• Vind vergelijkbare foto's en bewaar alleen de beste (Pro)\n• Ruim video's op, de grootste eerst (Pro)\n• Screenshots in een eigen lijst, plus een shufflemodus voor willekeurige herinneringen\n• Zie hoeveel megabyte en gigabyte je hebt vrijgemaakt\n• Werkt offline: je foto's verlaten je telefoon nooit\n\nZO WERKT HET\n1. Kies een maand, je screenshots of shuffle\n2. Veeg naar rechts om te bewaren, naar links om te wissen\n3. Open de prullenbak, controleer en wis alles in één keer\n\nROLLIBRI PRO\n\nPRIVACY\nGeen account, geen advertenties, geen tracking. Er wordt nooit een foto, video of miniatuur geüpload."
+  },
+  "fr": {
+   "name": "Rollibri : trier ses photos",
+   "text": "Votre galerie déborde de photos floues, de doublons et de vieilles captures d'écran. Avec Rollibri, le tri devient rapide et même amusant : glissez à droite pour garder une photo, à gauche pour la mettre à la corbeille.\n\nPOURQUOI VOUS ALLEZ L'ADORER\n• Une photo à la fois, mois par mois, pour ne jamais être débordé\n• Annulez n'importe quel geste ; rien n'est supprimé tant que vous ne videz pas la corbeille\n• Trouvez les photos similaires et gardez seulement la meilleure (Pro)\n• Triez vos vidéos, les plus lourdes d'abord (Pro)\n• Les captures d'écran dans leur propre liste, et un mode aléatoire pour vos souvenirs\n• Voyez combien de mégaoctets et de gigaoctets vous avez libérés\n• Fonctionne hors ligne : vos photos ne quittent jamais votre téléphone\n\nCOMMENT ÇA MARCHE\n1. Choisissez un mois, vos captures d'écran ou le mode aléatoire\n2. Glissez à droite pour garder, à gauche pour supprimer\n3. Ouvrez la corbeille, vérifiez et supprimez tout d'un coup\n\nROLLIBRI PRO\n\nCONFIDENTIALITÉ\nPas de compte, pas de pub, pas de suivi. Aucune photo, vidéo ni miniature n'est jamais envoyée."
+  },
+  "es": {
+   "name": "Rollibri: Limpia tus fotos",
+   "text": "Tu galería está llena de fotos borrosas, duplicados y capturas de pantalla antiguas. Rollibri hace que limpiarla sea rápido e incluso divertido: desliza a la derecha para conservar una foto y a la izquierda para enviarla a la papelera.\n\nPOR QUÉ TE VA A ENCANTAR\n• Una foto cada vez, mes a mes, para que nunca sea demasiado\n• Deshaz cualquier deslizamiento; no se borra nada hasta que vacíes la papelera\n• Encuentra fotos parecidas y quédate solo con la mejor (Pro)\n• Limpia videos, empezando por los más grandes (Pro)\n• Capturas de pantalla en su propia lista y un modo aleatorio para tus recuerdos\n• Mira cuántos megabytes y gigabytes has liberado\n• Funciona sin conexión: tus fotos nunca salen de tu teléfono\n\nCÓMO FUNCIONA\n1. Elige un mes, tus capturas de pantalla o el modo aleatorio\n2. Desliza a la derecha para conservar y a la izquierda para borrar\n3. Abre la papelera, revísala y bórralo todo de una vez\n\nROLLIBRI PRO\n\nPRIVACIDAD\nSin cuenta, sin anuncios, sin rastreo. Nunca se sube ninguna foto, video ni miniatura."
+  },
+  "it": {
+   "name": "Rollibri: pulisci le foto",
+   "text": "La tua galleria è piena di foto mosse, doppioni e vecchi screenshot. Con Rollibri fare pulizia è veloce e perfino divertente: scorri a destra per tenere una foto, a sinistra per metterla nel cestino.\n\nPERCHÉ TI PIACERÀ\n• Una foto alla volta, mese per mese, così non è mai troppo\n• Annulla qualsiasi scorrimento; non viene eliminato nulla finché non svuoti il cestino\n• Trova le foto simili e tieni solo la migliore (Pro)\n• Pulisci i video, a partire dai più grandi (Pro)\n• Gli screenshot in un elenco a parte, più una modalità casuale per i ricordi\n• Scopri quanti megabyte e gigabyte hai liberato\n• Funziona offline: le tue foto non lasciano mai il telefono\n\nCOME FUNZIONA\n1. Scegli un mese, gli screenshot o la modalità casuale\n2. Scorri a destra per tenere, a sinistra per eliminare\n3. Apri il cestino, controlla ed elimina tutto in una volta\n\nROLLIBRI PRO\n\nPRIVACY\nNessun account, nessuna pubblicità, nessun tracciamento. Nessuna foto, video o miniatura viene mai caricata."
+  },
+  "pt": {
+   "name": "Rollibri: Limpe suas fotos",
+   "text": "Sua galeria está cheia de fotos tremidas, duplicadas e capturas de tela antigas. O Rollibri deixa a limpeza rápida e até divertida: deslize para a direita para manter uma foto e para a esquerda para mandá-la para a lixeira.\n\nPOR QUE VOCÊ VAI AMAR\n• Uma foto de cada vez, mês a mês, para nunca parecer demais\n• Desfaça qualquer deslize; nada é apagado até você esvaziar a lixeira\n• Encontre fotos parecidas e fique só com a melhor (Pro)\n• Limpe vídeos, começando pelos maiores (Pro)\n• Capturas de tela em uma lista própria, além de um modo aleatório para lembranças\n• Veja quantos megabytes e gigabytes você liberou\n• Funciona offline: suas fotos nunca saem do seu celular\n\nCOMO FUNCIONA\n1. Escolha um mês, suas capturas de tela ou o modo aleatório\n2. Deslize para a direita para manter e para a esquerda para apagar\n3. Abra a lixeira, confira e apague tudo de uma vez\n\nROLLIBRI PRO\n\nPRIVACIDADE\nSem conta, sem anúncios, sem rastreamento. Nenhuma foto, vídeo ou miniatura é enviada."
+  },
+  "pl": {
+   "name": "Rollibri: Porządki w zdjęciach",
+   "text": "Twoja galeria jest pełna nieostrych zdjęć, duplikatów i starych zrzutów ekranu. Rollibri sprawia, że porządki są szybkie, a nawet przyjemne: przesuń w prawo, by zachować zdjęcie, i w lewo, by przenieść je do kosza.\n\nDLACZEGO GO POKOCHASZ\n• Jedno zdjęcie na raz, miesiąc po miesiącu, więc nigdy nie jest tego za dużo\n• Cofnij każde przesunięcie; nic nie zostanie usunięte, dopóki nie opróżnisz kosza\n• Znajdź podobne zdjęcia i zachowaj tylko najlepsze (Pro)\n• Porządkuj filmy, zaczynając od największych (Pro)\n• Zrzuty ekranu na osobnej liście oraz tryb losowy dla wspomnień\n• Zobacz, ile megabajtów i gigabajtów udało się zwolnić\n• Działa offline: Twoje zdjęcia nigdy nie opuszczają telefonu\n\nJAK TO DZIAŁA\n1. Wybierz miesiąc, zrzuty ekranu albo tryb losowy\n2. Przesuń w prawo, by zachować, w lewo, by usunąć\n3. Otwórz kosz, sprawdź go i usuń wszystko naraz\n\nROLLIBRI PRO\n\nPRYWATNOŚĆ\nBez konta, bez reklam, bez śledzenia. Żadne zdjęcie, film ani miniatura nie są nigdzie wysyłane."
+  },
+  "cs": {
+   "name": "Rollibri: Úklid fotek",
+   "text": "Galerie je plná rozmazaných fotek, duplikátů a starých snímků obrazovky. S Rollibriem je úklid rychlý: přejetím doprava fotku necháte, doleva smažete.\n\n• Jedna fotka po druhé, měsíc po měsíci\n• Nic se nesmaže, dokud nevysypete koš\n• Najděte podobné fotky a nechte si nejlepší (Pro)\n• Ukliďte videa, největší první (Pro)\n• Uvidíte, kolik gigabajtů jste uvolnili\n\nBez účtu a bez reklam. Vaše fotky nikdy neopustí telefon."
+  },
+  "ro": {
+   "name": "Rollibri: Curăță fotografiile",
+   "text": "Galeria e plină de poze neclare, duplicate și capturi vechi. Cu Rollibri cureți rapid: glisezi la dreapta ca să păstrezi și la stânga ca să ștergi.\n\n• Câte o fotografie, lună de lună\n• Nimic nu se șterge până nu golești coșul\n• Găsește fotografii similare și păstrează cea mai bună (Pro)\n• Curăță videoclipurile, cele mai mari primele (Pro)\n• Vezi câți gigaocteți ai eliberat\n\nFără cont, fără reclame. Fotografiile nu părăsesc niciodată telefonul."
+  },
+  "hu": {
+   "name": "Rollibri: Fotók takarítása",
+   "text": "A galériád tele van homályos képekkel, másolatokkal és régi képernyőképekkel. A Rollibrial gyors a takarítás: jobbra húzva megtartod, balra húzva törlöd.\n\n• Egyszerre egy fotó, hónapról hónapra\n• Semmi sem törlődik, amíg ki nem üríted a kukát\n• Keresd meg a hasonló fotókat, és tartsd meg a legjobbat (Pro)\n• Takarítsd ki a videókat, a legnagyobbal kezdve (Pro)\n• Látod, hány gigabájtot szabadítottál fel\n\nNincs fiók, nincs reklám. A fotóid soha nem hagyják el a telefont."
+  },
+  "el": {
+   "name": "Rollibri: Καθάρισε φωτό",
+   "text": "Η συλλογή σου είναι γεμάτη θολές φωτογραφίες, διπλότυπα και παλιά στιγμιότυπα. Με το Rollibri καθαρίζεις γρήγορα: σύρε δεξιά για να κρατήσεις, αριστερά για να διαγράψεις.\n\n• Μία φωτογραφία τη φορά, μήνα με τον μήνα\n• Τίποτα δεν διαγράφεται μέχρι να αδειάσεις τον κάδο\n• Βρες παρόμοιες φωτογραφίες και κράτα την καλύτερη (Pro)\n• Καθάρισε τα βίντεο, πρώτα τα μεγαλύτερα (Pro)\n• Δες πόσα gigabyte ελευθέρωσες\n\nΧωρίς λογαριασμό και διαφημίσεις. Οι φωτογραφίες σου δεν φεύγουν ποτέ από το κινητό."
+  },
+  "ru": {
+   "name": "Rollibri: Очистка фото",
+   "text": "Галерея полна размытых фото, дубликатов и старых скриншотов. С Rollibri убираться быстро: смахни вправо, чтобы оставить, влево, чтобы удалить.\n\n• По одному фото, месяц за месяцем\n• Ничего не удаляется, пока ты не очистишь корзину\n• Находи похожие фото и оставляй лучшее (Pro)\n• Очищай видео, начиная с самых больших (Pro)\n• Смотри, сколько гигабайт освобождено\n\nБез аккаунта и рекламы. Твои фото никогда не покидают телефон."
+  },
+  "uk": {
+   "name": "Rollibri: Очищення фото",
+   "text": "Галерея повна розмитих фото, дублікатів і старих знімків екрана. З Rollibri прибирати швидко: змахни праворуч, щоб залишити, ліворуч, щоб видалити.\n\n• По одному фото, місяць за місяцем\n• Нічого не видаляється, доки ти не очистиш кошик\n• Знаходь схожі фото й залишай найкраще (Pro)\n• Очищуй відео, починаючи з найбільших (Pro)\n• Дивись, скільки гігабайтів звільнено\n\nБез акаунта й реклами. Твої фото ніколи не залишають телефон."
+  },
+  "tr": {
+   "name": "Rollibri: Fotoğraf Temizleyici",
+   "text": "Galerin bulanık fotoğraflar, kopyalar ve eski ekran görüntüleriyle dolu. Rollibri temizliği hızlı ve hatta eğlenceli hale getirir: bir fotoğrafı saklamak için sağa, çöp kutusuna atmak için sola kaydır.\n\nNEDEN SEVECEKSİN\n• Ay ay, her seferinde bir fotoğraf; asla fazla gelmez\n• Her kaydırmayı geri alabilirsin; çöp kutusunu boşaltana kadar hiçbir şey silinmez\n• Benzer fotoğrafları bul ve yalnızca en iyisini sakla (Pro)\n• Videoları temizle, önce en büyükler (Pro)\n• Ekran görüntüleri ayrı bir listede, ayrıca rastgele anılar için karışık mod\n• Kaç megabayt ve gigabayt yer açtığını gör\n• Çevrimdışı çalışır: fotoğrafların telefonundan asla çıkmaz\n\nNASIL ÇALIŞIR\n1. Bir ay, ekran görüntülerin veya karışık mod seç\n2. Saklamak için sağa, silmek için sola kaydır\n3. Çöp kutusunu aç, kontrol et ve hepsini tek seferde sil\n\nROLLIBRI PRO\n\nGİZLİLİK\nHesap yok, reklam yok, takip yok. Hiçbir fotoğraf, video veya küçük resim yüklenmez."
+  },
+  "ar": {
+   "name": "Rollibri: منظّف الصور",
+   "text": "معرضك مليء بالصور الضبابية والمكررة ولقطات الشاشة القديمة. مع Rollibri التنظيف سريع: اسحب يمينًا للاحتفاظ ويسارًا للحذف.\n\n• صورة واحدة في كل مرة، شهرًا بعد شهر\n• لا يُحذف شيء حتى تفرغ السلة\n• اعثر على الصور المتشابهة واحتفظ بالأفضل (Pro)\n• نظّف مقاطع الفيديو، الأكبر أولًا (Pro)\n• شاهد كم غيغابايت وفّرت\n\nبدون حساب وبدون إعلانات. صورك لا تغادر هاتفك أبدًا."
+  },
+  "he": {
+   "name": "Rollibri: ניקוי תמונות",
+   "text": "הגלריה מלאה בתמונות מטושטשות, כפילויות וצילומי מסך ישנים. עם Rollibri הניקוי מהיר: מחליקים ימינה כדי לשמור ושמאלה כדי למחוק.\n\n• תמונה אחת בכל פעם, חודש אחר חודש\n• שום דבר לא נמחק עד שמרוקנים את הסל\n• מצאו תמונות דומות ושמרו את הטובה ביותר (Pro)\n• נקו סרטונים, הגדולים קודם (Pro)\n• ראו כמה ג'יגה-בייטים פיניתם\n\nבלי חשבון ובלי פרסומות. התמונות שלכם אף פעם לא יוצאות מהטלפון."
+  },
+  "hi": {
+   "name": "Rollibri: फ़ोटो क्लीनर",
+   "text": "आपकी गैलरी धुंधली फ़ोटो, डुप्लिकेट और पुराने स्क्रीनशॉट से भरी है। Rollibri सफ़ाई को तेज़ और मज़ेदार बना देता है: फ़ोटो रखने के लिए दाएँ स्वाइप करें, उसे रीसायकल बिन में डालने के लिए बाएँ।\n\nआपको यह क्यों पसंद आएगा\n• एक बार में एक फ़ोटो, महीने-दर-महीने, ताकि कभी ज़्यादा न लगे\n• हर स्वाइप को पहले जैसा करें; बिन खाली करने तक कुछ भी नहीं हटता\n• मिलती-जुलती फ़ोटो ढूँढें और सिर्फ़ सबसे अच्छी रखें (Pro)\n• वीडियो साफ़ करें, सबसे बड़े पहले (Pro)\n• स्क्रीनशॉट की अलग सूची, और यादों के लिए शफ़ल मोड\n• देखें कि आपने कितने मेगाबाइट और गीगाबाइट खाली किए\n• ऑफ़लाइन काम करता है: आपकी फ़ोटो कभी आपके फ़ोन से बाहर नहीं जातीं\n\nयह कैसे काम करता है\n1. कोई महीना, अपने स्क्रीनशॉट या शफ़ल चुनें\n2. रखने के लिए दाएँ, हटाने के लिए बाएँ स्वाइप करें\n3. बिन खोलें, जाँचें और सब कुछ एक साथ हटाएँ\n\nROLLIBRI PRO\n\nगोपनीयता\nकोई खाता नहीं, कोई विज्ञापन नहीं, कोई ट्रैकिंग नहीं। कोई भी फ़ोटो, वीडियो या थंबनेल कभी अपलोड नहीं होता।"
+  },
+  "id": {
+   "name": "Rollibri: Bersihkan Foto",
+   "text": "Galerimu penuh dengan foto buram, duplikat, dan tangkapan layar lama. Rollibri membuat bersih-bersih jadi cepat dan bahkan seru: geser ke kanan untuk menyimpan foto, geser ke kiri untuk memasukkannya ke tempat sampah.\n\nKENAPA KAMU AKAN SUKA\n• Satu foto setiap kali, bulan demi bulan, jadi tidak pernah terasa berlebihan\n• Batalkan geseran apa pun; tidak ada yang terhapus sampai kamu mengosongkan tempat sampah\n• Temukan foto yang mirip dan simpan yang terbaik saja (Pro)\n• Bersihkan video, mulai dari yang terbesar (Pro)\n• Tangkapan layar dalam daftar tersendiri, plus mode acak untuk kenangan\n• Lihat berapa megabyte dan gigabyte yang sudah kamu kosongkan\n• Berfungsi offline: fotomu tidak pernah keluar dari ponsel\n\nCARA KERJANYA\n1. Pilih bulan, tangkapan layar, atau mode acak\n2. Geser ke kanan untuk menyimpan, ke kiri untuk menghapus\n3. Buka tempat sampah, periksa, lalu hapus semuanya sekaligus\n\nROLLIBRI PRO\n\nPRIVASI\nTanpa akun, tanpa iklan, tanpa pelacakan. Tidak ada foto, video, atau thumbnail yang pernah diunggah."
+  },
+  "vi": {
+   "name": "Rollibri: Dọn ảnh bằng vuốt",
+   "text": "Thư viện ảnh của bạn đầy ảnh mờ, ảnh trùng lặp và ảnh chụp màn hình cũ. Rollibri giúp việc dọn dẹp nhanh chóng và thậm chí vui nữa: vuốt phải để giữ ảnh, vuốt trái để bỏ vào thùng rác.\n\nVÌ SAO BẠN SẼ THÍCH\n• Mỗi lần một ảnh, theo từng tháng, nên không bao giờ thấy quá tải\n• Hoàn tác bất kỳ lần vuốt nào; không có gì bị xóa cho đến khi bạn dọn sạch thùng rác\n• Tìm ảnh giống nhau và chỉ giữ lại ảnh đẹp nhất (Pro)\n• Dọn video, bắt đầu từ video lớn nhất (Pro)\n• Ảnh chụp màn hình có danh sách riêng, cùng chế độ ngẫu nhiên để xem lại kỷ niệm\n• Xem bạn đã giải phóng bao nhiêu megabyte và gigabyte\n• Hoạt động ngoại tuyến: ảnh của bạn không bao giờ rời khỏi điện thoại\n\nCÁCH SỬ DỤNG\n1. Chọn một tháng, ảnh chụp màn hình hoặc chế độ ngẫu nhiên\n2. Vuốt phải để giữ, vuốt trái để xóa\n3. Mở thùng rác, kiểm tra và xóa tất cả cùng lúc\n\nROLLIBRI PRO\n\nQUYỀN RIÊNG TƯ\nKhông tài khoản, không quảng cáo, không theo dõi. Không có ảnh, video hay hình thu nhỏ nào được tải lên."
+  },
+  "th": {
+   "name": "Rollibri: ล้างรูปในแกลเลอรี",
+   "text": "แกลเลอรีเต็มไปด้วยรูปเบลอ รูปซ้ำ และภาพหน้าจอเก่า Rollibri ช่วยให้จัดการได้เร็ว: ปัดขวาเพื่อเก็บ ปัดซ้ายเพื่อลบ\n\n• ทีละรูป ทีละเดือน\n• ไม่มีอะไรถูกลบจนกว่าคุณจะล้างถังขยะ\n• หารูปที่คล้ายกันแล้วเก็บรูปที่ดีที่สุด (Pro)\n• ล้างวิดีโอ เริ่มจากไฟล์ใหญ่สุด (Pro)\n• ดูได้ว่าคืนพื้นที่ไปกี่กิกะไบต์\n\nไม่ต้องมีบัญชี ไม่มีโฆษณา รูปของคุณไม่เคยออกจากโทรศัพท์"
+  },
+  "zh": {
+   "name": "Rollibri：滑动清理照片",
+   "text": "你的相册里满是模糊照片、重复照片和旧截图。Rollibri 让清理变得又快又有趣：向右滑保留照片，向左滑放进回收站。\n\n为什么你会爱上它\n• 一次一张、按月整理，永远不会觉得太多\n• 每次滑动都可以撤销；清空回收站之前什么都不会被删除\n• 找出相似照片，只保留最好的一张（Pro）\n• 清理视频，从最大的开始（Pro）\n• 截图单独列出，还有随机回顾回忆的随机模式\n• 看看你已经释放了多少 MB 和 GB\n• 离线运行：你的照片绝不会离开手机\n\n使用方法\n1. 选择一个月份、截图或随机模式\n2. 向右滑保留，向左滑删除\n3. 打开回收站，检查后一次性全部删除\n\nROLLIBRI PRO\n\n隐私\n无需账号，无广告，无跟踪。任何照片、视频或缩略图都不会被上传。"
+  },
+  "zh-TW": {
+   "name": "Rollibri：滑動清理照片",
+   "text": "你的相簿裡滿是模糊照片、重複照片和舊截圖。Rollibri 讓清理變得又快又有趣：向右滑保留照片，向左滑放進回收站。\n\n為什麼你會愛上它\n• 一次一張、按月整理，永遠不會覺得太多\n• 每次滑動都可以撤銷；清空回收站之前什麼都不會被刪除\n• 找出相似照片，只保留最好的一張（Pro）\n• 清理影片，從最大的開始（Pro）\n• 截圖單獨列出，還有隨機回顧回憶的隨機模式\n• 看看你已經釋放了多少 MB 和 GB\n• 離線執行：你的照片絕不會離開手機\n\n使用方法\n1. 選擇一個月份、截圖或隨機模式\n2. 向右滑保留，向左滑刪除\n3. 開啟回收站，檢查後一次性全部刪除\n\nROLLIBRI PRO\n\n隱私\n無需賬號，無廣告，無跟蹤。任何照片、影片或縮圖都不會被上傳。"
+  },
+  "ja": {
+   "name": "Rollibri: スワイプで写真整理",
+   "text": "ギャラリーはブレた写真や重複、古いスクリーンショットでいっぱい。Rollibri なら整理がすばやく、しかも楽しくなります。右にスワイプで残し、左にスワイプでゴミ箱へ。\n\nおすすめポイント\n• 1枚ずつ、月ごとに進めるので負担になりません\n• どのスワイプも取り消し可能。ゴミ箱を空にするまで何も削除されません\n• 似ている写真を見つけて、ベストな1枚だけを残す（Pro）\n• 動画を大きい順に整理（Pro）\n• スクリーンショットは専用リストに。思い出をランダムに振り返るシャッフルモードも\n• 空けたメガバイト・ギガバイトがひと目でわかる\n• オフラインで動作。写真がスマホの外に出ることはありません\n\n使い方\n1. 月、スクリーンショット、またはシャッフルを選ぶ\n2. 右スワイプで残す、左スワイプで削除\n3. ゴミ箱を開いて確認し、まとめて削除\n\nROLLIBRI PRO\n\nプライバシー\nアカウント不要、広告なし、トラッキングなし。写真・動画・サムネイルがアップロードされることは一切ありません。"
+  },
+  "ko": {
+   "name": "Rollibri: 스와이프 사진 정리",
+   "text": "갤러리가 흔들린 사진, 중복 사진, 오래된 스크린샷으로 가득한가요? Rollibri로 빠르고 즐겁게 정리하세요. 오른쪽으로 밀면 사진을 보관하고, 왼쪽으로 밀면 휴지통으로 보냅니다.\n\n이래서 좋아요\n• 한 번에 한 장씩, 월별로 정리해서 부담이 없어요\n• 모든 스와이프는 되돌릴 수 있고, 휴지통을 비우기 전에는 아무것도 삭제되지 않아요\n• 비슷한 사진을 찾아 가장 좋은 사진만 남기기 (Pro)\n• 동영상을 큰 것부터 정리 (Pro)\n• 스크린샷 전용 목록과 추억을 무작위로 보는 셔플 모드\n• 확보한 메가바이트와 기가바이트를 한눈에 확인\n• 오프라인으로 작동: 사진이 휴대폰 밖으로 나가지 않아요\n\n사용 방법\n1. 월, 스크린샷 또는 셔플을 선택하세요\n2. 오른쪽으로 밀면 보관, 왼쪽으로 밀면 삭제\n3. 휴지통을 열어 확인하고 한 번에 모두 삭제하세요\n\nROLLIBRI PRO\n\n개인정보 보호\n계정 없음, 광고 없음, 추적 없음. 사진, 동영상, 썸네일은 절대 업로드되지 않습니다."
+  }
+ },
+ "inkbeam": {
+  "en": {
+   "name": "Inkbeam: AR Drawing & Trace",
+   "text": "Inkbeam turns your phone into a drawing projector. Point the camera at a sheet of paper, lay a see-through picture on top and trace it line by line. No drawing skills needed.\n\nWHAT YOU CAN DO\n• Trace any photo: pick a picture from your gallery and Inkbeam turns it into clear lines\n• Photo, pencil sketch and outline looks\n• Ready-made pictures: mandalas, animals, flowers, patterns and easy drawings for beginners\n• Lettering: write any word in five font styles and trace it\n• Light-box mode: put thin paper on the screen and trace through it\n• Opacity slider, flip, grid, lock and flashlight\n• Drag, pinch and rotate the picture exactly where you want it\n\nHOW IT WORKS\n1. Choose a photo or a picture from the library\n2. Put your phone on a glass, a stand or a stack of books above the paper\n3. Watch the screen and follow the lines with your pencil\n\nINKBEAM PRO\nEvery picture in the library, the pencil and outline looks and all lettering styles.\n\nPRIVATE BY DESIGN\nNo account, no ads, no tracking. The camera image never leaves your phone."
+  },
+  "fi": {
+   "name": "Inkbeam: AR-piirto & jäljennös",
+   "text": "Inkbeam tekee puhelimestasi piirtoprojektorin. Osoita kameralla paperia, aseta läpinäkyvä kuva päälle ja jäljennä se viiva viivalta. Piirtotaitoa ei tarvita.\n\nMITÄ VOIT TEHDÄ\n• Jäljennä mikä tahansa kuva: valitse kuva galleriasta, ja Inkbeam muuttaa sen selkeiksi viivoiksi\n• Kuva-, lyijykynä- ja ääriviivatyylit\n• Valmiita kuvia: mandaloja, eläimiä, kukkia, kuvioita ja helppoja piirroksia aloittelijoille\n• Kirjaimet: kirjoita mikä tahansa sana viidellä fonttityylillä ja jäljennä se\n• Valopöytätila: aseta ohut paperi näytölle ja piirrä sen läpi\n• Läpinäkyvyys, peilaus, ruudukko, lukitus ja taskulamppu\n• Siirrä, nipistä ja käännä kuva juuri oikeaan kohtaan\n\nNÄIN SE TOIMII\n1. Valitse kuva tai kirjaston kuva\n2. Aseta puhelin lasin, telineen tai kirjapinon päälle paperin yläpuolelle\n3. Katso näyttöä ja seuraa viivoja kynällä\n\nINKBEAM PRO\nKaikki kirjaston kuvat, lyijykynä- ja ääriviivatyylit sekä kaikki kirjaintyylit.\n\nYKSITYISYYS\nEi tiliä, ei mainoksia, ei seurantaa. Kamerakuva ei koskaan lähde puhelimesta."
+  },
+  "sv": {
+   "name": "Inkbeam: Rita & kalkera i AR",
+   "text": "Inkbeam förvandlar din telefon till en ritprojektor. Rikta kameran mot ett papper, lägg en genomskinlig bild ovanpå och följ linjerna en i taget. Inga ritkunskaper behövs.\n\nDET HÄR KAN DU GÖRA\n• Kalkera vilket foto som helst: välj en bild i galleriet så gör Inkbeam om den till tydliga linjer\n• Foto-, blyertsskiss- och konturstil\n• Färdiga bilder: mandalor, djur, blommor, mönster och enkla teckningar för nybörjare\n• Bokstäver: skriv vilket ord som helst i fem typsnitt och kalkera det\n• Ljusbordsläge: lägg tunt papper på skärmen och rita igenom\n• Genomskinlighet, spegling, rutnät, lås och ficklampa\n• Dra, nyp och vrid bilden precis dit du vill\n\nSÅ FUNGERAR DET\n1. Välj ett foto eller en bild från biblioteket\n2. Ställ telefonen på ett glas, ett stativ eller en bokhög ovanför pappret\n3. Titta på skärmen och följ linjerna med pennan\n\nINKBEAM PRO\n\nINTEGRITET\nInget konto, inga annonser, ingen spårning. Kamerabilden lämnar aldrig telefonen."
+  },
+  "no": {
+   "name": "Inkbeam: AR-tegning & skisse",
+   "text": "Inkbeam gjør telefonen til en tegneprojektor. Rett kameraet mot et ark, legg et gjennomsiktig bilde oppå og følg strekene. Du trenger ikke kunne tegne.\n\n• Tegn etter et hvilket som helst bilde fra galleriet\n• Foto, blyantskisse og omriss\n• Ferdige bilder: mandalaer, dyr, blomster, mønstre og enkle tegninger\n• Bokstaver: et hvilket som helst ord i fem stiler\n• Lysbord, gjennomsiktighet, speiling, rutenett, lås og lommelykt\n\nIngen konto, ingen reklame, ingen sporing."
+  },
+  "da": {
+   "name": "Inkbeam: AR-tegning & skitse",
+   "text": "Inkbeam gør telefonen til en tegneprojektor. Ret kameraet mod et ark papir, læg et gennemsigtigt billede ovenpå, og følg stregerne. Du behøver ikke kunne tegne.\n\n• Tegn efter et hvilket som helst foto fra dit galleri\n• Foto, blyantsskitse og kontur\n• Færdige billeder: mandalaer, dyr, blomster, mønstre og nemme tegninger\n• Bogstaver: ethvert ord i fem stilarter\n• Lysbord, gennemsigtighed, spejling, gitter, lås og lommelygte\n\nIngen konto, ingen reklamer, ingen sporing."
+  },
+  "de": {
+   "name": "Inkbeam: Abpausen & Zeichnen",
+   "text": "Inkbeam macht dein Handy zum Zeichenprojektor. Richte die Kamera auf ein Blatt Papier, lege ein durchsichtiges Bild darüber und zeichne es Linie für Linie nach. Zeichenkenntnisse brauchst du nicht.\n\nDAS KANNST DU TUN\n• Jedes Foto abpausen: Wähle ein Bild aus der Galerie und Inkbeam macht daraus klare Linien\n• Foto-, Bleistift- und Umrissstil\n• Fertige Motive: Mandalas, Tiere, Blumen, Muster und einfache Zeichnungen für Anfänger\n• Schriftzüge: Schreibe ein beliebiges Wort in fünf Schriftstilen und pause es ab\n• Leuchttisch-Modus: Lege dünnes Papier auf den Bildschirm und zeichne durch\n• Transparenz, Spiegeln, Raster, Sperre und Taschenlampe\n• Bild verschieben, zoomen und drehen, genau wie du willst\n\nSO FUNKTIONIERT ES\n1. Wähle ein Foto oder ein Motiv aus der Bibliothek\n2. Stelle dein Handy auf ein Glas, einen Ständer oder einen Bücherstapel über dem Papier\n3. Schau auf den Bildschirm und folge den Linien mit dem Stift\n\nINKBEAM PRO\n\nDATENSCHUTZ\nKein Konto, keine Werbung, kein Tracking. Das Kamerabild verlässt nie dein Handy."
+  },
+  "nl": {
+   "name": "Inkbeam: Overtrekken met AR",
+   "text": "Inkbeam maakt van je telefoon een tekenprojector. Richt de camera op een vel papier, leg er een doorzichtige afbeelding overheen en trek die lijn voor lijn over. Tekentalent is niet nodig.\n\nWAT JE KUNT DOEN\n• Trek elke foto over: kies een afbeelding uit je galerij en Inkbeam maakt er duidelijke lijnen van\n• Stijlen foto, potloodschets en contour\n• Kant-en-klare afbeeldingen: mandala's, dieren, bloemen, patronen en makkelijke tekeningen voor beginners\n• Letters: schrijf elk woord in vijf letterstijlen en trek het over\n• Lichtbakmodus: leg dun papier op het scherm en teken erdoorheen\n• Transparantie, spiegelen, raster, vergrendelen en zaklamp\n• Verschuif, zoom en draai de afbeelding precies waar je wilt\n\nZO WERKT HET\n1. Kies een foto of een afbeelding uit de bibliotheek\n2. Zet je telefoon op een glas, een standaard of een stapel boeken boven het papier\n3. Kijk naar het scherm en volg de lijnen met je potlood\n\nINKBEAM PRO\n\nPRIVACY\nGeen account, geen advertenties, geen tracking. Het camerabeeld verlaat je telefoon nooit."
+  },
+  "fr": {
+   "name": "Inkbeam : dessin AR et calque",
+   "text": "Inkbeam transforme votre téléphone en projecteur de dessin. Pointez la caméra vers une feuille, posez une image transparente par-dessus et repassez-la trait par trait. Aucun talent de dessin n'est nécessaire.\n\nCE QUE VOUS POUVEZ FAIRE\n• Décalquer n'importe quelle photo : choisissez une image dans la galerie et Inkbeam la transforme en traits nets\n• Styles photo, croquis au crayon et contour\n• Images prêtes à l'emploi : mandalas, animaux, fleurs, motifs et dessins faciles pour débuter\n• Lettrage : écrivez n'importe quel mot dans cinq styles de police et décalquez-le\n• Mode table lumineuse : posez une feuille fine sur l'écran et dessinez à travers\n• Opacité, miroir, grille, verrouillage et lampe torche\n• Déplacez, zoomez et faites pivoter l'image exactement où vous voulez\n\nCOMMENT ÇA MARCHE\n1. Choisissez une photo ou une image de la bibliothèque\n2. Posez votre téléphone sur un verre, un support ou une pile de livres au-dessus du papier\n3. Regardez l'écran et suivez les traits avec votre crayon\n\nINKBEAM PRO\n\nCONFIDENTIALITÉ\nPas de compte, pas de pub, pas de suivi. L'image de la caméra ne quitte jamais votre téléphone."
+  },
+  "es": {
+   "name": "Inkbeam: Dibujo AR y calco",
+   "text": "Inkbeam convierte tu teléfono en un proyector de dibujo. Apunta la cámara a una hoja de papel, coloca una imagen transparente encima y cálcala trazo a trazo. No hace falta saber dibujar.\n\nQUÉ PUEDES HACER\n• Calca cualquier foto: elige una imagen de la galería e Inkbeam la convierte en líneas claras\n• Estilos foto, boceto a lápiz y contorno\n• Imágenes listas: mandalas, animales, flores, patrones y dibujos fáciles para principiantes\n• Letras: escribe cualquier palabra en cinco estilos de fuente y cálcala\n• Modo mesa de luz: pon papel fino sobre la pantalla y dibuja a través\n• Opacidad, espejo, cuadrícula, bloqueo y linterna\n• Arrastra, pellizca y gira la imagen justo donde quieras\n\nCÓMO FUNCIONA\n1. Elige una foto o una imagen de la biblioteca\n2. Coloca el teléfono sobre un vaso, un soporte o una pila de libros encima del papel\n3. Mira la pantalla y sigue las líneas con el lápiz\n\nINKBEAM PRO\n\nPRIVACIDAD\nSin cuenta, sin anuncios, sin rastreo. La imagen de la cámara nunca sale de tu teléfono."
+  },
+  "it": {
+   "name": "Inkbeam: disegno AR e ricalco",
+   "text": "Inkbeam trasforma il tuo telefono in un proiettore da disegno. Inquadra un foglio con la fotocamera, sovrapponi un'immagine trasparente e ricalcala tratto dopo tratto. Non serve saper disegnare.\n\nCOSA PUOI FARE\n• Ricalca qualsiasi foto: scegli un'immagine dalla galleria e Inkbeam la trasforma in linee nitide\n• Stili foto, schizzo a matita e contorno\n• Immagini pronte: mandala, animali, fiori, motivi e disegni facili per principianti\n• Scritte: scrivi qualsiasi parola in cinque stili di carattere e ricalcala\n• Modalità tavolo luminoso: appoggia un foglio sottile sullo schermo e disegna in trasparenza\n• Opacità, specchio, griglia, blocco e torcia\n• Trascina, ingrandisci e ruota l'immagine esattamente dove vuoi\n\nCOME FUNZIONA\n1. Scegli una foto o un'immagine della libreria\n2. Appoggia il telefono su un bicchiere, un supporto o una pila di libri sopra il foglio\n3. Guarda lo schermo e segui le linee con la matita\n\nINKBEAM PRO\n\nPRIVACY\nNessun account, nessuna pubblicità, nessun tracciamento. L'immagine della fotocamera non lascia mai il telefono."
+  },
+  "pt": {
+   "name": "Inkbeam: Desenho AR e decalque",
+   "text": "O Inkbeam transforma seu celular em um projetor de desenho. Aponte a câmera para uma folha de papel, coloque uma imagem transparente por cima e decalque traço por traço. Não é preciso saber desenhar.\n\nO QUE VOCÊ PODE FAZER\n• Decalque qualquer foto: escolha uma imagem da galeria e o Inkbeam a transforma em linhas nítidas\n• Estilos foto, esboço a lápis e contorno\n• Imagens prontas: mandalas, animais, flores, padrões e desenhos fáceis para iniciantes\n• Letras: escreva qualquer palavra em cinco estilos de fonte e decalque\n• Modo mesa de luz: coloque papel fino sobre a tela e desenhe por cima\n• Opacidade, espelhar, grade, bloqueio e lanterna\n• Arraste, amplie e gire a imagem exatamente onde quiser\n\nCOMO FUNCIONA\n1. Escolha uma foto ou uma imagem da biblioteca\n2. Apoie o celular sobre um copo, um suporte ou uma pilha de livros acima do papel\n3. Olhe para a tela e siga as linhas com o lápis\n\nINKBEAM PRO\n\nPRIVACIDADE\nSem conta, sem anúncios, sem rastreamento. A imagem da câmera nunca sai do seu celular."
+  },
+  "pl": {
+   "name": "Inkbeam: Rysowanie AR i kalka",
+   "text": "Inkbeam zamienia telefon w projektor do rysowania. Skieruj aparat na kartkę, nałóż przezroczysty obraz i odrysuj go linia po linii. Nie musisz umieć rysować.\n\nCO MOŻESZ ROBIĆ\n• Odrysuj dowolne zdjęcie: wybierz obraz z galerii, a Inkbeam zamieni go w wyraźne linie\n• Style: zdjęcie, szkic ołówkiem i kontur\n• Gotowe obrazy: mandale, zwierzęta, kwiaty, wzory i proste rysunki dla początkujących\n• Napisy: wpisz dowolne słowo w pięciu stylach czcionki i odrysuj je\n• Tryb podświetlarki: połóż cienki papier na ekranie i rysuj przez niego\n• Przezroczystość, odbicie lustrzane, siatka, blokada i latarka\n• Przesuwaj, powiększaj i obracaj obraz dokładnie tam, gdzie chcesz\n\nJAK TO DZIAŁA\n1. Wybierz zdjęcie lub obraz z biblioteki\n2. Postaw telefon na szklance, statywie lub stosie książek nad kartką\n3. Patrz na ekran i prowadź ołówek po liniach\n\nINKBEAM PRO\n\nPRYWATNOŚĆ\nBez konta, bez reklam, bez śledzenia. Obraz z aparatu nigdy nie opuszcza telefonu."
+  },
+  "cs": {
+   "name": "Inkbeam: AR kreslení a skici",
+   "text": "Inkbeam promění telefon v kreslicí projektor. Namiřte fotoaparát na papír, položte přes něj průhledný obrázek a obtáhněte čáru po čáře. Kreslit umět nemusíte.\n\n• Obkreslete jakoukoli fotku z galerie\n• Foto, skica tužkou a obrys\n• Hotové obrázky: mandaly, zvířata, květiny, vzory a snadné kresby\n• Písmo: libovolné slovo v pěti stylech\n• Prosvětlení, průhlednost, převrácení, mřížka, zámek a svítilna\n\nBez účtu, bez reklam, bez sledování."
+  },
+  "ro": {
+   "name": "Inkbeam: Desen AR și schițe",
+   "text": "Inkbeam îți transformă telefonul în proiector de desen. Îndreaptă camera spre o foaie, pune deasupra o imagine transparentă și urmează fiecare linie. Nu trebuie să știi să desenezi.\n\n• Desenează după orice fotografie din galerie\n• Foto, schiță în creion și contur\n• Imagini gata: mandale, animale, flori, modele și desene ușoare\n• Litere: orice cuvânt în cinci stiluri\n• Masă luminoasă, transparență, oglindire, grilă, blocare și lanternă\n\nFără cont, fără reclame, fără urmărire."
+  },
+  "hu": {
+   "name": "Inkbeam: AR rajz és átrajzolás",
+   "text": "Az Inkbeam rajzprojektorrá alakítja a telefonodat. Irányítsd a kamerát egy papírlapra, tegyél rá egy átlátszó képet, és rajzold át vonalról vonalra. Rajztudás nem kell.\n\n• Rajzold át a galériád bármelyik fotóját\n• Fotó, ceruzavázlat és körvonal\n• Kész képek: mandalák, állatok, virágok, minták és könnyű rajzok\n• Betűk: bármilyen szó öt stílusban\n• Fényasztal, átlátszóság, tükrözés, rács, zár és zseblámpa\n\nNincs fiók, nincs reklám, nincs követés."
+  },
+  "el": {
+   "name": "Inkbeam: Σχέδιο AR & σκίτσο",
+   "text": "Το Inkbeam κάνει το κινητό σου προβολέα σχεδίου. Στρέψε την κάμερα σε ένα χαρτί, βάλε από πάνω μια διάφανη εικόνα και ακολούθησε τις γραμμές. Δεν χρειάζεται να ξέρεις σχέδιο.\n\n• Σχεδίασε οποιαδήποτε φωτογραφία από τη συλλογή σου\n• Φωτογραφία, σκίτσο με μολύβι και περίγραμμα\n• Έτοιμες εικόνες: μάνταλα, ζώα, λουλούδια, μοτίβα και εύκολα σχέδια\n• Γράμματα: κάθε λέξη σε πέντε στιλ\n• Φωτεινό τραπέζι, διαφάνεια, αναστροφή, πλέγμα, κλείδωμα και φακός\n\nΧωρίς λογαριασμό, διαφημίσεις ή παρακολούθηση."
+  },
+  "ru": {
+   "name": "Inkbeam: AR-рисование",
+   "text": "Inkbeam превращает телефон в проектор для рисования. Наведи камеру на бумагу, положи сверху прозрачный рисунок и обводи линию за линией. Уметь рисовать не нужно.\n\n• Обводи любое фото из галереи\n• Фото, карандашный эскиз и контур\n• Готовые рисунки: мандалы, животные, цветы, узоры и лёгкие рисунки\n• Буквы: любое слово в пяти стилях\n• Световой стол, прозрачность, отражение, сетка, замок и фонарик\n\nБез аккаунта, рекламы и слежки."
+  },
+  "uk": {
+   "name": "Inkbeam: AR-малювання",
+   "text": "Inkbeam перетворює телефон на проєктор для малювання. Наведи камеру на папір, поклади зверху прозорий малюнок і обводь лінію за лінією. Вміти малювати не потрібно.\n\n• Обводь будь-яке фото з галереї\n• Фото, ескіз олівцем і контур\n• Готові малюнки: мандали, тварини, квіти, візерунки й легкі малюнки\n• Літери: будь-яке слово в п'яти стилях\n• Світловий стіл, прозорість, віддзеркалення, сітка, замок і ліхтарик\n\nБез акаунта, реклами й стеження."
+  },
+  "tr": {
+   "name": "Inkbeam: AR Çizim ve Kopyalama",
+   "text": "Inkbeam telefonunu bir çizim projektörüne dönüştürür. Kamerayı bir kağıda doğrult, üstüne yarı saydam bir resim yerleştir ve çizgi çizgi üzerinden geç. Çizim yeteneği gerekmez.\n\nNELER YAPABİLİRSİN\n• Herhangi bir fotoğrafı kopyala: galeriden bir resim seç, Inkbeam onu net çizgilere dönüştürsün\n• Fotoğraf, kurşun kalem eskiz ve dış hat stilleri\n• Hazır resimler: mandalalar, hayvanlar, çiçekler, desenler ve yeni başlayanlar için kolay çizimler\n• Yazı: herhangi bir kelimeyi beş yazı stilinde yaz ve üzerinden geç\n• Işıklı masa modu: ince bir kağıdı ekrana koy ve içinden çiz\n• Saydamlık, ayna, ızgara, kilit ve fener\n• Resmi istediğin yere sürükle, yakınlaştır ve döndür\n\nNASIL ÇALIŞIR\n1. Bir fotoğraf veya kütüphaneden bir resim seç\n2. Telefonunu kağıdın üstünde bir bardağa, sehpaya ya da kitap yığınına yerleştir\n3. Ekrana bak ve çizgileri kaleminle takip et\n\nINKBEAM PRO\n\nGİZLİLİK\nHesap yok, reklam yok, takip yok. Kamera görüntüsü telefonundan asla çıkmaz."
+  },
+  "ar": {
+   "name": "Inkbeam: رسم وتتبّع AR",
+   "text": "يحوّل Inkbeam هاتفك إلى جهاز عرض للرسم. وجّه الكاميرا نحو ورقة، وضع فوقها صورة شفافة، وتتبّع الخطوط خطًا بعد خط. لا تحتاج إلى مهارة في الرسم.\n\n• تتبّع أي صورة من معرضك\n• صورة ورسم بالقلم وحدود\n• صور جاهزة: ماندالا وحيوانات وزهور وأنماط ورسومات سهلة\n• الخطوط: أي كلمة بخمسة أنماط\n• صندوق الضوء والشفافية والقلب والشبكة والقفل والمصباح\n\nبدون حساب وبدون إعلانات وبدون تتبّع."
+  },
+  "he": {
+   "name": "Inkbeam: ציור AR וסקיצה",
+   "text": "Inkbeam הופכת את הטלפון למקרן ציור. כוונו את המצלמה לדף, הניחו מעליו תמונה שקופה ועקבו קו אחר קו. לא צריך לדעת לצייר.\n\n• ציירו כל תמונה מהגלריה\n• תמונה, סקיצת עיפרון וקו מתאר\n• תמונות מוכנות: מנדלות, חיות, פרחים, דוגמאות וציורים קלים\n• אותיות: כל מילה בחמישה סגנונות\n• שולחן אור, שקיפות, היפוך, רשת, נעילה ופנס\n\nבלי חשבון, בלי פרסומות, בלי מעקב."
+  },
+  "hi": {
+   "name": "Inkbeam: AR ड्रॉइंग",
+   "text": "Inkbeam आपके फ़ोन को ड्रॉइंग प्रोजेक्टर में बदल देता है। कैमरे को कागज़ की ओर करें, ऊपर एक पारदर्शी चित्र रखें और उसे लाइन-दर-लाइन ट्रेस करें। ड्रॉइंग का हुनर ज़रूरी नहीं।\n\nआप क्या कर सकते हैं\n• कोई भी फ़ोटो ट्रेस करें: गैलरी से चित्र चुनें और Inkbeam उसे साफ़ लाइनों में बदल देगा\n• फ़ोटो, पेंसिल स्केच और आउटलाइन स्टाइल\n• तैयार चित्र: मंडला, जानवर, फूल, पैटर्न और शुरुआती लोगों के लिए आसान ड्रॉइंग\n• अक्षर: कोई भी शब्द पाँच फ़ॉन्ट स्टाइल में लिखें और ट्रेस करें\n• लाइट-बॉक्स मोड: स्क्रीन पर पतला कागज़ रखें और उसके आर-पार ड्रॉ करें\n• पारदर्शिता, फ़्लिप, ग्रिड, लॉक और टॉर्च\n• चित्र को जहाँ चाहें खींचें, ज़ूम करें और घुमाएँ\n\nयह कैसे काम करता है\n1. कोई फ़ोटो या लाइब्रेरी से चित्र चुनें\n2. फ़ोन को कागज़ के ऊपर किसी गिलास, स्टैंड या किताबों के ढेर पर रखें\n3. स्क्रीन देखें और पेंसिल से लाइनों का पालन करें\n\nINKBEAM PRO\n\nगोपनीयता\nकोई खाता नहीं, कोई विज्ञापन नहीं, कोई ट्रैकिंग नहीं। कैमरे की तस्वीर कभी आपके फ़ोन से बाहर नहीं जाती।"
+  },
+  "id": {
+   "name": "Inkbeam: Gambar AR & Jiplak",
+   "text": "Inkbeam mengubah ponselmu menjadi proyektor gambar. Arahkan kamera ke selembar kertas, letakkan gambar transparan di atasnya, lalu jiplak garis demi garis. Tidak perlu bakat menggambar.\n\nYANG BISA KAMU LAKUKAN\n• Jiplak foto apa pun: pilih gambar dari galeri dan Inkbeam mengubahnya menjadi garis yang jelas\n• Gaya foto, sketsa pensil, dan garis tepi\n• Gambar siap pakai: mandala, hewan, bunga, pola, dan gambar mudah untuk pemula\n• Huruf: tulis kata apa pun dalam lima gaya huruf lalu jiplak\n• Mode meja cahaya: letakkan kertas tipis di layar dan gambar menembusnya\n• Transparansi, cermin, kisi, kunci, dan senter\n• Geser, cubit, dan putar gambar tepat di tempat yang kamu mau\n\nCARA KERJANYA\n1. Pilih foto atau gambar dari pustaka\n2. Letakkan ponsel di atas gelas, dudukan, atau tumpukan buku di atas kertas\n3. Lihat layar dan ikuti garis dengan pensilmu\n\nINKBEAM PRO\n\nPRIVASI\nTanpa akun, tanpa iklan, tanpa pelacakan. Gambar kamera tidak pernah keluar dari ponselmu."
+  },
+  "vi": {
+   "name": "Inkbeam: Vẽ AR & Đồ hình",
+   "text": "Inkbeam biến điện thoại của bạn thành máy chiếu vẽ. Hướng camera vào tờ giấy, đặt một hình ảnh trong suốt lên trên và đồ theo từng nét. Không cần năng khiếu vẽ.\n\nBẠN CÓ THỂ LÀM GÌ\n• Đồ lại bất kỳ ảnh nào: chọn ảnh từ thư viện và Inkbeam biến nó thành những nét rõ ràng\n• Kiểu ảnh, phác thảo bút chì và đường viền\n• Hình có sẵn: mandala, động vật, hoa, họa tiết và hình vẽ dễ cho người mới\n• Chữ: viết bất kỳ từ nào với năm kiểu phông chữ và đồ lại\n• Chế độ bàn đèn: đặt giấy mỏng lên màn hình và vẽ xuyên qua\n• Độ trong suốt, lật, lưới, khóa và đèn pin\n• Kéo, phóng to và xoay hình đúng vị trí bạn muốn\n\nCÁCH SỬ DỤNG\n1. Chọn một ảnh hoặc một hình trong thư viện\n2. Đặt điện thoại trên cốc, giá đỡ hoặc chồng sách phía trên tờ giấy\n3. Nhìn màn hình và đi theo các nét bằng bút chì\n\nINKBEAM PRO\n\nQUYỀN RIÊNG TƯ\nKhông tài khoản, không quảng cáo, không theo dõi. Hình ảnh từ camera không bao giờ rời khỏi điện thoại của bạn."
+  },
+  "th": {
+   "name": "Inkbeam: วาดรูป AR และลากเส้น",
+   "text": "Inkbeam เปลี่ยนโทรศัพท์ให้เป็นเครื่องฉายสำหรับวาดรูป เล็งกล้องไปที่กระดาษ วางภาพโปร่งใสทับ แล้วลากตามทีละเส้น ไม่ต้องวาดรูปเป็นก็ทำได้\n\n• วาดตามรูปไหนก็ได้ในแกลเลอรี\n• แบบรูปถ่าย ภาพร่างดินสอ และเส้นขอบ\n• ภาพสำเร็จรูป: มันดาลา สัตว์ ดอกไม้ ลวดลาย และภาพง่ายๆ\n• ตัวอักษร: ทุกคำใน 5 สไตล์\n• ไลต์บ็อกซ์ ความโปร่งใส กลับด้าน ตาราง ล็อก และไฟฉาย\n\nไม่ต้องมีบัญชี ไม่มีโฆษณา ไม่มีการติดตาม"
+  },
+  "zh": {
+   "name": "Inkbeam：AR 绘画与临摹",
+   "text": "Inkbeam 把你的手机变成绘画投影仪。将相机对准一张纸，在上面叠加一张半透明图片，然后一笔一笔地描下来。不需要任何绘画基础。\n\n你可以做什么\n• 临摹任何照片：从相册选择图片，Inkbeam 会把它变成清晰的线条\n• 照片、铅笔素描和轮廓三种风格\n• 现成图片：曼陀罗、动物、花卉、图案以及适合新手的简单画\n• 文字：用五种字体写下任意文字并描下来\n• 灯箱模式：把薄纸放在屏幕上透着描\n• 透明度、镜像、网格、锁定和手电筒\n• 拖动、缩放和旋转图片，放到你想要的位置\n\n使用方法\n1. 选择一张照片或图库中的图片\n2. 把手机放在纸上方的杯子、支架或一摞书上\n3. 看着屏幕，用铅笔沿线条描画\n\nINKBEAM PRO\n\n隐私\n无需账号，无广告，无跟踪。相机画面绝不会离开你的手机。"
+  },
+  "zh-TW": {
+   "name": "Inkbeam：AR 繪畫與臨摹",
+   "text": "Inkbeam 把你的手機變成繪畫投影儀。將相機對準一張紙，在上面疊加一張半透明圖片，然後一筆一筆地描下來。不需要任何繪畫基礎。\n\n你可以做什麼\n• 臨摹任何照片：從相簿選擇圖片，Inkbeam 會把它變成清晰的線條\n• 照片、鉛筆素描和輪廓三種風格\n• 現成圖片：曼陀羅、動物、花卉、圖案以及適合新手的簡單畫\n• 文字：用五種字型寫下任意文字並描下來\n• 燈箱模式：把薄紙放在螢幕上透著描\n• 透明度、映象、網格、鎖定和手電筒\n• 拖動、縮放和旋轉圖片，放到你想要的位置\n\n使用方法\n1. 選擇一張照片或相簿中的圖片\n2. 把手機放在紙上方的杯子、支架或一摞書上\n3. 看著螢幕，用鉛筆沿線條描畫\n\nINKBEAM PRO\n\n隱私\n無需賬號，無廣告，無跟蹤。相機畫面絕不會離開你的手機。"
+  },
+  "ja": {
+   "name": "Inkbeam: AR お絵描き・トレース",
+   "text": "Inkbeam はスマホを描画用プロジェクターに変えます。カメラを紙に向け、透明な画像を重ねて、線を一本ずつなぞるだけ。絵の才能は必要ありません。\n\nできること\n• どんな写真もトレース：ギャラリーから画像を選ぶと、Inkbeam がくっきりした線に変換\n• 写真、鉛筆スケッチ、輪郭の3つのスタイル\n• 用意された画像：マンダラ、動物、花、パターン、初心者向けのかんたんイラスト\n• 文字：好きな言葉を5種類の書体で書いてなぞれます\n• ライトボックスモード：薄い紙を画面に置いて透かして描けます\n• 透明度、反転、グリッド、ロック、ライト\n• 画像をドラッグ、ピンチ、回転して好きな位置に\n\n使い方\n1. 写真またはライブラリの画像を選ぶ\n2. 紙の上にコップやスタンド、重ねた本を置き、その上にスマホをのせる\n3. 画面を見ながら鉛筆で線をなぞる\n\nINKBEAM PRO\n\nプライバシー\nアカウント不要、広告なし、トラッキングなし。カメラの映像がスマホの外に出ることはありません。"
+  },
+  "ko": {
+   "name": "Inkbeam: AR 드로잉 & 따라 그리기",
+   "text": "Inkbeam은 휴대폰을 드로잉 프로젝터로 바꿔 줍니다. 카메라를 종이에 비추고 투명한 그림을 겹친 다음 선을 하나씩 따라 그리세요. 그림 실력은 필요 없어요.\n\n할 수 있는 것\n• 어떤 사진이든 따라 그리기: 갤러리에서 사진을 고르면 Inkbeam이 깔끔한 선으로 바꿔 줍니다\n• 사진, 연필 스케치, 윤곽선 스타일\n• 준비된 그림: 만다라, 동물, 꽃, 패턴, 초보자를 위한 쉬운 그림\n• 글자: 원하는 단어를 다섯 가지 글꼴로 쓰고 따라 그리기\n• 라이트박스 모드: 얇은 종이를 화면에 올려 비춰 그리기\n• 투명도, 좌우 반전, 격자, 잠금, 손전등\n• 그림을 원하는 위치로 끌고, 확대하고, 회전\n\n사용 방법\n1. 사진이나 라이브러리의 그림을 고르세요\n2. 종이 위에 컵, 거치대 또는 쌓은 책을 놓고 그 위에 휴대폰을 올리세요\n3. 화면을 보며 연필로 선을 따라 그리세요\n\nINKBEAM PRO\n\n개인정보 보호\n계정 없음, 광고 없음, 추적 없음. 카메라 화면은 절대 휴대폰 밖으로 나가지 않습니다."
+  }
+ },
+ "sunleak": {
+  "en": {
+   "name": "Sunleak: Retro Film Camera",
+   "text": "Sunleak is a film camera in your pocket. Every photo is developed with real film grain, a warm halation glow and that classic orange date stamp, so your everyday moments look like they came out of a disposable camera.\n\n36 FILMS, LIKE A FULL ROLL\n• Golden 200: warm, sunny everyday film\n• Neon 800: night film with a red glow around the lights\n• Mono 400: classic black and white\n• Vivid 100: rich slide-film colours\n• Faded 160: soft, washed-out memories\n• Sunset 100: golden hour all day long\n• … and 30 more: Peach 160, Coastal 100, Honey 400, Cinema 250, Arcade 800, Disco 76, Summer 85, Party 99, Digi 03, Noir 3200, Sepia 1920, Dream 200, Infra 720, Vapor 88…\n\nMADE FOR FILM LOVERS\n• Real grain, halation glow, split toning and vignette\n• Light leaks, dust, soft bloom and an instant-photo frame\n• See every film live before you shoot\n• Orange date stamp in three date formats\n• Timer, flash and front camera\n• Edit any shot again: switch the film and adjust grain, glow, warmth, fade and vignette\n• Photos are saved straight to your gallery\n\nONE PRICE\nNo subscription, no ads, no account.\n\nPRIVATE BY DESIGN\nYour photos are developed on your phone and never uploaded."
+  },
+  "fi": {
+   "name": "Sunleak: retro filmikamera",
+   "text": "Sunleak on filmikamera taskussa. Jokainen kuva kehitetään aidolla filmirakeella, lämpimällä halaatiohehkulla ja klassisella oranssilla päivämääräleimalla, joten arjen hetket näyttävät kertakäyttökameran kuvilta.\n\n36 FILMIÄ, KUIN TÄYSI RULLA\n• Golden 200: lämmin, aurinkoinen arkifilmi\n• Neon 800: yöfilmi, jossa valojen ympärillä punainen hehku\n• Mono 400: klassinen mustavalko\n• Vivid 100: täyteläiset diafilmin värit\n• Faded 160: pehmeät, haalistuneet muistot\n• Sunset 100: kultainen hetki koko päivän\n• … ja 30 muuta: Peach 160, Coastal 100, Honey 400, Cinema 250, Arcade 800, Disco 76, Summer 85, Party 99, Digi 03, Noir 3200, Sepia 1920, Dream 200, Infra 720, Vapor 88…\n\nFILMIN YSTÄVILLE\n• Aito rae, halaatiohehku, sävytys ja vinjetti\n• Valovuodot, pöly, pehmeä hehku ja pikakuvan kehys\n• Näe jokainen filmi livenä ennen kuvaa\n• Oranssi päivämääräleima kolmessa muodossa\n• Ajastin, salama ja etukamera\n• Muokkaa mitä tahansa kuvaa uudelleen: vaihda filmi ja säädä raetta, hehkua, lämpöä, haalistusta ja vinjettiä\n• Kuvat tallentuvat suoraan galleriaasi\n\nYKSI HINTA\nEi tilausta, ei mainoksia, ei tiliä.\n\nYKSITYISYYS\nKuvasi kehitetään puhelimessasi, eikä niitä koskaan lähetetä minnekään."
+  },
+  "sv": {
+   "name": "Sunleak: Retro filmkamera",
+   "text": "Sunleak är en filmkamera i fickan. Varje foto framkallas med äkta filmkorn, en varm halationsglöd och den klassiska orange datumstämpeln, så att vardagen ser ut som den kommit ur en engångskamera.\n\n36 FILMER\n• Golden 200: varm och solig vardagsfilm\n• Neon 800: nattfilm med röd glöd runt ljusen\n• Mono 400: klassisk svartvitt\n• Vivid 100: mättade diafilmsfärger\n• Faded 160: mjuka, urblekta minnen\n• Sunset 100: gyllene timmen hela dagen\n• … och 30 till: Peach 160, Coastal 100, Honey 400, Cinema 250, Arcade 800, Disco 76, Summer 85, Party 99, Digi 03, Noir 3200, Sepia 1920, Dream 200, Infra 720, Vapor 88…\n\nGJORD FÖR FILMÄLSKARE\n• Äkta korn, halationsglöd, split toning och vinjett\n• Ljusläckor, damm, mjuk glöd och instant-ram\n• Se alla filmer live innan du tar bilden\n• Orange datumstämpel i tre datumformat\n• Självutlösare, blixt och frontkamera\n• Redigera vilken bild som helst igen: byt film och justera korn, glöd, värme, blekning och vinjett\n• Fotona sparas direkt i galleriet\n\nETT PRIS\nEngångsköp. Inget abonnemang, inga annonser, inget konto.\n\nINTEGRITET\nDina foton framkallas i telefonen och laddas aldrig upp."
+  },
+  "no": {
+   "name": "Sunleak: Retro filmkamera",
+   "text": "Sunleak er et filmkamera i lommen. Hvert bilde fremkalles med ekte filmkorn, varm glød og det klassiske oransje datostempelet.\n\n• 36 filmer: farge, natt, vintage, svart-hvitt og kreative\n• Lyslekkasjer, støv, myk glød og instant-ramme\n• Se alle filmene direkte før du tar bildet\n• Bytt film etterpå og juster styrke, korn, glød, varme og vignett\n• Timer, blits og frontkamera\n\nEngangskjøp. Ikke abonnement, ingen reklame, ingen konto. Bildene fremkalles på telefonen og lastes aldri opp."
+  },
+  "da": {
+   "name": "Sunleak: Retro filmkamera",
+   "text": "Sunleak er et filmkamera i lommen. Hvert foto fremkaldes med ægte filmkorn, varm glød og det klassiske orange datostempel.\n\n• 36 film: farve, nat, vintage, sort-hvid og kreative\n• Lyslæk, støv, blød glød og instant-ramme\n• Se alle film live, før du tager billedet\n• Skift film bagefter, og juster styrke, korn, glød, varme og vignet\n• Timer, blitz og frontkamera\n\nEngangskøb. Intet abonnement, ingen reklamer, ingen konto. Dine fotos fremkaldes på telefonen og uploades aldrig."
+  },
+  "de": {
+   "name": "Sunleak: Retro-Filmkamera",
+   "text": "Sunleak ist eine Filmkamera für die Hosentasche. Jedes Foto wird mit echtem Filmkorn, warmem Halation-Glow und dem klassischen orangen Datumsstempel entwickelt, damit deine Alltagsmomente aussehen wie aus einer Einwegkamera.\n\n36 FILME\n• Golden 200: warmer, sonniger Alltagsfilm\n• Neon 800: Nachtfilm mit rotem Glow um die Lichter\n• Mono 400: klassisches Schwarzweiß\n• Vivid 100: satte Diafilm-Farben\n• Faded 160: weiche, verblasste Erinnerungen\n• Sunset 100: den ganzen Tag goldene Stunde\n• … und 30 weitere: Peach 160, Coastal 100, Honey 400, Cinema 250, Arcade 800, Disco 76, Summer 85, Party 99, Digi 03, Noir 3200, Sepia 1920, Dream 200, Infra 720, Vapor 88…\n\nFÜR FILMFANS GEMACHT\n• Echtes Korn, Halation-Glow, Split-Toning und Vignette\n• Lichtlecks, Staub, weicher Schein und Sofortbild-Rahmen\n• Alle Filme live sehen, bevor du auslöst\n• Oranger Datumsstempel in drei Datumsformaten\n• Selbstauslöser, Blitz und Frontkamera\n• Jedes Foto neu bearbeiten: Film wechseln und Korn, Glow, Wärme, Verblassen und Vignette anpassen\n• Fotos werden direkt in der Galerie gespeichert\n\nEIN PREIS\nEinmalkauf. Kein Abo, keine Werbung, kein Konto.\n\nDATENSCHUTZ\nDeine Fotos werden auf deinem Handy entwickelt und nie hochgeladen."
+  },
+  "nl": {
+   "name": "Sunleak: Retro filmcamera",
+   "text": "Sunleak is een filmcamera in je broekzak. Elke foto wordt ontwikkeld met echte filmkorrel, een warme halatiegloed en de klassieke oranje datumstempel, zodat je dagelijkse momenten eruitzien alsof ze uit een wegwerpcamera komen.\n\n36 FILMS\n• Golden 200: warme, zonnige film voor elke dag\n• Neon 800: nachtfilm met een rode gloed rond de lichten\n• Mono 400: klassiek zwart-wit\n• Vivid 100: rijke diafilmkleuren\n• Faded 160: zachte, vervaagde herinneringen\n• Sunset 100: de hele dag gouden uur\n• … en nog 30: Peach 160, Coastal 100, Honey 400, Cinema 250, Arcade 800, Disco 76, Summer 85, Party 99, Digi 03, Noir 3200, Sepia 1920, Dream 200, Infra 720, Vapor 88…\n\nGEMAAKT VOOR FILMLIEFHEBBERS\n• Echte korrel, halatiegloed, split toning en vignet\n• Lichtlekken, stof, zachte gloed en een instantkader\n• Zie elke film live voordat je afdrukt\n• Oranje datumstempel in drie datumnotaties\n• Zelfontspanner, flitser en camera aan de voorkant\n• Bewerk elke foto opnieuw: wissel van film en pas korrel, gloed, warmte, vervaging en vignet aan\n• Foto's worden direct in je galerij opgeslagen\n\nEÉN PRIJS\nEenmalige aankoop. Geen abonnement, geen reclame, geen account.\n\nPRIVACY\nJe foto's worden op je telefoon ontwikkeld en nooit geüpload."
+  },
+  "fr": {
+   "name": "Sunleak : appareil photo rétro",
+   "text": "Sunleak, c'est un appareil argentique dans votre poche. Chaque photo est développée avec un vrai grain de film, un halo chaud et la célèbre date orange, pour que vos moments du quotidien aient l'air de sortir d'un appareil jetable.\n\n36 PELLICULES\n• Golden 200 : une pellicule chaude et ensoleillée pour tous les jours\n• Neon 800 : pellicule de nuit avec un halo rouge autour des lumières\n• Mono 400 : noir et blanc classique\n• Vivid 100 : couleurs riches de diapositive\n• Faded 160 : souvenirs doux et délavés\n• Sunset 100 : l'heure dorée toute la journée\n• … et 30 autres: Peach 160, Coastal 100, Honey 400, Cinema 250, Arcade 800, Disco 76, Summer 85, Party 99, Digi 03, Noir 3200, Sepia 1920, Dream 200, Infra 720, Vapor 88…\n\nPENSÉ POUR LES FANS D'ARGENTIQUE\n• Vrai grain, halo, virage partiel et vignettage\n• Fuites de lumière, poussière, halo doux et cadre instantané\n• Voyez chaque pellicule en direct avant de déclencher\n• Date orange en trois formats\n• Retardateur, flash et caméra avant\n• Retouchez n'importe quelle photo : changez de pellicule et réglez grain, halo, chaleur, délavage et vignettage\n• Les photos sont enregistrées directement dans votre galerie\n\nUN SEUL PRIX\nAchat unique. Pas d'abonnement, pas de pub, pas de compte.\n\nCONFIDENTIALITÉ\nVos photos sont développées sur votre téléphone et ne sont jamais envoyées."
+  },
+  "es": {
+   "name": "Sunleak: Cámara analógica",
+   "text": "Sunleak es una cámara analógica en tu bolsillo. Cada foto se revela con grano de película real, un cálido resplandor de halación y la clásica fecha naranja, para que tus momentos cotidianos parezcan salidos de una cámara desechable.\n\n36 PELÍCULAS\n• Golden 200: película cálida y soleada para el día a día\n• Neon 800: película nocturna con un brillo rojo alrededor de las luces\n• Mono 400: blanco y negro clásico\n• Vivid 100: colores intensos de diapositiva\n• Faded 160: recuerdos suaves y desvaídos\n• Sunset 100: la hora dorada todo el día\n• … y 30 más: Peach 160, Coastal 100, Honey 400, Cinema 250, Arcade 800, Disco 76, Summer 85, Party 99, Digi 03, Noir 3200, Sepia 1920, Dream 200, Infra 720, Vapor 88…\n\nHECHA PARA AMANTES DE LO ANALÓGICO\n• Grano real, resplandor, virado dividido y viñeta\n• Fugas de luz, polvo, brillo suave y marco instantáneo\n• Mira cada película en vivo antes de disparar\n• Fecha naranja en tres formatos\n• Temporizador, flash y cámara frontal\n• Vuelve a editar cualquier foto: cambia la película y ajusta grano, brillo, calidez, desvanecido y viñeta\n• Las fotos se guardan directamente en tu galería\n\nUN SOLO PRECIO\nPago único. Sin suscripción, sin anuncios, sin cuenta.\n\nPRIVACIDAD\nTus fotos se revelan en tu teléfono y nunca se suben."
+  },
+  "it": {
+   "name": "Sunleak: fotocamera retrò",
+   "text": "Sunleak è una fotocamera a pellicola in tasca. Ogni foto viene sviluppata con vera grana, un caldo bagliore di alonatura e la classica data arancione, così i tuoi momenti di ogni giorno sembrano usciti da una macchina usa e getta.\n\n36 PELLICOLE\n• Golden 200: pellicola calda e solare per tutti i giorni\n• Neon 800: pellicola notturna con un bagliore rosso intorno alle luci\n• Mono 400: bianco e nero classico\n• Vivid 100: colori intensi da diapositiva\n• Faded 160: ricordi morbidi e sbiaditi\n• Sunset 100: l'ora d'oro tutto il giorno\n• … e altre 30: Peach 160, Coastal 100, Honey 400, Cinema 250, Arcade 800, Disco 76, Summer 85, Party 99, Digi 03, Noir 3200, Sepia 1920, Dream 200, Infra 720, Vapor 88…\n\nPENSATA PER CHI AMA LA PELLICOLA\n• Vera grana, alonatura, viraggio diviso e vignettatura\n• Infiltrazioni di luce, polvere, bagliore morbido e cornice istantanea\n• Vedi ogni pellicola dal vivo prima di scattare\n• Data arancione in tre formati\n• Autoscatto, flash e fotocamera frontale\n• Modifica di nuovo qualsiasi scatto: cambia pellicola e regola grana, bagliore, calore, sbiadimento e vignettatura\n• Le foto vengono salvate direttamente nella galleria\n\nUN SOLO PREZZO\nAcquisto unico. Nessun abbonamento, nessuna pubblicità, nessun account.\n\nPRIVACY\nLe tue foto vengono sviluppate sul telefono e non vengono mai caricate."
+  },
+  "pt": {
+   "name": "Sunleak: Câmera analógica",
+   "text": "O Sunleak é uma câmera analógica no seu bolso. Cada foto é revelada com granulação de filme real, um brilho quente de halação e a clássica data laranja, para que seus momentos do dia a dia pareçam saídos de uma câmera descartável.\n\n36 FILMES\n• Golden 200: filme quente e ensolarado para o dia a dia\n• Neon 800: filme noturno com brilho vermelho em volta das luzes\n• Mono 400: preto e branco clássico\n• Vivid 100: cores intensas de slide\n• Faded 160: lembranças suaves e desbotadas\n• Sunset 100: a hora dourada o dia todo\n• … e mais 30: Peach 160, Coastal 100, Honey 400, Cinema 250, Arcade 800, Disco 76, Summer 85, Party 99, Digi 03, Noir 3200, Sepia 1920, Dream 200, Infra 720, Vapor 88…\n\nFEITO PARA QUEM AMA FILME\n• Granulação real, brilho de halação, split toning e vinheta\n• Vazamentos de luz, poeira, brilho suave e moldura instantânea\n• Veja cada filme ao vivo antes de fotografar\n• Data laranja em três formatos\n• Timer, flash e câmera frontal\n• Edite qualquer foto de novo: troque o filme e ajuste granulação, brilho, calor, desbotamento e vinheta\n• As fotos são salvas direto na sua galeria\n\nPREÇO ÚNICO\nCompra única. Sem assinatura, sem anúncios, sem conta.\n\nPRIVACIDADE\nSuas fotos são reveladas no seu celular e nunca são enviadas."
+  },
+  "pl": {
+   "name": "Sunleak: Aparat analogowy",
+   "text": "Sunleak to aparat analogowy w kieszeni. Każde zdjęcie jest wywoływane z prawdziwym ziarnem filmu, ciepłą poświatą halacji i klasyczną pomarańczową datą, więc codzienne chwile wyglądają jak z aparatu jednorazowego.\n\n36 KLISZ\n• Golden 200: ciepła, słoneczna klisza na co dzień\n• Neon 800: nocna klisza z czerwoną poświatą wokół świateł\n• Mono 400: klasyczna czerń i biel\n• Vivid 100: nasycone kolory jak ze slajdów\n• Faded 160: miękkie, wyblakłe wspomnienia\n• Sunset 100: złota godzina przez cały dzień\n• … i 30 kolejnych: Peach 160, Coastal 100, Honey 400, Cinema 250, Arcade 800, Disco 76, Summer 85, Party 99, Digi 03, Noir 3200, Sepia 1920, Dream 200, Infra 720, Vapor 88…\n\nDLA MIŁOŚNIKÓW ANALOGÓW\n• Prawdziwe ziarno, poświata, split toning i winieta\n• Przecieki światła, kurz, miękka poświata i ramka natychmiastowa\n• Zobacz każdą kliszę na żywo przed zrobieniem zdjęcia\n• Pomarańczowa data w trzech formatach\n• Samowyzwalacz, lampa błyskowa i przedni aparat\n• Edytuj każde zdjęcie ponownie: zmień kliszę i dostosuj ziarno, poświatę, ciepło, wyblaknięcie i winietę\n• Zdjęcia zapisują się prosto w galerii\n\nJEDNA CENA\nJednorazowy zakup. Bez subskrypcji, bez reklam, bez konta.\n\nPRYWATNOŚĆ\nTwoje zdjęcia są wywoływane w telefonie i nigdy nie są nigdzie wysyłane."
+  },
+  "cs": {
+   "name": "Sunleak: Retro filmový foťák",
+   "text": "Sunleak je filmový fotoaparát do kapsy. Každá fotka se vyvolá se skutečným zrnem, teplou září a klasickým oranžovým datem.\n\n• 36 filmů: barevné, noční, vintage, černobílé a kreativní\n• Průniky světla, prach, měkká záře a instantní rámeček\n• Všechny filmy vidíte živě ještě před vyfocením\n• Film změníte i potom a doladíte sílu, zrno, záři, teplotu a vinětaci\n• Časovač, blesk a přední fotoaparát\n\nJednorázový nákup. Bez předplatného, bez reklam, bez účtu. Fotky se vyvolávají v telefonu a nikam se nenahrávají."
+  },
+  "ro": {
+   "name": "Sunleak: Aparat retro pe film",
+   "text": "Sunleak este un aparat pe film în buzunar. Fiecare fotografie este developată cu granulație reală, strălucire caldă și data portocalie clasică.\n\n• 36 de filme: color, noapte, vintage, alb-negru și creative\n• Scurgeri de lumină, praf, strălucire moale și ramă instant\n• Vezi toate filmele în direct înainte să fotografiezi\n• Schimbi filmul și după aceea și reglezi intensitatea, granulația, strălucirea și căldura\n• Temporizator, bliț și cameră frontală\n\nO singură plată. Fără abonament, fără reclame, fără cont. Fotografiile sunt developate pe telefon și nu sunt încărcate nicăieri."
+  },
+  "hu": {
+   "name": "Sunleak: Retró filmes kamera",
+   "text": "A Sunleak egy filmes fényképezőgép a zsebedben. Minden fotó igazi szemcsével, meleg ragyogással és a klasszikus narancssárga dátummal készül.\n\n• 36 film: színes, éjszakai, vintage, fekete-fehér és kreatív\n• Fényszivárgás, por, lágy ragyogás és instant keret\n• Élőben látod az összes filmet fényképezés előtt\n• Utólag is válthatsz filmet, és állíthatod az erősséget, szemcsét, ragyogást és melegséget\n• Időzítő, vaku és előlapi kamera\n\nEgyszeri vásárlás. Nincs előfizetés, nincs reklám, nincs fiók. A fotók a telefonodon készülnek, soha nem töltjük fel őket."
+  },
+  "el": {
+   "name": "Sunleak: Ρετρό κάμερα φιλμ",
+   "text": "Το Sunleak είναι μια μηχανή με φιλμ στην τσέπη σου. Κάθε φωτογραφία εμφανίζεται με αληθινό κόκκο, ζεστή λάμψη και την κλασική πορτοκαλί ημερομηνία.\n\n• 36 φιλμ: έγχρωμα, νυχτερινά, vintage, ασπρόμαυρα και δημιουργικά\n• Διαρροές φωτός, σκόνη, απαλή λάμψη και πλαίσιο στιγμιαίας φωτογραφίας\n• Βλέπεις όλα τα φιλμ ζωντανά πριν τραβήξεις\n• Άλλαξε φιλμ και μετά, ρύθμισε ένταση, κόκκο, λάμψη και θερμότητα\n• Χρονοδιακόπτης, φλας και μπροστινή κάμερα\n\nΕφάπαξ αγορά. Χωρίς συνδρομή, διαφημίσεις ή λογαριασμό. Οι φωτογραφίες εμφανίζονται στο κινητό σου και δεν ανεβαίνουν πουθενά."
+  },
+  "ru": {
+   "name": "Sunleak: Ретро плёнка",
+   "text": "Sunleak – плёночная камера в твоём кармане. Каждое фото проявляется с настоящим зерном, тёплым сиянием и классической оранжевой датой.\n\n• 36 плёнок: цветные, ночные, винтажные, чёрно-белые и креативные\n• Засветки, пыль, мягкое сияние и рамка моментального фото\n• Все плёнки видны вживую ещё до снимка\n• Меняй плёнку и потом, настраивай силу, зерно, сияние и теплоту\n• Таймер, вспышка и фронтальная камера\n\nРазовая покупка. Без подписки, рекламы и аккаунта. Фото проявляются в телефоне и никуда не загружаются."
+  },
+  "uk": {
+   "name": "Sunleak: Ретро плівкова камера",
+   "text": "Sunleak – плівкова камера у твоїй кишені. Кожне фото проявляється зі справжнім зерном, теплим сяйвом і класичною помаранчевою датою.\n\n• 36 плівок: кольорові, нічні, вінтажні, чорно-білі та креативні\n• Засвітки, пил, м'яке сяйво й рамка миттєвого фото\n• Бачиш усі плівки наживо ще до знімка\n• Змінюй плівку й потім, налаштовуй силу, зерно, сяйво та тепло\n• Таймер, спалах і фронтальна камера\n\nОдноразова покупка. Без підписки, реклами й акаунта. Фото проявляються в телефоні й нікуди не завантажуються."
+  },
+  "tr": {
+   "name": "Sunleak: Retro Film Kamerası",
+   "text": "Sunleak cebindeki bir film kamerasıdır. Her fotoğraf gerçek film greni, sıcak bir halasyon parıltısı ve klasik turuncu tarih damgasıyla banyo edilir; günlük anların tek kullanımlık bir kameradan çıkmış gibi görünür.\n\n36 FİLM\n• Golden 200: sıcak, güneşli günlük film\n• Neon 800: ışıkların etrafında kırmızı parıltılı gece filmi\n• Mono 400: klasik siyah beyaz\n• Vivid 100: canlı slayt filmi renkleri\n• Faded 160: yumuşak, solgun anılar\n• Sunset 100: bütün gün altın saat\n• … ve 30 film daha: Peach 160, Coastal 100, Honey 400, Cinema 250, Arcade 800, Disco 76, Summer 85, Party 99, Digi 03, Noir 3200, Sepia 1920, Dream 200, Infra 720, Vapor 88…\n\nFİLM SEVERLER İÇİN\n• Gerçek gren, halasyon parıltısı, split toning ve vinyet\n• Işık sızıntısı, toz, yumuşak parıltı ve şipşak çerçevesi\n• Çekmeden önce her filmi canlı gör\n• Üç tarih biçiminde turuncu tarih damgası\n• Zamanlayıcı, flaş ve ön kamera\n• Her fotoğrafı yeniden düzenle: filmi değiştir; gren, parıltı, sıcaklık, solukluk ve vinyeti ayarla\n• Fotoğraflar doğrudan galerine kaydedilir\n\nTEK FİYAT\nTek seferlik satın alma. Abonelik yok, reklam yok, hesap yok.\n\nGİZLİLİK\nFotoğrafların telefonunda banyo edilir ve asla yüklenmez."
+  },
+  "ar": {
+   "name": "Sunleak: كاميرا فيلم قديمة",
+   "text": "‏Sunleak كاميرا فيلم في جيبك. تُحمَّض كل صورة بحبيبات حقيقية وتوهّج دافئ وختم التاريخ البرتقالي الكلاسيكي.\n\n• 36 فيلمًا: ملوّنة وليلية وقديمة وأبيض وأسود وإبداعية\n• تسرّب الضوء والغبار والتوهّج الناعم وإطار الصور الفورية\n• شاهد كل الأفلام مباشرة قبل التصوير\n• بدّل الفيلم لاحقًا واضبط القوة والحبيبات والتوهّج والدفء\n• مؤقّت وفلاش وكاميرا أمامية\n\nشراء لمرة واحدة. بدون اشتراك وبدون إعلانات وبدون حساب. تُحمَّض الصور على هاتفك ولا تُرفع أبدًا."
+  },
+  "he": {
+   "name": "Sunleak: מצלמת פילם רטרו",
+   "text": "Sunleak היא מצלמת פילם בכיס. כל תמונה מפותחת עם גרעיניות אמיתית, זוהר חם והתאריך הכתום הקלאסי.\n\n• 36 סרטים: צבע, לילה, וינטג', שחור-לבן ויצירתיים\n• דליפות אור, אבק, זוהר רך ומסגרת של תמונה מיידית\n• רואים את כל הסרטים בזמן אמת לפני הצילום\n• מחליפים סרט גם אחר כך ומכווננים עוצמה, גרעיניות, זוהר וחמימות\n• טיימר, פלאש ומצלמה קדמית\n\nרכישה חד-פעמית. בלי מינוי, בלי פרסומות, בלי חשבון. התמונות מפותחות בטלפון ואף פעם לא מועלות."
+  },
+  "hi": {
+   "name": "Sunleak: रेट्रो फ़िल्म कैमरा",
+   "text": "Sunleak आपकी जेब में एक फ़िल्म कैमरा है। हर फ़ोटो असली फ़िल्म ग्रेन, गर्म हेलेशन ग्लो और क्लासिक नारंगी डेट स्टैम्प के साथ डेवलप होती है, ताकि रोज़ के पल डिस्पोज़ेबल कैमरे से खींचे गए लगें।\n\n36 फ़िल्में\n• Golden 200: गर्म, धूप वाली रोज़ाना फ़िल्म\n• Neon 800: रोशनी के चारों ओर लाल ग्लो वाली नाइट फ़िल्म\n• Mono 400: क्लासिक ब्लैक एंड व्हाइट\n• Vivid 100: गहरे स्लाइड-फ़िल्म रंग\n• Faded 160: मुलायम, फीकी यादें\n• Sunset 100: पूरे दिन गोल्डन आवर\n• … और 30 अन्य: Peach 160, Coastal 100, Honey 400, Cinema 250, Arcade 800, Disco 76, Summer 85, Party 99, Digi 03, Noir 3200, Sepia 1920, Dream 200, Infra 720, Vapor 88…\n\nफ़िल्म के दीवानों के लिए\n• असली ग्रेन, हेलेशन ग्लो, स्प्लिट टोनिंग और विनेट\n• लाइट लीक, धूल, सॉफ़्ट ग्लो और इंस्टेंट फ़्रेम\n• फ़ोटो लेने से पहले हर फ़िल्म लाइव देखें\n• तीन तारीख़ फ़ॉर्मैट में नारंगी डेट स्टैम्प\n• टाइमर, फ़्लैश और फ़्रंट कैमरा\n• किसी भी फ़ोटो को फिर से एडिट करें: फ़िल्म बदलें और ग्रेन, ग्लो, गर्माहट, फ़ेड और विनेट एडजस्ट करें\n• फ़ोटो सीधे आपकी गैलरी में सेव होती हैं\n\nएक ही क़ीमत\nएक बार की ख़रीद। कोई सदस्यता नहीं, कोई विज्ञापन नहीं, कोई खाता नहीं।\n\nगोपनीयता\nआपकी फ़ोटो आपके फ़ोन पर ही डेवलप होती हैं और कभी अपलोड नहीं होतीं।"
+  },
+  "id": {
+   "name": "Sunleak: Kamera Film Retro",
+   "text": "Sunleak adalah kamera film di sakumu. Setiap foto dicuci dengan grain film asli, pendar halasi yang hangat, dan cap tanggal oranye klasik, sehingga momen sehari-harimu terlihat seperti hasil kamera sekali pakai.\n\n36 FILM\n• Golden 200: film hangat dan cerah untuk sehari-hari\n• Neon 800: film malam dengan pendar merah di sekitar lampu\n• Mono 400: hitam putih klasik\n• Vivid 100: warna film slide yang kaya\n• Faded 160: kenangan lembut dan pudar\n• Sunset 100: golden hour sepanjang hari\n• … dan 30 lainnya: Peach 160, Coastal 100, Honey 400, Cinema 250, Arcade 800, Disco 76, Summer 85, Party 99, Digi 03, Noir 3200, Sepia 1920, Dream 200, Infra 720, Vapor 88…\n\nDIBUAT UNTUK PENCINTA FILM\n• Grain asli, pendar halasi, split toning, dan vinyet\n• Bocoran cahaya, debu, cahaya lembut, dan bingkai instan\n• Lihat setiap film secara langsung sebelum memotret\n• Cap tanggal oranye dalam tiga format tanggal\n• Timer, lampu kilat, dan kamera depan\n• Edit ulang foto kapan saja: ganti film dan atur grain, pendar, kehangatan, pudar, dan vinyet\n• Foto langsung disimpan ke galeri\n\nSATU HARGA\nSekali beli. Tanpa langganan, tanpa iklan, tanpa akun.\n\nPRIVASI\nFotomu dicuci di ponselmu dan tidak pernah diunggah."
+  },
+  "vi": {
+   "name": "Sunleak: Máy ảnh phim retro",
+   "text": "Sunleak là chiếc máy ảnh phim trong túi bạn. Mỗi bức ảnh được tráng với hạt phim thật, quầng sáng halation ấm áp và dấu ngày màu cam kinh điển, để những khoảnh khắc thường ngày trông như chụp từ máy ảnh dùng một lần.\n\n36 LOẠI PHIM\n• Golden 200: phim ấm áp, đầy nắng cho mỗi ngày\n• Neon 800: phim chụp đêm với quầng đỏ quanh ánh đèn\n• Mono 400: đen trắng cổ điển\n• Vivid 100: màu phim dương bản rực rỡ\n• Faded 160: kỷ niệm dịu nhẹ, phai màu\n• Sunset 100: giờ vàng suốt cả ngày\n• … và 30 loại khác: Peach 160, Coastal 100, Honey 400, Cinema 250, Arcade 800, Disco 76, Summer 85, Party 99, Digi 03, Noir 3200, Sepia 1920, Dream 200, Infra 720, Vapor 88…\n\nDÀNH CHO NGƯỜI MÊ PHIM\n• Hạt thật, quầng sáng, split toning và viền tối\n• Lọt sáng, bụi, ánh sáng mềm và khung ảnh lấy ngay\n• Xem trực tiếp từng loại phim trước khi chụp\n• Dấu ngày màu cam với ba định dạng ngày\n• Hẹn giờ, đèn flash và camera trước\n• Chỉnh sửa lại bất kỳ ảnh nào: đổi phim và điều chỉnh hạt, quầng sáng, độ ấm, độ phai và viền tối\n• Ảnh được lưu thẳng vào thư viện\n\nMỘT GIÁ DUY NHẤT\nMua một lần. Không đăng ký, không quảng cáo, không tài khoản.\n\nQUYỀN RIÊNG TƯ\nẢnh của bạn được tráng ngay trên điện thoại và không bao giờ được tải lên."
+  },
+  "th": {
+   "name": "Sunleak: กล้องฟิล์มเรโทร",
+   "text": "Sunleak คือกล้องฟิล์มในกระเป๋าคุณ ทุกรูปล้างด้วยเกรนฟิล์มจริง แสงเรืองอบอุ่น และวันที่สีส้มสุดคลาสสิก\n\n• ฟิล์ม 36 แบบ: สี กลางคืน วินเทจ ขาวดำ และสร้างสรรค์\n• แสงรั่ว ฝุ่น แสงนุ่ม และกรอบภาพอินสแตนต์\n• เห็นทุกฟิล์มแบบสดก่อนกดถ่าย\n• เปลี่ยนฟิล์มทีหลังได้ และปรับความเข้ม เกรน แสงเรือง และความอบอุ่น\n• ตั้งเวลา แฟลช และกล้องหน้า\n\nซื้อครั้งเดียว ไม่ต้องสมัคร ไม่มีโฆษณา ไม่ต้องมีบัญชี รูปล้างในโทรศัพท์และไม่ถูกอัปโหลด"
+  },
+  "zh": {
+   "name": "Sunleak：复古胶片相机",
+   "text": "Sunleak 是装在口袋里的胶片相机。每张照片都会加上真实的胶片颗粒、温暖的光晕和经典的橙色日期印记，让你的日常瞬间看起来就像出自一次性相机。\n\n36 种胶片\n• Golden 200：温暖明媚的日常胶片\n• Neon 800：灯光周围带红色光晕的夜景胶片\n• Mono 400：经典黑白\n• Vivid 100：浓郁的反转片色彩\n• Faded 160：柔和褪色的回忆\n• Sunset 100：全天都是黄金时刻\n• … 以及另外 30 种: Peach 160, Coastal 100, Honey 400, Cinema 250, Arcade 800, Disco 76, Summer 85, Party 99, Digi 03, Noir 3200, Sepia 1920, Dream 200, Infra 720, Vapor 88…\n\n为胶片爱好者打造\n• 真实颗粒、光晕、分离色调和暗角\n• 漏光、灰尘、柔光和拍立得边框\n• 拍摄前实时预览每一款胶片\n• 三种日期格式的橙色日期印记\n• 定时器、闪光灯和前置摄像头\n• 随时重新编辑照片：更换胶片，调整颗粒、光晕、色温、褪色和暗角\n• 照片直接保存到相册\n\n一次付费\n一次性购买。无订阅，无广告，无需账号。\n\n隐私\n照片在你的手机上冲洗，绝不会被上传。"
+  },
+  "zh-TW": {
+   "name": "Sunleak：復古膠片相機",
+   "text": "Sunleak 是裝在口袋裡的膠片相機。每張照片都會加上真實的膠片顆粒、溫暖的光暈和經典的橙色日期印記，讓你的日常瞬間看起來就像出自一次性相機。\n\n36 種膠片\n• Golden 200：溫暖明媚的日常膠片\n• Neon 800：燈光周圍帶紅色光暈的夜景膠片\n• Mono 400：經典黑白\n• Vivid 100：濃郁的反轉片色彩\n• Faded 160：柔和褪色的回憶\n• Sunset 100：全天都是黃金時刻\n• … 以及另外 30 種: Peach 160, Coastal 100, Honey 400, Cinema 250, Arcade 800, Disco 76, Summer 85, Party 99, Digi 03, Noir 3200, Sepia 1920, Dream 200, Infra 720, Vapor 88…\n\n為膠片愛好者打造\n• 真實顆粒、光暈、分離色調和暗角\n• 漏光、灰塵、柔光和拍立得邊框\n• 拍攝前實時預覽每一款膠片\n• 三種日期格式的橙色日期印記\n• 定時器、閃光燈和前置攝像頭\n• 隨時重新編輯照片：更換膠片，調整顆粒、光暈、色溫、褪色和暗角\n• 照片直接儲存到相簿\n\n一次付費\n一次性購買。無訂閱，無廣告，無需賬號。\n\n隱私\n照片在你的手機上衝洗，絕不會被上傳。"
+  },
+  "ja": {
+   "name": "Sunleak: レトロフィルムカメラ",
+   "text": "Sunleak はポケットに入るフィルムカメラ。本物のフィルム粒子、温かいハレーションのにじみ、おなじみのオレンジの日付で一枚一枚を現像し、毎日の瞬間を使い捨てカメラで撮ったような写真に仕上げます。\n\n36種類のフィルム\n• Golden 200：温かく晴れやかな日常フィルム\n• Neon 800：光のまわりに赤いにじみが出る夜用フィルム\n• Mono 400：クラシックなモノクロ\n• Vivid 100：鮮やかなリバーサルフィルムの色\n• Faded 160：やわらかく色あせた思い出\n• Sunset 100：一日中ゴールデンアワー\n• … ほか30種: Peach 160, Coastal 100, Honey 400, Cinema 250, Arcade 800, Disco 76, Summer 85, Party 99, Digi 03, Noir 3200, Sepia 1920, Dream 200, Infra 720, Vapor 88…\n\nフィルム好きのために\n• 本物の粒子、ハレーション、スプリットトーン、周辺減光\n• 光漏れ、ほこり、やわらかな光、インスタント写真のフレーム\n• 撮る前にすべてのフィルムをライブで確認\n• 3種類の表示形式から選べるオレンジの日付\n• セルフタイマー、フラッシュ、インカメラ\n• 撮った写真はあとから再編集：フィルムを変えて、粒子・にじみ・色温度・フェード・周辺減光を調整\n• 写真はそのままギャラリーに保存\n\n買い切り\n一度の購入だけ。サブスクなし、広告なし、アカウント不要。\n\nプライバシー\n写真はスマホの中で現像され、アップロードされることはありません。"
+  },
+  "ko": {
+   "name": "Sunleak: 레트로 필름 카메라",
+   "text": "Sunleak은 주머니 속 필름 카메라입니다. 모든 사진을 진짜 필름 그레인, 따뜻한 헐레이션 빛 번짐, 클래식한 주황색 날짜로 현상해 일상의 순간을 일회용 카메라로 찍은 것처럼 만들어 줍니다.\n\n36가지 필름\n• Golden 200: 따뜻하고 화사한 일상 필름\n• Neon 800: 불빛 주위에 붉은 빛 번짐이 생기는 야간 필름\n• Mono 400: 클래식 흑백\n• Vivid 100: 진한 슬라이드 필름 색감\n• Faded 160: 부드럽고 바랜 추억\n• Sunset 100: 하루 종일 골든아워\n• … 외 30종: Peach 160, Coastal 100, Honey 400, Cinema 250, Arcade 800, Disco 76, Summer 85, Party 99, Digi 03, Noir 3200, Sepia 1920, Dream 200, Infra 720, Vapor 88…\n\n필름 애호가를 위해\n• 진짜 그레인, 헐레이션, 스플릿 토닝, 비네팅\n• 빛샘, 먼지, 부드러운 빛, 즉석 사진 프레임\n• 찍기 전에 모든 필름을 실시간으로 확인\n• 세 가지 형식의 주황색 날짜\n• 타이머, 플래시, 전면 카메라\n• 찍은 사진을 다시 편집: 필름을 바꾸고 그레인, 빛 번짐, 색온도, 페이드, 비네팅 조절\n• 사진은 바로 갤러리에 저장\n\n한 번 구매\n일회성 구매. 구독 없음, 광고 없음, 계정 없음.\n\n개인정보 보호\n사진은 휴대폰에서 현상되며 절대 업로드되지 않습니다."
+  }
+ }
+}

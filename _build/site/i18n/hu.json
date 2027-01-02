@@ -68,13 +68,13 @@
    "kind": "AR-rajzolás",
    "tag": "Másolj át bármilyen fotót papírra a telefonod kamerájával.",
    "price": "Ingyenesen letölthető. Pro: heti 2,99 € 3 ingyenes nap után, vagy évi 11,99 €.",
-   "plat": "Android."
+   "plat": "Android. iPhone-ra hamarosan."
   },
   "sunleak": {
    "kind": "Filmes fényképezőgép",
    "tag": "Filmes fényképezőgép a zsebedben: szemcse, ragyogás és a narancssárga dátumbélyeg.",
    "price": "Egyszeri 4,49 €.",
-   "plat": "Android."
+   "plat": "Android. iPhone-ra hamarosan."
   },
   "glowcut": {
    "kind": "Videószerkesztő",
@@ -86,19 +86,19 @@
    "kind": "Hangoló és metronóm",
    "tag": "Hangold be a hangszered másodpercek alatt, és tartsd az ütemet.",
    "price": "Egyszeri 2,39 €.",
-   "plat": "Android."
+   "plat": "Android · Windows · Linux. iPhone-ra hamarosan."
   },
   "tidyroll": {
    "kind": "Fotótisztító",
    "tag": "Húzd jobbra, hogy megtartsd, balra, hogy töröld. Percek alatt rendet raksz a galériában.",
    "price": "Ingyenesen letölthető. Pro: heti 2,09 € 3 ingyenes nap után, vagy évi 29,99 €.",
-   "plat": "Android."
+   "plat": "Android · Windows · Linux. iPhone-ra hamarosan."
   },
   "recallo": {
    "kind": "Szókártyák",
    "tag": "Tanulókártyák időzített ismétléssel. Napi tíz perc, és örökre megmarad.",
    "price": "Egyszeri 8,99 €.",
-   "plat": "Android."
+   "plat": "Android · Windows · Linux. iPhone-ra hamarosan."
   }
  },
  "page": {
@@ -118,7 +118,14 @@
   "terms": "Felhasználási feltételek",
   "help_h": "Segítség kell?",
   "help_p": "Írj nekünk, és mondd meg, milyen eszközt használsz.",
-  "more_h": "További alkalmazások a Lewe Techtől"
+  "more_h": "További alkalmazások a Lewe Techtől",
+  "dl_h": "Letöltés számítógépre",
+  "dl_free": "A Windows- és a Linux-verzió ingyenes, és minden funkciót tartalmaz.",
+  "get_apple": "Letöltés az App Store-ból",
+  "win_sub": "Windows 10 és 11 · 64 bites telepítő",
+  "linux_sub": "Bármely disztribúció (.tar.gz) · Ubuntu, Debian, Mint (.deb)",
+  "win_note": "A Windows kiírhatja: „A Windows megvédte a számítógépet”, mert a {app} új. Válaszd a További információ, majd a Futtatás mindenképp lehetőséget.",
+  "linux_note": "Linux: csomagold ki a .tar.gz-t és futtasd az install.sh-t, vagy nyisd meg a .deb-et a szoftvertelepítőben."
  },
  "pages": {
   "inkbeam": {
@@ -162,7 +169,7 @@
     "Hangolások gitárra, basszusgitárra, ukulelére, hegedűre, brácsára, csellóra és bendzsóra",
     "Metronóm hangsúlyokkal, osztásokkal és koppintásos tempóval",
     "Hanggenerátor minden hangra",
-    "A4 430 és 450 Hz között, transzponáló hangszerek, Dó-Ré-Mi nevek",
+    "A4 415 és 446 Hz között, transzponáló hangszerek, Dó-Ré-Mi nevek",
     "Offline is működik"
    ]
   },

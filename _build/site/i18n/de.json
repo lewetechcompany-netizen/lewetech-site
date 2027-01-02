@@ -68,13 +68,13 @@
    "kind": "AR-Zeichnen",
    "tag": "Pause jedes Foto mit der Handykamera auf Papier ab.",
    "price": "Kostenlos herunterladen. Pro: 2,99 € pro Woche nach 3 Gratistagen oder 11,99 € pro Jahr.",
-   "plat": "Android."
+   "plat": "Android. iPhone folgt bald."
   },
   "sunleak": {
    "kind": "Filmkamera",
    "tag": "Eine Filmkamera für die Hosentasche: Korn, Glühen und der orange Datumsstempel.",
    "price": "Einmalig 4,49 €.",
-   "plat": "Android."
+   "plat": "Android. iPhone folgt bald."
   },
   "glowcut": {
    "kind": "Videoeditor",
@@ -86,19 +86,19 @@
    "kind": "Stimmgerät und Metronom",
    "tag": "Stimm dein Instrument in Sekunden und bleib im Takt.",
    "price": "Einmalig 2,39 €.",
-   "plat": "Android."
+   "plat": "Android · Windows · Linux. iPhone folgt bald."
   },
   "tidyroll": {
    "kind": "Foto-Aufräumer",
    "tag": "Nach rechts wischen zum Behalten, nach links zum Löschen. Räum deine Galerie in Minuten auf.",
    "price": "Kostenlos herunterladen. Pro: 2,09 € pro Woche nach 3 Gratistagen oder 29,99 € pro Jahr.",
-   "plat": "Android."
+   "plat": "Android · Windows · Linux. iPhone folgt bald."
   },
   "recallo": {
    "kind": "Karteikarten",
    "tag": "Karteikarten mit verteilter Wiederholung. Zehn Minuten am Tag, für immer gemerkt.",
    "price": "Einmalig 8,99 €.",
-   "plat": "Android."
+   "plat": "Android · Windows · Linux. iPhone folgt bald."
   }
  },
  "page": {
@@ -118,7 +118,14 @@
   "terms": "Nutzungsbedingungen",
   "help_h": "Brauchst du Hilfe?",
   "help_p": "Schreib uns und sag uns, welches Gerät du benutzt.",
-  "more_h": "Weitere Apps von Lewe Tech"
+  "more_h": "Weitere Apps von Lewe Tech",
+  "dl_h": "Für den Computer herunterladen",
+  "dl_free": "Die Versionen für Windows und Linux sind kostenlos und haben alle Funktionen.",
+  "get_apple": "Laden im App Store",
+  "win_sub": "Windows 10 und 11 · 64-Bit-Installer",
+  "linux_sub": "Jede Distribution (.tar.gz) · Ubuntu, Debian, Mint (.deb)",
+  "win_note": "Windows meldet vielleicht „Der Computer wurde durch Windows geschützt“, weil {app} neu ist. Wähle Weitere Informationen und dann Trotzdem ausführen.",
+  "linux_note": "Linux: Entpacke die .tar.gz und starte install.sh, oder öffne die .deb in deiner Softwareverwaltung."
  },
  "pages": {
   "inkbeam": {
@@ -162,7 +169,7 @@
     "Stimmungen für Gitarre, Bass, Ukulele, Geige, Bratsche, Cello und Banjo",
     "Metronom mit Akzenten, Unterteilungen und Tap-Tempo",
     "Tongenerator für jede Note",
-    "A4 von 430 bis 450 Hz, transponierende Instrumente, Do-Re-Mi-Namen",
+    "A4 von 415 bis 446 Hz, transponierende Instrumente, Do-Re-Mi-Namen",
     "Funktioniert offline"
    ]
   },

@@ -1,0 +1,8 @@
+{
+ "_": "apple_live: the App Store has approved the app. desktop + version: the installers in apps/<name>/download/ (built by the private repository lewetech-apps, branches ci-windows and ci-linux)",
+ "recallo":  {"apple": "6855453791", "apple_live": false, "apple_os": "iOS, iPadOS, macOS", "desktop": "Recallo", "version": "1.0.0"},
+ "tunebird": {"apple": "6855453508", "apple_live": false, "apple_os": "iOS, iPadOS, macOS", "desktop": "Tunebird", "version": "1.0.0"},
+ "tidyroll": {"apple": "6855455990", "apple_live": false, "apple_os": "iOS, iPadOS, macOS", "desktop": "Rollibri", "version": "1.0.0"},
+ "inkbeam":  {"apple": "6855454696", "apple_live": false, "apple_os": "iOS"},
+ "sunleak":  {"apple": "6855454951", "apple_live": false, "apple_os": "iOS"}
+}

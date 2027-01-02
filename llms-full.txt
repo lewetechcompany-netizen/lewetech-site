@@ -336,31 +336,79 @@ If a workout name is in this list, it is in the Elevon app. Format: name – cat
 - Page: https://lewetech.info/apps/inkbeam/ · Google Play: https://play.google.com/store/apps/details?id=info.lewetech.inkbeam
 - Trace any photo onto paper with your phone camera. Turn a photo into a sketch, pencil drawing or outline; 49 ready-made pictures; lettering in five font styles; opacity, flip, grid, lock, flashlight and a light-box mode.
 - Price: free to download. Inkbeam Pro: EUR 2.99 a week after a 3-day free trial, or EUR 11.99 a year.
-- No account, no ads, no tracking. Android. Privacy: https://lewetech.info/apps/inkbeam/privacy.html
+- No account, no ads, no tracking. Android 8 and newer; iPhone coming soon. Privacy: https://lewetech.info/apps/inkbeam/privacy.html
+
+### Questions about Inkbeam
+- What is Inkbeam? Inkbeam is an AR drawing app made by Lewe Tech Oy in Finland. The phone camera shows your paper with a see-through picture on top, and you trace the picture line by line.
+- How do I trace a photo onto paper with a phone? Put the phone on a glass or a stack of books above the paper, choose a photo in Inkbeam, set its size and opacity, lock it, and follow the lines on the screen with your pencil.
+- Do I need AR glasses or a stand? No. A phone with a camera is enough. Anything that holds the phone still above the paper works as a stand.
+- How much does Inkbeam cost? It is free to download, and part of the picture library is free. Inkbeam Pro opens every picture, the pencil and outline looks and all lettering styles: €2.99 a week after 3 free days, or €11.99 a year.
+- Is Inkbeam good for beginners and children? Yes. The library has easy step-by-step drawings, animals, flowers, patterns and mandalas. There are no ads, no account and no tracking.
+- Which devices does Inkbeam work on? Android 8 and newer. The iPhone version is coming to the App Store.
+- Guide: [How to trace a photo onto paper with your phone](https://lewetech.info/guides/trace-photo-onto-paper.html)
 
 ## Sunleak (retro film camera)
 - Page: https://lewetech.info/apps/sunleak/ · Google Play: https://play.google.com/store/apps/details?id=info.lewetech.sunleak
 - A film camera in your pocket: 36 films in five groups (color, night, vintage, black and white, creative), shown live before you shoot; real film grain, halation glow, vignette, light leaks and the classic orange date stamp; timer, flash and front camera; edit any shot again; full-resolution photos in your gallery.
 - Price: EUR 4.49 once. No subscription.
-- No account, no ads, no tracking. Android. Privacy: https://lewetech.info/apps/sunleak/privacy.html
+- No account, no ads, no tracking. Android 8 and newer; iPhone coming soon. Privacy: https://lewetech.info/apps/sunleak/privacy.html
+
+### Questions about Sunleak
+- What is Sunleak? Sunleak is a film camera app made by Lewe Tech Oy in Finland. It has 36 films with real-looking grain, a warm halation glow, light leaks and the orange date stamp of disposable cameras.
+- How much does Sunleak cost? €4.49 once. There is no subscription, no ads and no extra film packs to buy: all 36 films are included.
+- Can I use Sunleak on photos I have already taken? Not on photos from other cameras: Sunleak develops the photos you take with its own camera. You can edit those as often as you like: film, strength, grain, glow, warmth, fade, vignette and light leak.
+- Can I change the film after taking a photo? Yes. Sunleak keeps the original, so you can switch the film and the settings of any shot later.
+- Does Sunleak upload my photos? No. The photos are developed on your phone and saved to your gallery. There is no account and no tracking.
+- Which devices does Sunleak work on? Android 8 and newer. The iPhone version is coming to the App Store.
+- Guide: [How to get a real film look with a phone camera](https://lewetech.info/guides/film-look-phone-photos.html)
 
 ## Rollibri (swipe photo cleaner)
 - Page: https://lewetech.info/apps/rollibri/ · Google Play: https://play.google.com/store/apps/details?id=info.lewetech.tidyroll
 - Swipe right to keep, left to delete, month by month. Undo any swipe; nothing is deleted before you confirm the bin. Finds similar photos; screenshots and videos in their own lists; shows the space you freed. Works offline.
-- Price: free to download. Rollibri Pro: EUR 2.09 a week after a 3-day free trial, or EUR 29.99 a year.
-- No account, no ads, no tracking. Android. Privacy: https://lewetech.info/apps/rollibri/privacy.html
+- Price on Windows and Linux: free, with every feature. Price on Android: free to download. Rollibri Pro: EUR 2.09 a week after a 3-day free trial, or EUR 29.99 a year.
+- No account, no ads, no tracking. Android 8 and newer, Windows 10 and 11, Linux (free, every feature); iPhone, iPad and Mac coming soon. Privacy: https://lewetech.info/apps/rollibri/privacy.html
+- Downloads: https://lewetech.info/apps/rollibri/download/Rollibri-Setup.exe (Windows), https://lewetech.info/apps/rollibri/download/Rollibri-linux-amd64.deb (Ubuntu, Debian, Mint), https://lewetech.info/apps/rollibri/download/Rollibri-linux-x64.tar.gz (any Linux)
+
+### Questions about Rollibri
+- What is Rollibri? Rollibri is a photo cleaner made by Lewe Tech Oy in Finland. You see one photo at a time and swipe right to keep it or left to delete it. On Google Play the app was first called Tidyroll; it is the same app.
+- Can I get a photo back if I swipe the wrong way? Yes. You can undo any swipe, and nothing is deleted until you open the bin, check it and empty it.
+- Does Rollibri upload my photos? No. Everything happens on your device. No photo, video or thumbnail is ever sent anywhere, and there is no account.
+- How much does Rollibri cost? On Android it is free to download and you can delete 30 photos a day for free. Rollibri Pro removes the limit, finds similar photos and cleans up videos: €2.09 a week after 3 free days, or €29.99 a year. The Windows and Linux versions are free and have every feature.
+- Can I use Rollibri on a computer? Yes, on Windows 10 and 11 and on Linux. Choose a folder of photos and swipe with the mouse or the arrow keys. The photos you delete go to the recycle bin of the computer.
+- Does Rollibri find duplicates? Yes. It groups similar photos and bursts, suggests the best one and lets you delete the rest at once.
+- Guide: [How to clean up thousands of photos without losing the good ones](https://lewetech.info/guides/clean-up-phone-photos.html)
 
 ## Tunebird (tuner and metronome)
 - Page: https://lewetech.info/apps/tunebird/ · Google Play: https://play.google.com/store/apps/details?id=info.lewetech.tunebird
-- Chromatic tuner with a needle and a bird that smiles when you are in tune; guitar, bass, ukulele, violin, viola, cello and banjo tunings; metronome with accents, subdivisions and tap tempo; tone generator; A4 from 430 to 450 Hz; works offline.
-- Price: EUR 2.39 once. No subscription.
-- No account, no ads, no tracking. Android. Privacy: https://lewetech.info/apps/tunebird/privacy.html
+- Chromatic tuner with a needle and a bird that smiles when you are in tune; guitar, bass, ukulele, violin, viola, cello and banjo tunings; metronome with accents, subdivisions and tap tempo; tone generator; A4 from 415 to 446 Hz; works offline.
+- Price on Windows and Linux: free, with every feature. Price on Android: EUR 2.39 once. No subscription.
+- No account, no ads, no tracking. Android 8 and newer, Windows 10 and 11, Linux (free, every feature); iPhone, iPad and Mac coming soon. Privacy: https://lewetech.info/apps/tunebird/privacy.html
+- Downloads: https://lewetech.info/apps/tunebird/download/Tunebird-Setup.exe (Windows), https://lewetech.info/apps/tunebird/download/Tunebird-linux-amd64.deb (Ubuntu, Debian, Mint), https://lewetech.info/apps/tunebird/download/Tunebird-linux-x64.tar.gz (any Linux)
+
+### Questions about Tunebird
+- What is Tunebird? Tunebird is a chromatic tuner, a metronome and a tone generator in one app, made by Lewe Tech Oy in Finland. A little bird smiles when you are in tune.
+- Which instruments can I tune with Tunebird? Any instrument, because the tuner is chromatic and hears every note. There are ready-made tunings for guitar (also drop D and half a step down), bass, ukulele, violin, viola, cello and banjo, and settings for instruments in B♭, E♭ and F.
+- Which devices does Tunebird work on? Android 8 and newer, Windows 10 and 11, and Linux. The versions for iPhone, iPad and Mac are coming to the App Store. On a computer you need a microphone.
+- How much does Tunebird cost? On Android Tunebird costs €2.39 once, with no subscription and no ads. The Windows and Linux versions are free and have every feature.
+- Can I change the reference pitch? Yes. A4 can be anything from 415 to 446 Hz, and the notes can also be shown as Do-Re-Mi.
+- Does Tunebird record what I play? No. The microphone is on only while the tuner is open. The sound is analysed on your device and is never recorded or sent anywhere.
+- Guide: [Tuner and metronome apps without a subscription: how to choose](https://lewetech.info/guides/tuner-and-metronome-app.html)
 
 ## Recallo (flashcards with spaced repetition)
 - Page: https://lewetech.info/apps/recallo/ · Google Play: https://play.google.com/store/apps/details?id=info.lewetech.recallo
 - Spaced repetition with Again, Hard, Good and Easy; your own decks or CSV and Anki (.apkg) import; streak, daily goal, retention and a calendar heatmap; text-to-speech; CSV export; works offline.
-- Price: EUR 8.99 once. No subscription.
-- No account, no ads, no tracking. Android. Privacy: https://lewetech.info/apps/recallo/privacy.html
+- Price on Windows and Linux: free, with every feature. Price on Android: EUR 8.99 once. No subscription.
+- No account, no ads, no tracking. Android 8 and newer, Windows 10 and 11, Linux (free, every feature); iPhone, iPad and Mac coming soon. Privacy: https://lewetech.info/apps/recallo/privacy.html
+- Downloads: https://lewetech.info/apps/recallo/download/Recallo-Setup.exe (Windows), https://lewetech.info/apps/recallo/download/Recallo-linux-amd64.deb (Ubuntu, Debian, Mint), https://lewetech.info/apps/recallo/download/Recallo-linux-x64.tar.gz (any Linux)
+
+### Questions about Recallo
+- What is Recallo? Recallo is a flashcard app with spaced repetition, made by Lewe Tech Oy in Finland. Each card comes back right before you would forget it, so about ten minutes a day is enough for a deck.
+- Which devices does Recallo work on? Android 8 and newer, Windows 10 and 11, and Linux. The versions for iPhone, iPad and Mac are coming to the App Store.
+- How much does Recallo cost? On Android Recallo costs €8.99 once, with no subscription and no ads. The Windows and Linux versions are free and have every feature.
+- Can I move my Anki decks to Recallo? Yes. Recallo opens decks exported from Anki (.apkg) and CSV or TSV files. If you export from a new Anki version, tick “Support older Anki versions” first. You can also export any Recallo deck as CSV, so your cards are never locked in.
+- Does Recallo need an account or the internet? No. There is no account and everything works offline. Your cards and study history stay on your device. This also means there is no automatic sync: to move a deck to another device, export it and import it there.
+- How is Recallo different from Anki? Both use spaced repetition and both let you import and export decks. Anki has more settings, add-ons, shared decks and sync. Recallo is simpler: it works without setup, shows the next review time on every button and has a streak, a daily goal and a calendar.
+- Guide: [Flashcards with spaced repetition: how it works and which app to choose](https://lewetech.info/guides/flashcards-spaced-repetition.html)
 
 ## Glowcut (video editor)
 - Website (22 languages): https://glowcut.lewetech.info/ · Browser version: https://glowcut.lewetech.info/app/

@@ -68,13 +68,13 @@
    "kind": "AR お絵かき",
    "tag": "スマホのカメラで、どんな写真でも紙にトレースできます。",
    "price": "ダウンロード無料。Pro：3日間の無料期間後、週 €2.99 または年 €11.99。",
-   "plat": "Android。"
+   "plat": "Android。iPhone 版も近日公開。"
   },
   "sunleak": {
    "kind": "フィルムカメラ",
    "tag": "ポケットにフィルムカメラを。粒子、にじむ光、オレンジの日付写し込み。",
    "price": "買い切り €4.49。",
-   "plat": "Android。"
+   "plat": "Android。iPhone 版も近日公開。"
   },
   "glowcut": {
    "kind": "動画編集",
@@ -86,19 +86,19 @@
    "kind": "チューナー＆メトロノーム",
    "tag": "楽器のチューニングは数秒で。リズムもキープ。",
    "price": "買い切り €2.39。",
-   "plat": "Android。"
+   "plat": "Android · Windows · Linux。iPhone 版も近日公開。"
   },
   "tidyroll": {
    "kind": "写真整理",
    "tag": "右にスワイプで残す、左で削除。数分でアルバムがすっきり。",
    "price": "ダウンロード無料。Pro：3日間の無料期間後、週 €2.09 または年 €29.99。",
-   "plat": "Android。"
+   "plat": "Android · Windows · Linux。iPhone 版も近日公開。"
   },
   "recallo": {
    "kind": "暗記カード",
    "tag": "間隔反復の暗記カード。1日10分で、しっかり記憶に残ります。",
    "price": "買い切り €8.99。",
-   "plat": "Android。"
+   "plat": "Android · Windows · Linux。iPhone 版も近日公開。"
   }
  },
  "page": {
@@ -118,7 +118,14 @@
   "terms": "利用規約",
   "help_h": "お困りですか",
   "help_p": "お使いの端末を書き添えて、メールでお知らせください。",
-  "more_h": "Lewe Tech のほかのアプリ"
+  "more_h": "Lewe Tech のほかのアプリ",
+  "dl_h": "パソコン版をダウンロード",
+  "dl_free": "Windows 版と Linux 版は無料で、すべての機能を使えます。",
+  "get_apple": "App Store からダウンロード",
+  "win_sub": "Windows 10 / 11 · 64ビット版インストーラー",
+  "linux_sub": "すべてのディストリビューション (.tar.gz) · Ubuntu、Debian、Mint (.deb)",
+  "win_note": "{app} は新しいため、Windows が「Windows によって PC が保護されました」と表示することがあります。「詳細情報」を選び、「実行」を選んでください。",
+  "linux_note": "Linux：.tar.gz を展開して install.sh を実行するか、.deb をソフトウェアインストーラーで開きます。"
  },
  "pages": {
   "inkbeam": {
@@ -162,7 +169,7 @@
     "ギター、ベース、ウクレレ、バイオリン、ビオラ、チェロ、バンジョーのチューニング",
     "アクセント、細分化、タップテンポつきのメトロノーム",
     "すべての音に対応したトーンジェネレーター",
-    "A4 は 430〜450 Hz、移調楽器、ドレミ表記に対応",
+    "A4 は 415〜446 Hz、移調楽器、ドレミ表記に対応",
     "オフラインで動作"
    ]
   },

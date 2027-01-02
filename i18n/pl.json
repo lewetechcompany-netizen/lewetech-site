@@ -68,13 +68,13 @@
    "kind": "Rysowanie w AR",
    "tag": "Odrysuj dowolne zdjęcie na papierze aparatem telefonu.",
    "price": "Pobieranie za darmo. Pro: 2,99 € tygodniowo po 3 darmowych dniach lub 11,99 € rocznie.",
-   "plat": "Android."
+   "plat": "Android. Wersja na iPhone’a wkrótce."
   },
   "sunleak": {
    "kind": "Aparat analogowy",
    "tag": "Aparat na kliszę w kieszeni: ziarno, poświata i pomarańczowa data.",
    "price": "4,49 € jednorazowo.",
-   "plat": "Android."
+   "plat": "Android. Wersja na iPhone’a wkrótce."
   },
   "glowcut": {
    "kind": "Edytor wideo",
@@ -86,19 +86,19 @@
    "kind": "Stroik i metronom",
    "tag": "Nastrój instrument w kilka sekund i trzymaj rytm.",
    "price": "2,39 € jednorazowo.",
-   "plat": "Android."
+   "plat": "Android · Windows · Linux. Wersja na iPhone’a wkrótce."
   },
   "tidyroll": {
    "kind": "Porządki w zdjęciach",
    "tag": "Przesuń w prawo, aby zachować, w lewo, aby usunąć. Uporządkuj galerię w kilka minut.",
    "price": "Pobieranie za darmo. Pro: 2,09 € tygodniowo po 3 darmowych dniach lub 29,99 € rocznie.",
-   "plat": "Android."
+   "plat": "Android · Windows · Linux. Wersja na iPhone’a wkrótce."
   },
   "recallo": {
    "kind": "Fiszki",
    "tag": "Fiszki z powtórkami w odstępach. Dziesięć minut dziennie i zapamiętane na dobre.",
    "price": "8,99 € jednorazowo.",
-   "plat": "Android."
+   "plat": "Android · Windows · Linux. Wersja na iPhone’a wkrótce."
   }
  },
  "page": {
@@ -118,7 +118,14 @@
   "terms": "Warunki korzystania",
   "help_h": "Potrzebujesz pomocy?",
   "help_p": "Napisz do nas i podaj, z jakiego urządzenia korzystasz.",
-  "more_h": "Więcej aplikacji od Lewe Tech"
+  "more_h": "Więcej aplikacji od Lewe Tech",
+  "dl_h": "Pobierz na komputer",
+  "dl_free": "Wersje na Windows i Linux są bezpłatne i mają wszystkie funkcje.",
+  "get_apple": "Pobierz w App Store",
+  "win_sub": "Windows 10 i 11 · instalator 64-bitowy",
+  "linux_sub": "Każda dystrybucja (.tar.gz) · Ubuntu, Debian, Mint (.deb)",
+  "win_note": "Windows może pokazać „System Windows ochronił ten komputer”, bo {app} jest nowy. Wybierz Więcej informacji, a potem Uruchom mimo to.",
+  "linux_note": "Linux: rozpakuj .tar.gz i uruchom install.sh albo otwórz .deb w instalatorze oprogramowania."
  },
  "pages": {
   "inkbeam": {
@@ -162,7 +169,7 @@
     "Stroje gitary, basu, ukulele, skrzypiec, altówki, wiolonczeli i banjo",
     "Metronom z akcentami, podziałami i wybijaniem tempa",
     "Generator dźwięku dla każdej nuty",
-    "A4 od 430 do 450 Hz, instrumenty transponujące, nazwy Do-Re-Mi",
+    "A4 od 415 do 446 Hz, instrumenty transponujące, nazwy Do-Re-Mi",
     "Działa offline"
    ]
   },

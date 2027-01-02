@@ -68,13 +68,13 @@
    "kind": "Menggambar AR",
    "tag": "Jiplak foto apa pun ke kertas dengan kamera ponsel.",
    "price": "Gratis diunduh. Pro: €2,99 per minggu setelah 3 hari gratis, atau €11,99 per tahun.",
-   "plat": "Android."
+   "plat": "Android. iPhone segera hadir."
   },
   "sunleak": {
    "kind": "Kamera film",
    "tag": "Kamera film di saku: butiran, pendar, dan cap tanggal oranye.",
    "price": "€4,49 sekali bayar.",
-   "plat": "Android."
+   "plat": "Android. iPhone segera hadir."
   },
   "glowcut": {
    "kind": "Editor video",
@@ -86,19 +86,19 @@
    "kind": "Tuner dan metronom",
    "tag": "Setem alat musikmu dalam hitungan detik dan jaga tempo.",
    "price": "€2,39 sekali bayar.",
-   "plat": "Android."
+   "plat": "Android · Windows · Linux. iPhone segera hadir."
   },
   "tidyroll": {
    "kind": "Pembersih foto",
    "tag": "Geser ke kanan untuk simpan, ke kiri untuk hapus. Rapikan galeri dalam hitungan menit.",
    "price": "Gratis diunduh. Pro: €2,09 per minggu setelah 3 hari gratis, atau €29,99 per tahun.",
-   "plat": "Android."
+   "plat": "Android · Windows · Linux. iPhone segera hadir."
   },
   "recallo": {
    "kind": "Kartu hafalan",
    "tag": "Kartu hafalan dengan pengulangan berjeda. Sepuluh menit sehari, ingat selamanya.",
    "price": "€8,99 sekali bayar.",
-   "plat": "Android."
+   "plat": "Android · Windows · Linux. iPhone segera hadir."
   }
  },
  "page": {
@@ -118,7 +118,14 @@
   "terms": "Ketentuan penggunaan",
   "help_h": "Butuh bantuan?",
   "help_p": "Tulis kepada kami dan sebutkan perangkat yang kamu pakai.",
-  "more_h": "Aplikasi lain dari Lewe Tech"
+  "more_h": "Aplikasi lain dari Lewe Tech",
+  "dl_h": "Unduh untuk komputer",
+  "dl_free": "Versi Windows dan Linux gratis dan memiliki semua fitur.",
+  "get_apple": "Unduh di App Store",
+  "win_sub": "Windows 10 dan 11 · penginstal 64-bit",
+  "linux_sub": "Distro apa pun (.tar.gz) · Ubuntu, Debian, Mint (.deb)",
+  "win_note": "Windows mungkin menampilkan “Windows melindungi PC Anda” karena {app} masih baru. Pilih Info selengkapnya, lalu Tetap jalankan.",
+  "linux_note": "Linux: ekstrak .tar.gz lalu jalankan install.sh, atau buka .deb di penginstal perangkat lunak."
  },
  "pages": {
   "inkbeam": {
@@ -162,7 +169,7 @@
     "Setelan gitar, bas, ukulele, biola, viola, selo, dan banjo",
     "Metronom dengan aksen, subdivisi, dan tap tempo",
     "Generator nada untuk setiap not",
-    "A4 dari 430 sampai 450 Hz, alat musik transposisi, nama Do-Re-Mi",
+    "A4 dari 415 sampai 446 Hz, alat musik transposisi, nama Do-Re-Mi",
     "Berjalan offline"
    ]
   },

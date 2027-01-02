@@ -68,13 +68,13 @@
    "kind": "AR drawing",
    "tag": "Trace any photo onto paper with your phone camera.",
    "price": "Free to download. Pro: €2.99 a week after 3 free days, or €11.99 a year.",
-   "plat": "Android."
+   "plat": "Android. iPhone coming soon."
   },
   "sunleak": {
    "kind": "Film camera",
    "tag": "A film camera in your pocket: grain, glow and the orange date stamp.",
    "price": "€4.49 once.",
-   "plat": "Android."
+   "plat": "Android. iPhone coming soon."
   },
   "glowcut": {
    "kind": "Video editor",
@@ -86,19 +86,19 @@
    "kind": "Tuner and metronome",
    "tag": "Tune your instrument in seconds and keep the beat.",
    "price": "€2.39 once.",
-   "plat": "Android."
+   "plat": "Android · Windows · Linux. iPhone coming soon."
   },
   "tidyroll": {
    "kind": "Photo cleaner",
    "tag": "Swipe right to keep, left to delete. Clean your gallery in minutes.",
    "price": "Free to download. Pro: €2.09 a week after 3 free days, or €29.99 a year.",
-   "plat": "Android."
+   "plat": "Android · Windows · Linux. iPhone coming soon."
   },
   "recallo": {
    "kind": "Flashcards",
    "tag": "Flashcards with spaced repetition. Ten minutes a day, remembered for good.",
    "price": "€8.99 once.",
-   "plat": "Android."
+   "plat": "Android · Windows · Linux. iPhone coming soon."
   }
  },
  "page": {
@@ -118,7 +118,14 @@
   "terms": "Terms of use",
   "help_h": "Need help?",
   "help_p": "Write to us and tell us which device you use.",
-  "more_h": "More apps from Lewe Tech"
+  "more_h": "More apps from Lewe Tech",
+  "dl_h": "Download for your computer",
+  "dl_free": "The Windows and Linux versions are free and have every feature.",
+  "get_apple": "Download on the App Store",
+  "win_sub": "Windows 10 and 11 · 64-bit installer",
+  "linux_sub": "Any distro (.tar.gz) · Ubuntu, Debian, Mint (.deb)",
+  "win_note": "Windows may say “Windows protected your PC” because {app} is new. Choose More info, then Run anyway.",
+  "linux_note": "Linux: unpack the .tar.gz and run install.sh, or open the .deb in your software installer."
  },
  "pages": {
   "inkbeam": {
@@ -162,7 +169,7 @@
     "Guitar, bass, ukulele, violin, viola, cello and banjo tunings",
     "Metronome with accents, subdivisions and tap tempo",
     "Tone generator for every note",
-    "A4 from 430 to 450 Hz, transposing instruments, Do-Re-Mi names",
+    "A4 from 415 to 446 Hz, transposing instruments, Do-Re-Mi names",
     "Works offline"
    ]
   },

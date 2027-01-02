@@ -1,0 +1,3 @@
+7bfc61ce4f6e9c1842903e6493f952035263d2caa5583f66e8a0e7f8969cc3fc  Recallo-Setup.exe
+92028bf8f3e4abbe08d87ccd57f5b4d8dadcad37ec33436080576421fdea735b  Recallo-linux-amd64.deb
+c280c9485f97ec1e3185ae2c51de105be3c66851e20c1b1fa7fb9a2cee893a61  Recallo-linux-x64.tar.gz

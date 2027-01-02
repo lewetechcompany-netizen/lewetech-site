@@ -68,13 +68,13 @@
    "kind": "Dessin en réalité augmentée",
    "tag": "Décalquez n’importe quelle photo sur papier avec l’appareil photo de votre téléphone.",
    "price": "Téléchargement gratuit. Pro : 2,99 € par semaine après 3 jours gratuits, ou 11,99 € par an.",
-   "plat": "Android."
+   "plat": "Android. iPhone bientôt."
   },
   "sunleak": {
    "kind": "Appareil photo argentique",
    "tag": "Un appareil argentique dans la poche : grain, halo et la date orange incrustée.",
    "price": "4,49 € une seule fois.",
-   "plat": "Android."
+   "plat": "Android. iPhone bientôt."
   },
   "glowcut": {
    "kind": "Éditeur vidéo",
@@ -86,19 +86,19 @@
    "kind": "Accordeur et métronome",
    "tag": "Accordez votre instrument en quelques secondes et gardez le tempo.",
    "price": "2,39 € une seule fois.",
-   "plat": "Android."
+   "plat": "Android · Windows · Linux. iPhone bientôt."
   },
   "tidyroll": {
    "kind": "Nettoyeur de photos",
    "tag": "Glissez à droite pour garder, à gauche pour supprimer. Rangez votre galerie en quelques minutes.",
    "price": "Téléchargement gratuit. Pro : 2,09 € par semaine après 3 jours gratuits, ou 29,99 € par an.",
-   "plat": "Android."
+   "plat": "Android · Windows · Linux. iPhone bientôt."
   },
   "recallo": {
    "kind": "Cartes mémoire",
    "tag": "Des cartes mémoire avec répétition espacée. Dix minutes par jour, retenu pour de bon.",
    "price": "8,99 € une seule fois.",
-   "plat": "Android."
+   "plat": "Android · Windows · Linux. iPhone bientôt."
   }
  },
  "page": {
@@ -118,7 +118,14 @@
   "terms": "Conditions d’utilisation",
   "help_h": "Besoin d’aide ?",
   "help_p": "Écrivez-nous en précisant l’appareil que vous utilisez.",
-  "more_h": "Autres applis de Lewe Tech"
+  "more_h": "Autres applis de Lewe Tech",
+  "dl_h": "Télécharger sur ordinateur",
+  "dl_free": "Les versions Windows et Linux sont gratuites et complètes.",
+  "get_apple": "Télécharger dans l’App Store",
+  "win_sub": "Windows 10 et 11 · installateur 64 bits",
+  "linux_sub": "Toute distribution (.tar.gz) · Ubuntu, Debian, Mint (.deb)",
+  "win_note": "Windows peut afficher « Windows a protégé votre ordinateur » car {app} est nouveau. Choisissez Informations complémentaires, puis Exécuter quand même.",
+  "linux_note": "Linux : décompressez le .tar.gz et lancez install.sh, ou ouvrez le .deb dans votre installateur de logiciels."
  },
  "pages": {
   "inkbeam": {
@@ -162,7 +169,7 @@
     "Accordages pour guitare, basse, ukulélé, violon, alto, violoncelle et banjo",
     "Métronome avec accents, subdivisions et tempo au tapotement",
     "Générateur de son pour chaque note",
-    "La4 de 430 à 450 Hz, instruments transpositeurs, noms Do-Ré-Mi",
+    "La4 de 415 à 446 Hz, instruments transpositeurs, noms Do-Ré-Mi",
     "Fonctionne hors ligne"
    ]
   },

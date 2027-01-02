@@ -68,13 +68,13 @@
    "kind": "AR-joonistamine",
    "tag": "Jäljenda ükskõik milline foto telefoni kaameraga paberile.",
    "price": "Tasuta allalaadimine. Pro: 2,99 € nädalas pärast 3 tasuta päeva või 11,99 € aastas.",
-   "plat": "Android."
+   "plat": "Android. iPhone’i versioon tulekul."
   },
   "sunleak": {
    "kind": "Filmikaamera",
    "tag": "Filmikaamera taskus: teralisus, kuma ja oranž kuupäevatempel.",
    "price": "Ühekordselt 4,49 €.",
-   "plat": "Android."
+   "plat": "Android. iPhone’i versioon tulekul."
   },
   "glowcut": {
    "kind": "Videotöötlus",
@@ -86,19 +86,19 @@
    "kind": "Häälestaja ja metronoom",
    "tag": "Häälesta oma pill sekunditega ja püsi taktis.",
    "price": "Ühekordselt 2,39 €.",
-   "plat": "Android."
+   "plat": "Android · Windows · Linux. iPhone’i versioon tulekul."
   },
   "tidyroll": {
    "kind": "Fotode koristaja",
    "tag": "Libista paremale, et alles jätta, vasakule, et kustutada. Galerii on mõne minutiga korras.",
    "price": "Tasuta allalaadimine. Pro: 2,09 € nädalas pärast 3 tasuta päeva või 29,99 € aastas.",
-   "plat": "Android."
+   "plat": "Android · Windows · Linux. iPhone’i versioon tulekul."
   },
   "recallo": {
    "kind": "Mälukaardid",
    "tag": "Mälukaardid vahedega kordamisega. Kümme minutit päevas ja meeles igaveseks.",
    "price": "Ühekordselt 8,99 €.",
-   "plat": "Android."
+   "plat": "Android · Windows · Linux. iPhone’i versioon tulekul."
   }
  },
  "page": {
@@ -118,7 +118,14 @@
   "terms": "Kasutustingimused",
   "help_h": "Vajad abi?",
   "help_p": "Kirjuta meile ja ütle, millist seadet kasutad.",
-  "more_h": "Veel Lewe Techi rakendusi"
+  "more_h": "Veel Lewe Techi rakendusi",
+  "dl_h": "Laadi arvutisse",
+  "dl_free": "Windowsi ja Linuxi versioonid on tasuta ja neis on kõik funktsioonid.",
+  "get_apple": "Laadi alla App Store’ist",
+  "win_sub": "Windows 10 ja 11 · 64-bitine paigaldaja",
+  "linux_sub": "Iga distributsioon (.tar.gz) · Ubuntu, Debian, Mint (.deb)",
+  "win_note": "Windows võib öelda „Windows kaitses teie arvutit“, sest {app} on uus. Vali Lisateave ja siis Käivita ikkagi.",
+  "linux_note": "Linux: paki .tar.gz lahti ja käivita install.sh või ava .deb tarkvara paigaldajas."
  },
  "pages": {
   "inkbeam": {
@@ -162,7 +169,7 @@
     "Kitarri, basskitarri, ukulele, viiuli, vioola, tšello ja bandžo häälestused",
     "Metronoom rõhkude, jaotuste ja koputustempoga",
     "Toonigeneraator igale noodile",
-    "A4 430 kuni 450 Hz, transponeerivad pillid, Do-Re-Mi nimed",
+    "A4 415 kuni 446 Hz, transponeerivad pillid, Do-Re-Mi nimed",
     "Töötab võrguta"
    ]
   },

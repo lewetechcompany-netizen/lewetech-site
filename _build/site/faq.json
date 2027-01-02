@@ -1,0 +1,272 @@
+{
+ "recallo": {
+  "en": [
+   [
+    "What is Recallo?",
+    "Recallo is a flashcard app with spaced repetition, made by Lewe Tech Oy in Finland. Each card comes back right before you would forget it, so about ten minutes a day is enough for a deck."
+   ],
+   [
+    "Which devices does Recallo work on?",
+    "Android 8 and newer, Windows 10 and 11, and Linux. The versions for iPhone, iPad and Mac are coming to the App Store."
+   ],
+   [
+    "How much does Recallo cost?",
+    "On Android Recallo costs €8.99 once, with no subscription and no ads. The Windows and Linux versions are free and have every feature."
+   ],
+   [
+    "Can I move my Anki decks to Recallo?",
+    "Yes. Recallo opens decks exported from Anki (.apkg) and CSV or TSV files. If you export from a new Anki version, tick “Support older Anki versions” first. You can also export any Recallo deck as CSV, so your cards are never locked in."
+   ],
+   [
+    "Does Recallo need an account or the internet?",
+    "No. There is no account and everything works offline. Your cards and study history stay on your device. This also means there is no automatic sync: to move a deck to another device, export it and import it there."
+   ],
+   [
+    "How is Recallo different from Anki?",
+    "Both use spaced repetition and both let you import and export decks. Anki has more settings, add-ons, shared decks and sync. Recallo is simpler: it works without setup, shows the next review time on every button and has a streak, a daily goal and a calendar."
+   ]
+  ],
+  "fi": [
+   [
+    "Mikä Recallo on?",
+    "Recallo on muistikorttisovellus, joka käyttää jaksotettua kertausta. Sen on tehnyt suomalainen Lewe Tech Oy. Kortti palaa juuri ennen kuin unohtaisit sen, joten noin kymmenen minuuttia päivässä riittää."
+   ],
+   [
+    "Millä laitteilla Recallo toimii?",
+    "Android 8:lla ja uudemmilla, Windows 10:llä ja 11:llä sekä Linuxilla. iPhone-, iPad- ja Mac-versiot ovat tulossa App Storeen."
+   ],
+   [
+    "Paljonko Recallo maksaa?",
+    "Androidilla Recallo maksaa 8,99 € kertamaksuna, ilman tilausta ja mainoksia. Windows- ja Linux-versiot ovat ilmaisia, ja niissä on kaikki ominaisuudet."
+   ],
+   [
+    "Voinko siirtää Anki-pakkani Recalloon?",
+    "Voit. Recallo avaa Ankista vietyjä pakkoja (.apkg) sekä CSV- ja TSV-tiedostoja. Jos viet pakan uudesta Ankista, valitse ensin ”Support older Anki versions”. Voit myös viedä minkä tahansa Recallo-pakan CSV-tiedostona."
+   ],
+   [
+    "Tarvitseeko Recallo tilin tai nettiyhteyden?",
+    "Ei. Tiliä ei ole, ja kaikki toimii ilman nettiä. Kortit ja opiskeluhistoria pysyvät laitteellasi. Siksi automaattista synkronointia ei ole: pakan voi siirtää toiselle laitteelle viemällä ja tuomalla sen."
+   ],
+   [
+    "Miten Recallo eroaa Ankista?",
+    "Molemmat käyttävät jaksotettua kertausta, ja pakkoja voi tuoda ja viedä. Ankissa on enemmän asetuksia, lisäosia, jaettuja pakkoja ja synkronointi. Recallo on yksinkertaisempi: se toimii ilman säätämistä, ja seuraava kertausaika näkyy jokaisessa painikkeessa."
+   ]
+  ]
+ },
+ "tunebird": {
+  "en": [
+   [
+    "What is Tunebird?",
+    "Tunebird is a chromatic tuner, a metronome and a tone generator in one app, made by Lewe Tech Oy in Finland. A little bird smiles when you are in tune."
+   ],
+   [
+    "Which instruments can I tune with Tunebird?",
+    "Any instrument, because the tuner is chromatic and hears every note. There are ready-made tunings for guitar (also drop D and half a step down), bass, ukulele, violin, viola, cello and banjo, and settings for instruments in B♭, E♭ and F."
+   ],
+   [
+    "Which devices does Tunebird work on?",
+    "Android 8 and newer, Windows 10 and 11, and Linux. The versions for iPhone, iPad and Mac are coming to the App Store. On a computer you need a microphone."
+   ],
+   [
+    "How much does Tunebird cost?",
+    "On Android Tunebird costs €2.39 once, with no subscription and no ads. The Windows and Linux versions are free and have every feature."
+   ],
+   [
+    "Can I change the reference pitch?",
+    "Yes. A4 can be anything from 415 to 446 Hz, and the notes can also be shown as Do-Re-Mi."
+   ],
+   [
+    "Does Tunebird record what I play?",
+    "No. The microphone is on only while the tuner is open. The sound is analysed on your device and is never recorded or sent anywhere."
+   ]
+  ],
+  "fi": [
+   [
+    "Mikä Tunebird on?",
+    "Tunebird on kromaattinen viritin, metronomi ja sävelgeneraattori samassa sovelluksessa. Sen on tehnyt suomalainen Lewe Tech Oy. Pieni lintu hymyilee, kun soitin on vireessä."
+   ],
+   [
+    "Mitä soittimia Tunebirdillä voi virittää?",
+    "Mitä vain, koska viritin on kromaattinen ja kuulee jokaisen sävelen. Valmiit viritykset löytyvät kitaralle (myös drop D ja puoli askelta alas), bassolle, ukulelelle, viululle, alttoviululle, sellolle ja banjolle."
+   ],
+   [
+    "Millä laitteilla Tunebird toimii?",
+    "Android 8:lla ja uudemmilla, Windows 10:llä ja 11:llä sekä Linuxilla. iPhone-, iPad- ja Mac-versiot ovat tulossa App Storeen. Tietokoneessa pitää olla mikrofoni."
+   ],
+   [
+    "Paljonko Tunebird maksaa?",
+    "Androidilla Tunebird maksaa 2,39 € kertamaksuna, ilman tilausta ja mainoksia. Windows- ja Linux-versiot ovat ilmaisia, ja niissä on kaikki ominaisuudet."
+   ],
+   [
+    "Voiko viritystasoa muuttaa?",
+    "Voi. A4 voi olla mitä vain väliltä 415–446 Hz, ja sävelet voi näyttää myös muodossa do-re-mi."
+   ],
+   [
+    "Tallentaako Tunebird soittoani?",
+    "Ei. Mikrofoni on päällä vain, kun viritin on auki. Ääni analysoidaan laitteellasi, eikä sitä tallenneta tai lähetetä minnekään."
+   ]
+  ]
+ },
+ "tidyroll": {
+  "en": [
+   [
+    "What is Rollibri?",
+    "Rollibri is a photo cleaner made by Lewe Tech Oy in Finland. You see one photo at a time and swipe right to keep it or left to delete it. On Google Play the app was first called Tidyroll; it is the same app."
+   ],
+   [
+    "Can I get a photo back if I swipe the wrong way?",
+    "Yes. You can undo any swipe, and nothing is deleted until you open the bin, check it and empty it."
+   ],
+   [
+    "Does Rollibri upload my photos?",
+    "No. Everything happens on your device. No photo, video or thumbnail is ever sent anywhere, and there is no account."
+   ],
+   [
+    "How much does Rollibri cost?",
+    "On Android it is free to download and you can delete 30 photos a day for free. Rollibri Pro removes the limit, finds similar photos and cleans up videos: €2.09 a week after 3 free days, or €29.99 a year. The Windows and Linux versions are free and have every feature."
+   ],
+   [
+    "Can I use Rollibri on a computer?",
+    "Yes, on Windows 10 and 11 and on Linux. Choose a folder of photos and swipe with the mouse or the arrow keys. The photos you delete go to the recycle bin of the computer."
+   ],
+   [
+    "Does Rollibri find duplicates?",
+    "Yes. It groups similar photos and bursts, suggests the best one and lets you delete the rest at once."
+   ]
+  ],
+  "fi": [
+   [
+    "Mikä Rollibri on?",
+    "Rollibri on suomalaisen Lewe Tech Oy:n tekemä kuvien siivoussovellus. Näet yhden kuvan kerrallaan: pyyhkäise oikealle säilyttääksesi sen tai vasemmalle poistaaksesi sen. Google Playssa sovelluksen ensimmäinen nimi oli Tidyroll; kyse on samasta sovelluksesta."
+   ],
+   [
+    "Saanko kuvan takaisin, jos pyyhkäisen väärään suuntaan?",
+    "Saat. Jokaisen pyyhkäisyn voi perua, eikä mitään poisteta, ennen kuin avaat roskakorin, tarkistat sen ja tyhjennät sen."
+   ],
+   [
+    "Lähettääkö Rollibri kuviani jonnekin?",
+    "Ei. Kaikki tapahtuu laitteellasi. Yhtään kuvaa, videota tai pikkukuvaa ei lähetetä minnekään, eikä tiliä tarvita."
+   ],
+   [
+    "Paljonko Rollibri maksaa?",
+    "Androidilla lataus on ilmainen, ja voit poistaa 30 kuvaa päivässä ilmaiseksi. Rollibri Pro poistaa rajan, löytää samankaltaiset kuvat ja siivoaa videot: 2,09 € viikossa 3 ilmaisen päivän jälkeen tai 29,99 € vuodessa. Windows- ja Linux-versiot ovat ilmaisia, ja niissä on kaikki ominaisuudet."
+   ],
+   [
+    "Voiko Rollibria käyttää tietokoneella?",
+    "Voi, Windows 10:llä ja 11:llä sekä Linuxilla. Valitse kuvakansio ja pyyhkäise hiirellä tai nuolinäppäimillä. Poistetut kuvat menevät tietokoneen roskakoriin."
+   ],
+   [
+    "Löytääkö Rollibri kaksoiskappaleet?",
+    "Löytää. Se ryhmittelee samankaltaiset kuvat ja sarjakuvat, ehdottaa parasta ja poistaa loput kerralla, jos haluat."
+   ]
+  ]
+ },
+ "inkbeam": {
+  "en": [
+   [
+    "What is Inkbeam?",
+    "Inkbeam is an AR drawing app made by Lewe Tech Oy in Finland. The phone camera shows your paper with a see-through picture on top, and you trace the picture line by line."
+   ],
+   [
+    "How do I trace a photo onto paper with a phone?",
+    "Put the phone on a glass or a stack of books above the paper, choose a photo in Inkbeam, set its size and opacity, lock it, and follow the lines on the screen with your pencil."
+   ],
+   [
+    "Do I need AR glasses or a stand?",
+    "No. A phone with a camera is enough. Anything that holds the phone still above the paper works as a stand."
+   ],
+   [
+    "How much does Inkbeam cost?",
+    "It is free to download, and part of the picture library is free. Inkbeam Pro opens every picture, the pencil and outline looks and all lettering styles: €2.99 a week after 3 free days, or €11.99 a year."
+   ],
+   [
+    "Is Inkbeam good for beginners and children?",
+    "Yes. The library has easy step-by-step drawings, animals, flowers, patterns and mandalas. There are no ads, no account and no tracking."
+   ],
+   [
+    "Which devices does Inkbeam work on?",
+    "Android 8 and newer. The iPhone version is coming to the App Store."
+   ]
+  ],
+  "fi": [
+   [
+    "Mikä Inkbeam on?",
+    "Inkbeam on suomalaisen Lewe Tech Oy:n tekemä AR-piirtosovellus. Puhelimen kamera näyttää paperin, jonka päällä on läpikuultava kuva, ja jäljennät kuvan viiva viivalta."
+   ],
+   [
+    "Miten jäljennän valokuvan paperille puhelimella?",
+    "Aseta puhelin lasin tai kirjapinon päälle paperin yläpuolelle, valitse kuva Inkbeamissa, säädä koko ja läpinäkyvyys, lukitse kuva ja seuraa viivoja ruudulta kynällä."
+   ],
+   [
+    "Tarvitsenko AR-lasit tai telineen?",
+    "Et. Kamerallinen puhelin riittää. Telineeksi käy mikä vain, mikä pitää puhelimen paikallaan paperin yläpuolella."
+   ],
+   [
+    "Paljonko Inkbeam maksaa?",
+    "Lataus on ilmainen, ja osa kuvakirjastosta on ilmainen. Inkbeam Pro avaa kaikki kuvat, lyijykynä- ja ääriviivatyylin sekä kaikki kirjaintyylit: 2,99 € viikossa 3 ilmaisen päivän jälkeen tai 11,99 € vuodessa."
+   ],
+   [
+    "Sopiiko Inkbeam aloittelijoille ja lapsille?",
+    "Sopii. Kirjastossa on helppoja piirroksia, eläimiä, kukkia, kuvioita ja mandaloita. Mainoksia, tiliä tai seurantaa ei ole."
+   ],
+   [
+    "Millä laitteilla Inkbeam toimii?",
+    "Android 8:lla ja uudemmilla. iPhone-versio on tulossa App Storeen."
+   ]
+  ]
+ },
+ "sunleak": {
+  "en": [
+   [
+    "What is Sunleak?",
+    "Sunleak is a film camera app made by Lewe Tech Oy in Finland. It has 36 films with real-looking grain, a warm halation glow, light leaks and the orange date stamp of disposable cameras."
+   ],
+   [
+    "How much does Sunleak cost?",
+    "€4.49 once. There is no subscription, no ads and no extra film packs to buy: all 36 films are included."
+   ],
+   [
+    "Can I use Sunleak on photos I have already taken?",
+    "Not on photos from other cameras: Sunleak develops the photos you take with its own camera. You can edit those as often as you like: film, strength, grain, glow, warmth, fade, vignette and light leak."
+   ],
+   [
+    "Can I change the film after taking a photo?",
+    "Yes. Sunleak keeps the original, so you can switch the film and the settings of any shot later."
+   ],
+   [
+    "Does Sunleak upload my photos?",
+    "No. The photos are developed on your phone and saved to your gallery. There is no account and no tracking."
+   ],
+   [
+    "Which devices does Sunleak work on?",
+    "Android 8 and newer. The iPhone version is coming to the App Store."
+   ]
+  ],
+  "fi": [
+   [
+    "Mikä Sunleak on?",
+    "Sunleak on suomalaisen Lewe Tech Oy:n tekemä filmikamerasovellus. Siinä on 36 filmiä, aidon näköinen rakeisuus, lämmin hehku, valovuodot ja kertakäyttökameroista tuttu oranssi päivämääräleima."
+   ],
+   [
+    "Paljonko Sunleak maksaa?",
+    "4,49 € kertamaksuna. Tilausta, mainoksia tai erikseen ostettavia filmipaketteja ei ole: kaikki 36 filmiä kuuluvat hintaan."
+   ],
+   [
+    "Voiko Sunleakia käyttää vanhoihin kuviin?",
+    "Ei muilla kameroilla otettuihin: Sunleak kehittää kuvat, jotka otat sen omalla kameralla. Niitä voi muokata niin usein kuin haluaa: filmi, voimakkuus, rakeisuus, hehku, lämpö, haalistuminen, vinjetti ja valovuoto."
+   ],
+   [
+    "Voiko filmiä vaihtaa kuvan ottamisen jälkeen?",
+    "Voi. Sunleak säilyttää alkuperäisen kuvan, joten filmin ja säädöt voi vaihtaa myöhemmin."
+   ],
+   [
+    "Lähettääkö Sunleak kuviani jonnekin?",
+    "Ei. Kuvat kehitetään puhelimessasi ja tallennetaan galleriaan. Tiliä tai seurantaa ei ole."
+   ],
+   [
+    "Millä laitteilla Sunleak toimii?",
+    "Android 8:lla ja uudemmilla. iPhone-versio on tulossa App Storeen."
+   ]
+  ]
+ }
+}

@@ -68,13 +68,13 @@
    "kind": "Vẽ AR",
    "tag": "Đồ lại bất kỳ bức ảnh nào lên giấy bằng camera điện thoại.",
    "price": "Tải miễn phí. Pro: 2,99 € mỗi tuần sau 3 ngày miễn phí, hoặc 11,99 € mỗi năm.",
-   "plat": "Android."
+   "plat": "Android. Sắp có trên iPhone."
   },
   "sunleak": {
    "kind": "Máy ảnh phim",
    "tag": "Máy ảnh phim trong túi: hạt phim, quầng sáng và dấu ngày màu cam.",
    "price": "4,49 € trả một lần.",
-   "plat": "Android."
+   "plat": "Android. Sắp có trên iPhone."
   },
   "glowcut": {
    "kind": "Trình dựng video",
@@ -86,19 +86,19 @@
    "kind": "Máy lên dây và máy đếm nhịp",
    "tag": "Lên dây nhạc cụ trong vài giây và giữ đúng nhịp.",
    "price": "2,39 € trả một lần.",
-   "plat": "Android."
+   "plat": "Android · Windows · Linux. Sắp có trên iPhone."
   },
   "tidyroll": {
    "kind": "Dọn ảnh",
    "tag": "Vuốt phải để giữ, vuốt trái để xóa. Dọn thư viện ảnh trong vài phút.",
    "price": "Tải miễn phí. Pro: 2,09 € mỗi tuần sau 3 ngày miễn phí, hoặc 29,99 € mỗi năm.",
-   "plat": "Android."
+   "plat": "Android · Windows · Linux. Sắp có trên iPhone."
   },
   "recallo": {
    "kind": "Thẻ ghi nhớ",
    "tag": "Thẻ ghi nhớ với lặp lại ngắt quãng. Mười phút mỗi ngày, nhớ mãi.",
    "price": "8,99 € trả một lần.",
-   "plat": "Android."
+   "plat": "Android · Windows · Linux. Sắp có trên iPhone."
   }
  },
  "page": {
@@ -118,7 +118,14 @@
   "terms": "Điều khoản sử dụng",
   "help_h": "Cần trợ giúp?",
   "help_p": "Hãy viết cho chúng tôi và cho biết bạn dùng thiết bị nào.",
-  "more_h": "Ứng dụng khác của Lewe Tech"
+  "more_h": "Ứng dụng khác của Lewe Tech",
+  "dl_h": "Tải xuống cho máy tính",
+  "dl_free": "Phiên bản Windows và Linux miễn phí và có đầy đủ tính năng.",
+  "get_apple": "Tải về từ App Store",
+  "win_sub": "Windows 10 và 11 · trình cài đặt 64-bit",
+  "linux_sub": "Mọi bản phân phối (.tar.gz) · Ubuntu, Debian, Mint (.deb)",
+  "win_note": "Windows có thể hiện “Windows đã bảo vệ PC của bạn” vì {app} còn mới. Chọn Thêm thông tin, rồi Vẫn chạy.",
+  "linux_note": "Linux: giải nén .tar.gz và chạy install.sh, hoặc mở .deb bằng trình cài đặt phần mềm."
  },
  "pages": {
   "inkbeam": {
@@ -162,7 +169,7 @@
     "Cách lên dây cho guitar, bass, ukulele, violin, viola, cello và banjo",
     "Máy đếm nhịp có nhấn, chia phách và gõ nhịp",
     "Bộ tạo âm cho mọi nốt",
-    "A4 từ 430 đến 450 Hz, nhạc cụ dịch giọng, tên Đô-Rê-Mi",
+    "A4 từ 415 đến 446 Hz, nhạc cụ dịch giọng, tên Đô-Rê-Mi",
     "Hoạt động ngoại tuyến"
    ]
   },

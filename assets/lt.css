@@ -167,6 +167,30 @@ h1,h2,h3{margin:0;font-weight:800;letter-spacing:-.02em}
 .chips{display:flex;flex-wrap:wrap;gap:10px}
 .chips span{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--rule);border-radius:999px;padding:9px 16px;font-size:15.5px;font-weight:600}
 .chips svg{width:16px;height:16px;color:var(--btn)}
+.dl-free{font-size:19px;color:var(--mute);margin:-8px 0 26px}
+.dls{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:22px}
+.dl{border:1px solid var(--rule);border-radius:20px;padding:26px}
+.dl b{display:block;font-size:24px;font-weight:800;letter-spacing:-.02em}
+.dl>span{display:block;color:var(--mute);margin:4px 0 18px}
+.dl .btn{vertical-align:top;margin:0 6px 6px 0}
+.dl p{margin-top:16px;font-size:15px;color:var(--mute)}
+.prose p{margin:0 0 14px}
+.prose h3{font-size:17px;letter-spacing:.02em;margin:30px 0 10px}
+.prose ul,.prose ol{margin:0;padding-inline-start:22px}
+.prose li{margin:0 0 7px}
+.byline{margin-top:18px;color:var(--mute);font-size:15.5px}
+.article h2{font-size:clamp(25px,3vw,32px);letter-spacing:-.03em;margin:44px 0 14px}
+.article h2:first-child{margin-top:0}
+.article .guides{list-style:none;padding:0}
+.article .guides li{padding:18px 0;border-top:1px solid var(--rule)}
+.tbl{overflow-x:auto;margin:0 -4px 14px}
+.tbl table{border-collapse:collapse;width:100%;min-width:640px;font-size:15.5px;line-height:1.45}
+.tbl th,.tbl td{text-align:start;vertical-align:top;padding:12px 14px 12px 4px;border-bottom:1px solid var(--rule)}
+.tbl thead th{font-size:17px;font-weight:800;border-bottom:2px solid var(--ink)}
+.tbl tbody th{color:var(--mute);font-weight:600;width:17%}
+.fine{font-size:15px;color:var(--mute)}
+.cta{margin:26px 0 0!important}
+.guide{margin-top:28px;font-size:17px;font-weight:650}
 .links{display:flex;flex-wrap:wrap;gap:12px 28px;font-size:17px}
 .links a{font-weight:650;text-underline-offset:3px}
 .more{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:18px}

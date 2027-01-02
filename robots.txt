@@ -37,3 +37,4 @@ User-agent: CCBot
 Allow: /
 
 Sitemap: https://lewetech.info/sitemap.xml
+Sitemap: https://lewetech.info/sitemap-languages.xml

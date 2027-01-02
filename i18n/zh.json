@@ -68,13 +68,13 @@
    "kind": "AR 绘画",
    "tag": "用手机摄像头把任何照片描到纸上。",
    "price": "免费下载。Pro：免费 3 天后每周 €2.99，或每年 €11.99。",
-   "plat": "Android。"
+   "plat": "Android。iPhone 版即将推出。"
   },
   "sunleak": {
    "kind": "胶片相机",
    "tag": "口袋里的胶片相机：颗粒、光晕和橙色日期印。",
    "price": "一次性 €4.49。",
-   "plat": "Android。"
+   "plat": "Android。iPhone 版即将推出。"
   },
   "glowcut": {
    "kind": "视频编辑器",
@@ -86,19 +86,19 @@
    "kind": "调音器和节拍器",
    "tag": "几秒钟调好你的乐器，稳稳跟上节拍。",
    "price": "一次性 €2.39。",
-   "plat": "Android。"
+   "plat": "Android · Windows · Linux。iPhone 版即将推出。"
   },
   "tidyroll": {
    "kind": "照片清理",
    "tag": "右滑保留，左滑删除。几分钟整理好相册。",
    "price": "免费下载。Pro：免费 3 天后每周 €2.09，或每年 €29.99。",
-   "plat": "Android。"
+   "plat": "Android · Windows · Linux。iPhone 版即将推出。"
   },
   "recallo": {
    "kind": "记忆卡片",
    "tag": "带间隔重复的记忆卡片。每天十分钟，记得牢牢的。",
    "price": "一次性 €8.99。",
-   "plat": "Android。"
+   "plat": "Android · Windows · Linux。iPhone 版即将推出。"
   }
  },
  "page": {
@@ -118,7 +118,14 @@
   "terms": "使用条款",
   "help_h": "需要帮助？",
   "help_p": "请写信告诉我们你使用的设备。",
-  "more_h": "Lewe Tech 的更多应用"
+  "more_h": "Lewe Tech 的更多应用",
+  "dl_h": "下载电脑版",
+  "dl_free": "Windows 和 Linux 版免费，包含全部功能。",
+  "get_apple": "在 App Store 下载",
+  "win_sub": "Windows 10 和 11 · 64 位安装程序",
+  "linux_sub": "任何发行版 (.tar.gz) · Ubuntu、Debian、Mint (.deb)",
+  "win_note": "由于 {app} 是新应用，Windows 可能会显示“Windows 已保护你的电脑”。请选择“更多信息”，然后选择“仍要运行”。",
+  "linux_note": "Linux：解压 .tar.gz 并运行 install.sh，或在软件安装器中打开 .deb。"
  },
  "pages": {
   "inkbeam": {
@@ -162,7 +169,7 @@
     "吉他、贝斯、尤克里里、小提琴、中提琴、大提琴和班卓琴的调弦",
     "带重音、细分和点按测速的节拍器",
     "每个音符的音调发生器",
-    "A4 可设 430 至 450 Hz，支持移调乐器和 Do-Re-Mi 唱名",
+    "A4 可设 415 至 446 Hz，支持移调乐器和 Do-Re-Mi 唱名",
     "离线可用"
    ]
   },

@@ -68,13 +68,13 @@
    "kind": "Desenho em realidade aumentada",
    "tag": "Decalque qualquer foto para o papel com a câmara do telemóvel.",
    "price": "Grátis para descarregar. Pro: 2,99 € por semana após 3 dias grátis, ou 11,99 € por ano.",
-   "plat": "Android."
+   "plat": "Android. iPhone em breve."
   },
   "sunleak": {
    "kind": "Câmara de rolo",
    "tag": "Uma câmara de rolo no bolso: grão, brilho e a data laranja.",
    "price": "4,49 € de uma só vez.",
-   "plat": "Android."
+   "plat": "Android. iPhone em breve."
   },
   "glowcut": {
    "kind": "Editor de vídeo",
@@ -86,19 +86,19 @@
    "kind": "Afinador e metrónomo",
    "tag": "Afine o seu instrumento em segundos e mantenha o ritmo.",
    "price": "2,39 € de uma só vez.",
-   "plat": "Android."
+   "plat": "Android · Windows · Linux. iPhone em breve."
   },
   "tidyroll": {
    "kind": "Limpeza de fotos",
    "tag": "Deslize para a direita para manter e para a esquerda para apagar. Arrume a galeria em minutos.",
    "price": "Grátis para descarregar. Pro: 2,09 € por semana após 3 dias grátis, ou 29,99 € por ano.",
-   "plat": "Android."
+   "plat": "Android · Windows · Linux. iPhone em breve."
   },
   "recallo": {
    "kind": "Cartões de memória",
    "tag": "Cartões com repetição espaçada. Dez minutos por dia, memorizado para sempre.",
    "price": "8,99 € de uma só vez.",
-   "plat": "Android."
+   "plat": "Android · Windows · Linux. iPhone em breve."
   }
  },
  "page": {
@@ -118,7 +118,14 @@
   "terms": "Termos de utilização",
   "help_h": "Precisa de ajuda?",
   "help_p": "Escreva-nos e diga qual é o dispositivo que usa.",
-  "more_h": "Mais apps da Lewe Tech"
+  "more_h": "Mais apps da Lewe Tech",
+  "dl_h": "Baixar para o computador",
+  "dl_free": "As versões para Windows e Linux são grátis e têm todos os recursos.",
+  "get_apple": "Baixar na App Store",
+  "win_sub": "Windows 10 e 11 · instalador de 64 bits",
+  "linux_sub": "Qualquer distribuição (.tar.gz) · Ubuntu, Debian, Mint (.deb)",
+  "win_note": "O Windows pode dizer “O Windows protegeu o computador” porque o {app} é novo. Escolha Mais informações e depois Executar assim mesmo.",
+  "linux_note": "Linux: descompacte o .tar.gz e rode install.sh, ou abra o .deb no instalador de programas."
  },
  "pages": {
   "inkbeam": {
@@ -162,7 +169,7 @@
     "Afinações para guitarra, baixo, ukulele, violino, viola, violoncelo e banjo",
     "Metrónomo com acentos, subdivisões e tap tempo",
     "Gerador de tons para cada nota",
-    "Lá4 de 430 a 450 Hz, instrumentos transpositores, nomes Dó-Ré-Mi",
+    "Lá4 de 415 a 446 Hz, instrumentos transpositores, nomes Dó-Ré-Mi",
     "Funciona offline"
    ]
   },

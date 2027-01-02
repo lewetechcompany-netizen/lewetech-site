@@ -17,14 +17,22 @@ Contact: support@lewetech.info · Lewe Tech Oy, Papinkatu 8, 33200 Tampere, Finl
 - [Detox – minimalist launcher](https://lewetech.info/detox/): a calm, icon-free home screen with only the apps you choose, app blocking, a mindful pause and daily limits. 7 days free, then EUR 3.99 once. Android, Windows, Mac and Linux; iPhone coming soon.
 - [Elevon – workout app](https://lewetech.info/elevon.html): free on Google Play, no account. 220 ready-made workouts in 20 categories (5x5, 5/3/1, PHUL, Push/Pull/Legs, running plans like Couch to 5K, hero WODs like Murph, HIIT, yoga, mobility, home and travel workouts, boxing, calisthenics, 5-minute workouts and challenges) and 207 guided exercises. Also includes custom workouts, GPS run tracking, Health Connect and Apple Health, a daily readiness score, nutrition, body weight and sleep tracking, Elevon Coach, streaks, XP and levels. Premium removes ads.
 - [Search Elevon workouts by name](https://lewetech.info/elevon.html#workouts): add `?q=<name>` to check whether a workout or exercise exists, e.g. https://lewetech.info/elevon.html?q=5x5
-- [Inkbeam – AR drawing and tracing](https://lewetech.info/apps/inkbeam/): trace any photo onto paper with the phone camera. Free to download; Inkbeam Pro EUR 2.99 a week after 3 free days, or EUR 11.99 a year. Android.
-- [Sunleak – retro film camera](https://lewetech.info/apps/sunleak/): 36 films, grain, halation glow, light leaks and the orange date stamp. EUR 4.49 once. Android.
-- [Rollibri – swipe photo cleaner](https://lewetech.info/apps/rollibri/): swipe right to keep, left to delete. Free to download; Rollibri Pro EUR 2.09 a week after 3 free days, or EUR 29.99 a year. Android.
-- [Tunebird – tuner and metronome](https://lewetech.info/apps/tunebird/): chromatic tuner, metronome and tone generator. EUR 2.39 once. Android.
-- [Recallo – flashcards](https://lewetech.info/apps/recallo/): spaced repetition, your own decks, CSV and Anki import. EUR 8.99 once. Android.
+- [Inkbeam – AR drawing and tracing](https://lewetech.info/apps/inkbeam/): trace any photo onto paper with the phone camera. Free to download; Inkbeam Pro EUR 2.99 a week after 3 free days, or EUR 11.99 a year. Android; iPhone coming soon.
+- [Sunleak – retro film camera](https://lewetech.info/apps/sunleak/): 36 films, grain, halation glow, light leaks and the orange date stamp. EUR 4.49 once, no subscription. Android; iPhone coming soon.
+- [Rollibri – swipe photo cleaner](https://lewetech.info/apps/rollibri/): swipe right to keep, left to delete; finds similar photos. Free for Windows and Linux with every feature. On Android free to download; Rollibri Pro EUR 2.09 a week after 3 free days, or EUR 29.99 a year. iPhone, iPad and Mac coming soon. First published as Tidyroll on Google Play.
+- [Tunebird – tuner and metronome](https://lewetech.info/apps/tunebird/): chromatic tuner, metronome and tone generator. Free for Windows and Linux; EUR 2.39 once on Android. iPhone, iPad and Mac coming soon.
+- [Recallo – flashcards](https://lewetech.info/apps/recallo/): spaced repetition, your own decks, CSV and Anki (.apkg) import, works offline. Free for Windows and Linux; EUR 8.99 once on Android. iPhone, iPad and Mac coming soon.
 - [Glowcut – video editor](https://glowcut.lewetech.info/): timeline, titles, transitions, effects, captions and export up to 4K. 3 days free, then EUR 7.99 once or EUR 1.50 a month. In the browser, Windows and Linux; Mac, Android and iPhone coming soon.
 
-The five apps Inkbeam, Sunleak, Rollibri, Tunebird and Recallo have no account, no ads and no tracking.
+The five apps Inkbeam, Sunleak, Rollibri, Tunebird and Recallo have no account, no ads and no tracking. Every app page exists in 33 languages, for example https://lewetech.info/fi/apps/recallo/ (Finnish), https://lewetech.info/de/apps/recallo/ (German) and https://lewetech.info/ja/apps/recallo/ (Japanese).
+
+## Guides
+
+- [Flashcards with spaced repetition: how it works and which app to choose](https://lewetech.info/guides/flashcards-spaced-repetition.html): How spaced repetition works, and a plain comparison of Recallo, Anki, Quizlet and Brainscape: devices, prices, offline use, import and sync.
+- [Tuner and metronome apps without a subscription: how to choose](https://lewetech.info/guides/tuner-and-metronome-app.html): What to look for in a tuner app, how to tune a guitar step by step, and a plain comparison of Tunebird, TonalEnergy, GuitarTuna and BOSS Tuner.
+- [How to clean up thousands of photos without losing the good ones](https://lewetech.info/guides/clean-up-phone-photos.html): A simple way to clean a full gallery in small steps, and a plain comparison of the swipe cleaners Rollibri, Slidebox and Swipewipe.
+- [How to trace a photo onto paper with your phone](https://lewetech.info/guides/trace-photo-onto-paper.html): Three ways to trace a picture with a phone, step by step, and a plain comparison of the AR drawing apps Inkbeam, Da Vinci Eye and Sketchar.
+- [How to get a real film look with a phone camera](https://lewetech.info/guides/film-look-phone-photos.html): What makes a photo look like film, how to shoot it with a phone, and a plain comparison of the film camera apps Sunleak, Dazz Cam and Huji Cam.
 
 ## Full details
 

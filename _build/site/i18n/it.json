@@ -68,13 +68,13 @@
    "kind": "Disegno in realtà aumentata",
    "tag": "Ricalca qualsiasi foto su carta con la fotocamera del telefono.",
    "price": "Download gratuito. Pro: 2,99 € a settimana dopo 3 giorni gratis, oppure 11,99 € all’anno.",
-   "plat": "Android."
+   "plat": "Android. iPhone in arrivo."
   },
   "sunleak": {
    "kind": "Fotocamera a pellicola",
    "tag": "Una fotocamera a pellicola in tasca: grana, bagliore e la data arancione.",
    "price": "4,49 € una tantum.",
-   "plat": "Android."
+   "plat": "Android. iPhone in arrivo."
   },
   "glowcut": {
    "kind": "Editor video",
@@ -86,19 +86,19 @@
    "kind": "Accordatore e metronomo",
    "tag": "Accorda il tuo strumento in pochi secondi e tieni il tempo.",
    "price": "2,39 € una tantum.",
-   "plat": "Android."
+   "plat": "Android · Windows · Linux. iPhone in arrivo."
   },
   "tidyroll": {
    "kind": "Pulizia foto",
    "tag": "Scorri a destra per tenere, a sinistra per eliminare. Riordina la galleria in pochi minuti.",
    "price": "Download gratuito. Pro: 2,09 € a settimana dopo 3 giorni gratis, oppure 29,99 € all’anno.",
-   "plat": "Android."
+   "plat": "Android · Windows · Linux. iPhone in arrivo."
   },
   "recallo": {
    "kind": "Flashcard",
    "tag": "Flashcard con ripetizione dilazionata. Dieci minuti al giorno, ricordato per sempre.",
    "price": "8,99 € una tantum.",
-   "plat": "Android."
+   "plat": "Android · Windows · Linux. iPhone in arrivo."
   }
  },
  "page": {
@@ -118,7 +118,14 @@
   "terms": "Termini di utilizzo",
   "help_h": "Serve aiuto?",
   "help_p": "Scrivici e indicaci il dispositivo che usi.",
-  "more_h": "Altre app di Lewe Tech"
+  "more_h": "Altre app di Lewe Tech",
+  "dl_h": "Scarica per il computer",
+  "dl_free": "Le versioni per Windows e Linux sono gratuite e hanno tutte le funzioni.",
+  "get_apple": "Scarica su App Store",
+  "win_sub": "Windows 10 e 11 · programma di installazione a 64 bit",
+  "linux_sub": "Qualsiasi distribuzione (.tar.gz) · Ubuntu, Debian, Mint (.deb)",
+  "win_note": "Windows potrebbe dire «PC protetto da Windows» perché {app} è nuovo. Scegli Ulteriori informazioni e poi Esegui comunque.",
+  "linux_note": "Linux: estrai il .tar.gz ed esegui install.sh, oppure apri il .deb nell'installatore software."
  },
  "pages": {
   "inkbeam": {
@@ -162,7 +169,7 @@
     "Accordature per chitarra, basso, ukulele, violino, viola, violoncello e banjo",
     "Metronomo con accenti, suddivisioni e tap tempo",
     "Generatore di toni per ogni nota",
-    "La4 da 430 a 450 Hz, strumenti traspositori, nomi Do-Re-Mi",
+    "La4 da 415 a 446 Hz, strumenti traspositori, nomi Do-Re-Mi",
     "Funziona offline"
    ]
   },

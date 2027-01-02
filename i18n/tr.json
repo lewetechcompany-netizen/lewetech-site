@@ -68,13 +68,13 @@
    "kind": "AR çizim",
    "tag": "Telefon kamerasıyla herhangi bir fotoğrafı kâğıda geçirin.",
    "price": "Ücretsiz indirin. Pro: 3 ücretsiz günün ardından haftada 2,99 € veya yılda 11,99 €.",
-   "plat": "Android."
+   "plat": "Android. iPhone sürümü yakında."
   },
   "sunleak": {
    "kind": "Film kamerası",
    "tag": "Cebinizde bir film kamerası: gren, parıltı ve turuncu tarih damgası.",
    "price": "Tek seferde 4,49 €.",
-   "plat": "Android."
+   "plat": "Android. iPhone sürümü yakında."
   },
   "glowcut": {
    "kind": "Video düzenleyici",
@@ -86,19 +86,19 @@
    "kind": "Akort cihazı ve metronom",
    "tag": "Enstrümanınızı saniyeler içinde akort edin ve ritmi tutturun.",
    "price": "Tek seferde 2,39 €.",
-   "plat": "Android."
+   "plat": "Android · Windows · Linux. iPhone sürümü yakında."
   },
   "tidyroll": {
    "kind": "Fotoğraf temizleyici",
    "tag": "Saklamak için sağa, silmek için sola kaydırın. Galerinizi dakikalar içinde toparlayın.",
    "price": "Ücretsiz indirin. Pro: 3 ücretsiz günün ardından haftada 2,09 € veya yılda 29,99 €.",
-   "plat": "Android."
+   "plat": "Android · Windows · Linux. iPhone sürümü yakında."
   },
   "recallo": {
    "kind": "Bilgi kartları",
    "tag": "Aralıklı tekrarlı bilgi kartları. Günde on dakika, kalıcı olarak akılda.",
    "price": "Tek seferde 8,99 €.",
-   "plat": "Android."
+   "plat": "Android · Windows · Linux. iPhone sürümü yakında."
   }
  },
  "page": {
@@ -118,7 +118,14 @@
   "terms": "Kullanım koşulları",
   "help_h": "Yardım mı lazım?",
   "help_p": "Bize yazın ve hangi cihazı kullandığınızı belirtin.",
-  "more_h": "Lewe Tech’in diğer uygulamaları"
+  "more_h": "Lewe Tech’in diğer uygulamaları",
+  "dl_h": "Bilgisayara indir",
+  "dl_free": "Windows ve Linux sürümleri ücretsizdir ve tüm özellikleri içerir.",
+  "get_apple": "App Store’dan indir",
+  "win_sub": "Windows 10 ve 11 · 64 bit yükleyici",
+  "linux_sub": "Her dağıtım (.tar.gz) · Ubuntu, Debian, Mint (.deb)",
+  "win_note": "{app} yeni olduğu için Windows “Windows bilgisayarınızı korudu” diyebilir. Ek bilgi’yi, ardından Yine de çalıştır’ı seçin.",
+  "linux_note": "Linux: .tar.gz dosyasını açıp install.sh’yi çalıştırın ya da .deb dosyasını yazılım yükleyicide açın."
  },
  "pages": {
   "inkbeam": {
@@ -162,7 +169,7 @@
     "Gitar, bas, ukulele, keman, viyola, çello ve banjo akortları",
     "Vurgular, alt bölümler ve dokunarak tempo ile metronom",
     "Her nota için ton üreteci",
-    "430 ile 450 Hz arası A4, transpoze enstrümanlar, Do-Re-Mi adları",
+    "415 ile 446 Hz arası A4, transpoze enstrümanlar, Do-Re-Mi adları",
     "Çevrimdışı çalışır"
    ]
   },
